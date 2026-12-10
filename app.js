@@ -37,7 +37,7 @@ ${cells.map(x => `<td>${x}</td>`).join('')}
 </table>
 </div>`;
 
-const owners = ['강미경', '신유', '유연식', '본사']
+const owners = ['강미경', '신유', '유연식']
     .map(n =>
         (DATA.owner || []).find(r => r[0] === n)
         || [n, 0, 0]
@@ -54,7 +54,6 @@ const hist = [
     [145,145,106,106,153,131,108,98,130,97,139,123,203,168],
     [119,119,108,107,116,106,106,95,125,90,155,126,273,198],
     [100,100,101,97,171,134,108,101,97,90,144,144,276,223],
-    ["—","—","—","—","—","—","—","—","—","—","—","—","—","—"],
     [364,364,315,310,440,371,322,294,352,277,438,393,752,589]
 ];
 
@@ -101,11 +100,11 @@ ${table(
         )
     ],
     hist.map((a, i) => [
-        i === 4 ? 'total' : '',
-        i === 4 ? 'TOTAL' : owners[i][0],
+        i === 3 ? 'total' : '',
+        i === 3 ? 'TOTAL' : owners[i][0],
         ...pairs([
             ...a,
-            ...(i === 4
+            ...(i === 3
                 ? [total[1], total[0]]
                 : [owners[i][2], owners[i][1]])
         ])
@@ -767,6 +766,7 @@ async function loadGalleryPlatform(
         unique.set(key, {
             ...m,
             ...s,
+            owner: (s.owner || m.owner) === '본사' ? '신유' : (s.owner || m.owner),
             platform,
             url: m.url || s.url,
             views: Number.isFinite(m.views) &&
