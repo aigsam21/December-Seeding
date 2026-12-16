@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-10T01:26:34.351Z",
+  "updated_at": "2026-12-16T03:10:20.087Z",
   "test_mode": false,
   "partial": false,
   "videos": [
@@ -14,12 +14,12 @@
       "level": "Nano",
       "upload_date": "2026-12-09",
       "shortCode": "DguY2t2ITRW",
-      "views": 1276,
+      "views": 1401,
       "cover_url": "covers/instagram/DguY2t2ITRW.jpg",
-      "likes": 9,
-      "comments": 0,
+      "likes": 16,
+      "comments": 2,
       "timestamp": "2026-12-09T10:46:45.000Z",
-      "views_updated_at": "2026-12-10T01:26:16.997Z"
+      "views_updated_at": "2026-12-16T03:10:19.393Z"
     },
     {
       "video_id": "DglMszaIBN6",
@@ -32,12 +32,12 @@
       "level": "Micro",
       "upload_date": "2026-12-05",
       "shortCode": "DglMszaIBN6",
-      "views": 595,
+      "views": 639,
       "cover_url": "covers/instagram/DglMszaIBN6.jpg",
-      "likes": 27,
+      "likes": 31,
       "comments": 1,
       "timestamp": "2026-12-05T21:04:34.000Z",
-      "views_updated_at": "2026-12-10T01:26:17.504Z"
+      "views_updated_at": "2026-12-16T03:10:14.270Z"
     },
     {
       "video_id": "Dgc_eruocKQ",
@@ -50,12 +50,12 @@
       "level": "Nano",
       "upload_date": "2026-12-01",
       "shortCode": "Dgc_eruocKQ",
-      "views": 260,
+      "views": 269,
       "cover_url": "covers/instagram/Dgc_eruocKQ.jpg",
-      "likes": 54,
+      "likes": 55,
       "comments": 0,
       "timestamp": "2026-12-02T16:33:39.000Z",
-      "views_updated_at": "2026-12-10T01:26:18.800Z"
+      "views_updated_at": "2026-12-16T03:10:16.284Z"
     },
     {
       "video_id": "Dgl_YgFR2cu",
@@ -68,12 +68,12 @@
       "level": "Micro",
       "upload_date": "2026-12-05",
       "shortCode": "Dgl_YgFR2cu",
-      "views": 206,
+      "views": 219,
       "cover_url": "covers/instagram/Dgl_YgFR2cu.jpg",
       "likes": 4,
       "comments": 0,
       "timestamp": "2026-12-06T04:26:19.000Z",
-      "views_updated_at": "2026-12-10T01:26:19.439Z"
+      "views_updated_at": "2026-12-16T03:10:14.542Z"
     },
     {
       "video_id": "Dgsu0Pmg3Yk",
@@ -86,12 +86,12 @@
       "level": "Nano",
       "upload_date": "2026-12-08",
       "shortCode": "Dgsu0Pmg3Yk",
-      "views": 392,
+      "views": 419,
       "cover_url": "covers/instagram/Dgsu0Pmg3Yk.jpg",
       "likes": -1,
       "comments": 5,
       "timestamp": "2026-12-08T19:15:47.000Z",
-      "views_updated_at": "2026-12-10T01:26:20.031Z"
+      "views_updated_at": "2026-12-16T03:10:14.910Z"
     },
     {
       "video_id": "Dgcu2PNhjYl",
@@ -104,12 +104,12 @@
       "level": "Nano",
       "upload_date": "2026-12-01",
       "shortCode": "Dgcu2PNhjYl",
-      "views": 317,
+      "views": 330,
       "cover_url": "covers/instagram/Dgcu2PNhjYl.jpg",
-      "likes": 3,
+      "likes": 5,
       "comments": 0,
       "timestamp": "2026-12-02T14:11:46.000Z",
-      "views_updated_at": "2026-12-10T01:26:21.136Z"
+      "views_updated_at": "2026-12-16T03:10:16.987Z"
     },
     {
       "video_id": "Dggb02Toh11",
@@ -122,12 +122,12 @@
       "level": "Nano",
       "upload_date": "2026-12-03",
       "shortCode": "Dggb02Toh11",
-      "views": 287,
+      "views": 301,
       "cover_url": "covers/instagram/Dggb02Toh11.jpg",
       "likes": 11,
-      "comments": 3,
+      "comments": 6,
       "timestamp": "2026-12-04T00:39:50.000Z",
-      "views_updated_at": "2026-12-10T01:26:21.719Z"
+      "views_updated_at": "2026-12-16T03:10:17.240Z"
     },
     {
       "video_id": "DgdbmgkIh3I",
@@ -140,12 +140,12 @@
       "level": "Nano",
       "upload_date": "2026-12-03",
       "shortCode": "DgdbmgkIh3I",
-      "views": 1940,
+      "views": 2057,
       "cover_url": "covers/instagram/DgdbmgkIh3I.jpg",
-      "likes": 6,
+      "likes": 7,
       "comments": 2,
       "timestamp": "2026-12-02T20:40:01.000Z",
-      "views_updated_at": "2026-12-10T01:26:23.000Z"
+      "views_updated_at": "2026-12-16T03:10:17.475Z"
     },
     {
       "video_id": "Dgj-I40IHOq",
@@ -158,12 +158,12 @@
       "level": "Nano",
       "upload_date": "2026-12-05",
       "shortCode": "Dgj-I40IHOq",
-      "views": 410,
+      "views": 433,
       "cover_url": "covers/instagram/Dgj-I40IHOq.jpg",
-      "likes": 63,
-      "comments": 80,
+      "likes": 66,
+      "comments": 83,
       "timestamp": "2026-12-05T09:36:37.000Z",
-      "views_updated_at": "2026-12-10T01:26:23.579Z"
+      "views_updated_at": "2026-12-16T03:10:18.821Z"
     },
     {
       "video_id": "DglSWKlzF1R",
@@ -176,12 +176,12 @@
       "level": "Nano",
       "upload_date": "2026-12-05",
       "shortCode": "DglSWKlzF1R",
-      "views": 904,
+      "views": 928,
       "cover_url": "covers/instagram/DglSWKlzF1R.jpg",
-      "likes": 18,
+      "likes": 19,
       "comments": 0,
       "timestamp": "2026-12-05T21:53:12.000Z",
-      "views_updated_at": "2026-12-10T01:26:24.416Z"
+      "views_updated_at": "2026-12-16T03:10:18.209Z"
     },
     {
       "video_id": "DgiAyXqhTw6",
@@ -194,12 +194,12 @@
       "level": "Nano",
       "upload_date": "2026-12-04",
       "shortCode": "DgiAyXqhTw6",
-      "views": 1856,
+      "views": 1944,
       "cover_url": "covers/instagram/DgiAyXqhTw6.jpg",
       "likes": 22,
-      "comments": 1,
+      "comments": 2,
       "timestamp": "2026-12-04T15:21:12.000Z",
-      "views_updated_at": "2026-12-10T01:26:25.578Z"
+      "views_updated_at": "2026-12-16T03:10:19.238Z"
     },
     {
       "video_id": "DgsYTcLNDyW",
@@ -212,12 +212,12 @@
       "level": "Nano",
       "upload_date": "2026-12-07",
       "shortCode": "DgsYTcLNDyW",
-      "views": 450,
+      "views": 493,
       "cover_url": "covers/instagram/DgsYTcLNDyW.jpg",
-      "likes": 8,
-      "comments": 1,
+      "likes": 11,
+      "comments": 2,
       "timestamp": "2026-12-08T16:00:15.000Z",
-      "views_updated_at": "2026-12-10T01:26:26.317Z"
+      "views_updated_at": "2026-12-16T03:10:18.068Z"
     },
     {
       "video_id": "DgsGVMKgUJc",
@@ -230,12 +230,12 @@
       "level": "Nano",
       "upload_date": "2026-12-06",
       "shortCode": "DgsGVMKgUJc",
-      "views": 328,
+      "views": 538,
       "cover_url": "covers/instagram/DgsGVMKgUJc.jpg",
-      "likes": 194,
-      "comments": 23,
+      "likes": 206,
+      "comments": 27,
       "timestamp": "2026-12-08T13:25:18.000Z",
-      "views_updated_at": "2026-12-10T01:26:27.484Z"
+      "views_updated_at": "2026-12-16T03:10:15.344Z"
     },
     {
       "video_id": "DgkP_sQMrxc",
@@ -248,12 +248,12 @@
       "level": "Nano",
       "upload_date": "2026-12-05",
       "shortCode": "DgkP_sQMrxc",
-      "views": 355,
+      "views": 402,
       "cover_url": "covers/instagram/DgkP_sQMrxc.jpg",
       "likes": -1,
       "comments": 7,
       "timestamp": "2026-12-05T12:12:03.000Z",
-      "views_updated_at": "2026-12-10T01:26:28.597Z"
+      "views_updated_at": "2026-12-16T03:10:14.468Z"
     },
     {
       "video_id": "Dgii5pVyHc7",
@@ -266,12 +266,12 @@
       "level": "Micro",
       "upload_date": "2026-12-04",
       "shortCode": "Dgii5pVyHc7",
-      "views": 1174,
+      "views": 1293,
       "cover_url": "covers/instagram/Dgii5pVyHc7.jpg",
       "likes": -1,
       "comments": 40,
       "timestamp": "2026-12-04T20:20:54.000Z",
-      "views_updated_at": "2026-12-10T01:26:29.359Z"
+      "views_updated_at": "2026-12-16T03:10:15.805Z"
     },
     {
       "video_id": "Dgnvwc9x5My",
@@ -284,12 +284,12 @@
       "level": "Nano",
       "upload_date": "2026-12-06",
       "shortCode": "Dgnvwc9x5My",
-      "views": 808,
+      "views": 822,
       "cover_url": "covers/instagram/Dgnvwc9x5My.jpg",
       "likes": 10,
       "comments": 2,
       "timestamp": "2026-12-06T20:48:41.000Z",
-      "views_updated_at": "2026-12-10T01:26:31.144Z"
+      "views_updated_at": "2026-12-16T03:10:16.006Z"
     },
     {
       "video_id": "DgchvoQi_Yy",
@@ -302,12 +302,12 @@
       "level": "Nano",
       "upload_date": "2026-12-02",
       "shortCode": "DgchvoQi_Yy",
-      "views": 272,
+      "views": 289,
       "cover_url": "covers/instagram/DgchvoQi_Yy.jpg",
-      "likes": 19,
+      "likes": 20,
       "comments": 7,
       "timestamp": "2026-12-02T12:13:23.000Z",
-      "views_updated_at": "2026-12-10T01:26:32.149Z"
+      "views_updated_at": "2026-12-16T03:10:18.679Z"
     },
     {
       "video_id": "DgiGQ2uMeV1",
@@ -320,12 +320,12 @@
       "level": "Nano",
       "upload_date": "2026-12-04",
       "shortCode": "DgiGQ2uMeV1",
-      "views": 49,
+      "views": 50,
       "cover_url": "covers/instagram/DgiGQ2uMeV1.jpg",
       "likes": 0,
       "comments": 0,
       "timestamp": "2026-12-04T16:08:38.000Z",
-      "views_updated_at": "2026-12-10T01:26:32.908Z"
+      "views_updated_at": "2026-12-16T03:10:16.616Z"
     },
     {
       "video_id": "DgploVQIeP8",
@@ -338,12 +338,12 @@
       "level": "Nano",
       "upload_date": "2026-12-07",
       "shortCode": "DgploVQIeP8",
-      "views": 2156,
+      "views": 2297,
       "cover_url": "covers/instagram/DgploVQIeP8.jpg",
-      "likes": 41,
-      "comments": 28,
+      "likes": 44,
+      "comments": 32,
       "timestamp": "2026-12-07T14:05:29.000Z",
-      "views_updated_at": "2026-12-10T01:26:33.415Z"
+      "views_updated_at": "2026-12-16T03:10:15.129Z"
     },
     {
       "video_id": "Dgp4PCex5zL",
@@ -356,12 +356,12 @@
       "level": "Nano",
       "upload_date": "2026-12-07",
       "shortCode": "Dgp4PCex5zL",
-      "views": 29,
+      "views": 40,
       "cover_url": "covers/instagram/Dgp4PCex5zL.jpg",
-      "likes": 1,
+      "likes": 2,
       "comments": 0,
       "timestamp": "2026-12-07T16:42:47.000Z",
-      "views_updated_at": "2026-12-10T01:26:34.351Z"
+      "views_updated_at": "2026-12-16T03:10:20.087Z"
     }
   ]
 }
