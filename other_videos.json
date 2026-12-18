@@ -1,3 +1,4 @@
+
 [
   {
     "video_id": null,
@@ -9,6 +10,17 @@
     "country": "영국",
     "level": "Nano",
     "upload_date": "2026-12-02"
+  },
+  {
+    "video_id": null,
+    "url": "https://www.youtube.com/shorts/taLylxjnmIE",
+    "owner": "강미경",
+    "creator": "katherinecornielll",
+    "platform": "기타",
+    "product": "Peel Shot Black Rice Ampoule",
+    "country": "스페인",
+    "level": "Mid",
+    "upload_date": "2026-12-03"
   },
   {
     "video_id": null,
@@ -64,5 +76,16 @@
     "country": "독일",
     "level": "Nano",
     "upload_date": "2026-12-09"
+  },
+  {
+    "video_id": null,
+    "url": "https://www.youtube.com/shorts/EspVO9wIiUkk",
+    "owner": "강미경",
+    "creator": "florencia_dure",
+    "platform": "기타",
+    "product": "Peel Shot Black Rice Ampoule",
+    "country": "스페인",
+    "level": "Nano",
+    "upload_date": "2026-12-10"
   }
 ]
