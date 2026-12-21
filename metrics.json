@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-21T01:19:20.733Z",
+  "updated_at": "2026-12-21T05:48:38.052Z",
   "test_mode": false,
   "partial": true,
   "videos": [
@@ -15,9 +15,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://vt.tiktok.com/ZSsxjqFS9/",
       "source_url": "https://vt.tiktok.com/ZSsxjqFS9/",
-      "views": 528,
+      "views": 529,
       "cover_url": "covers/tiktok/7713821342121921812.jpg",
-      "views_updated_at": "2026-12-21T01:13:53.842Z"
+      "views_updated_at": "2026-12-21T05:43:28.131Z"
     },
     {
       "video_id": "7714585124725165333",
@@ -33,7 +33,7 @@
       "source_url": "https://vt.tiktok.com/ZSsQB7S65/",
       "views": 324,
       "cover_url": "covers/tiktok/7714585124725165333.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.786Z"
+      "views_updated_at": "2026-12-21T05:43:27.323Z"
     },
     {
       "video_id": "7714546075129924884",
@@ -47,9 +47,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://vt.tiktok.com/ZSsxv8vrj/",
       "source_url": "https://vt.tiktok.com/ZSsxv8vrj/",
-      "views": 778,
+      "views": 780,
       "cover_url": "covers/tiktok/7714546075129924884.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.585Z"
+      "views_updated_at": "2026-12-21T05:43:27.452Z"
     },
     {
       "video_id": "7714038868617547021",
@@ -65,7 +65,23 @@
       "source_url": "https://www.tiktok.com/t/ZPNQ8Hyda/",
       "views": 530,
       "cover_url": "covers/tiktok/7714038868617547021.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.852Z"
+      "views_updated_at": "2026-12-21T05:43:28.075Z"
+    },
+    {
+      "video_id": "7718981275196853517",
+      "url": "https://www.tiktok.com/@jhocrist/video/7718981275196853517",
+      "owner": "강미경",
+      "creator": "jhocrist",
+      "platform": "TikTok",
+      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
+      "country": "미국",
+      "level": "Nano",
+      "upload_date": "2026-12-14",
+      "original_url": "https://www.tiktok.com/@jhocrist/video/7718981275196853517",
+      "source_url": "https://www.tiktok.com/@jhocrist/video/7718981275196853517",
+      "views": 654,
+      "cover_url": "covers/tiktok/7718981275196853517.jpg",
+      "views_updated_at": "2026-12-21T05:43:27.245Z"
     },
     {
       "video_id": "7714563479700540690",
@@ -81,7 +97,7 @@
       "source_url": "https://vt.tiktok.com/ZSsQR6t13/",
       "views": 305,
       "cover_url": "covers/tiktok/7714563479700540690.jpg",
-      "views_updated_at": "2026-12-21T01:13:53.651Z"
+      "views_updated_at": "2026-12-21T05:43:27.601Z"
     },
     {
       "video_id": "7714490130022583558",
@@ -97,7 +113,7 @@
       "source_url": "https://vt.tiktok.com/ZSsxr1Dhg/",
       "views": 328,
       "cover_url": "covers/tiktok/7714490130022583558.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.482Z"
+      "views_updated_at": "2026-12-21T05:43:27.412Z"
     },
     {
       "video_id": "7714538206959586580",
@@ -111,9 +127,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://vt.tiktok.com/ZSsxtkvMH/",
       "source_url": "https://vt.tiktok.com/ZSsxtkvMH/",
-      "views": 322,
+      "views": 323,
       "cover_url": "covers/tiktok/7714538206959586580.jpg",
-      "views_updated_at": "2026-12-21T01:13:53.278Z"
+      "views_updated_at": "2026-12-21T05:43:27.906Z"
     },
     {
       "video_id": "7714266595668872487",
@@ -129,7 +145,7 @@
       "source_url": "https://vm.tiktok.com/ZN89SEkR8/",
       "views": 342,
       "cover_url": "covers/tiktok/7714266595668872487.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.690Z"
+      "views_updated_at": "2026-12-21T05:43:27.158Z"
     },
     {
       "video_id": "7714349555709480214",
@@ -145,7 +161,7 @@
       "source_url": "https://vm.tiktok.com/ZN89aXW4q/",
       "views": 323,
       "cover_url": "covers/tiktok/7714349555709480214.jpg",
-      "views_updated_at": "2026-12-21T01:13:53.945Z"
+      "views_updated_at": "2026-12-21T05:43:27.376Z"
     },
     {
       "video_id": "7714745193567767830",
@@ -161,7 +177,7 @@
       "source_url": "https://vm.tiktok.com/ZN8QHFWYH/",
       "views": 394,
       "cover_url": "covers/tiktok/7714745193567767830.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.299Z"
+      "views_updated_at": "2026-12-21T05:43:27.678Z"
     },
     {
       "video_id": "7714624104996900135",
@@ -177,7 +193,7 @@
       "source_url": "https://vm.tiktok.com/ZN89qyGvS/",
       "views": 755,
       "cover_url": "covers/tiktok/7714624104996900135.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.931Z"
+      "views_updated_at": "2026-12-21T05:43:27.568Z"
     },
     {
       "video_id": "7714288271710358823",
@@ -191,9 +207,9 @@
       "upload_date": "2026-12-02",
       "original_url": "https://www.tiktok.com/@marinecosy/video/7714288271710358823",
       "source_url": "https://www.tiktok.com/@marinecosy/video/7714288271710358823",
-      "views": 4282,
+      "views": 4285,
       "cover_url": "covers/tiktok/7714288271710358823.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.056Z"
+      "views_updated_at": "2026-12-21T05:43:27.513Z"
     },
     {
       "video_id": "7714819826128063752",
@@ -209,7 +225,7 @@
       "source_url": "https://vt.tiktok.com/ZSs4dd5sx/",
       "views": 677,
       "cover_url": "covers/tiktok/7714819826128063752.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.275Z"
+      "views_updated_at": "2026-12-21T05:43:27.866Z"
     },
     {
       "video_id": "7714725142839971111",
@@ -223,9 +239,9 @@
       "upload_date": "2026-12-02",
       "original_url": "https://vm.tiktok.com/ZGd46k16G/",
       "source_url": "https://vm.tiktok.com/ZGd46k16G/",
-      "views": 924,
+      "views": 926,
       "cover_url": "covers/tiktok/7714725142839971111.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.425Z"
+      "views_updated_at": "2026-12-21T05:43:27.740Z"
     },
     {
       "video_id": "7714613191489244438",
@@ -241,7 +257,7 @@
       "source_url": "https://vm.tiktok.com/ZN89vPL3D/",
       "views": 222,
       "cover_url": "covers/tiktok/7714613191489244438.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.766Z"
+      "views_updated_at": "2026-12-21T05:43:27.635Z"
     },
     {
       "video_id": "7714922366966566157",
@@ -257,7 +273,7 @@
       "source_url": "https://www.tiktok.com/@azhyahuh/video/7714922366966566157",
       "views": 51,
       "cover_url": "covers/tiktok/7714922366966566157.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.504Z"
+      "views_updated_at": "2026-12-21T05:43:27.820Z"
     },
     {
       "video_id": "7715159328910576904",
@@ -273,7 +289,7 @@
       "source_url": "https://vt.tiktok.com/ZSsbW7aFV/",
       "views": 220,
       "cover_url": "covers/tiktok/7715159328910576904.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.209Z"
+      "views_updated_at": "2026-12-21T05:43:28.219Z"
     },
     {
       "video_id": "7715094310571592981",
@@ -287,9 +303,9 @@
       "upload_date": "2026-12-03",
       "original_url": "https://vt.tiktok.com/ZSsbAcfhy/",
       "source_url": "https://vt.tiktok.com/ZSsbAcfhy/",
-      "views": 2531,
+      "views": 2536,
       "cover_url": "covers/tiktok/7715094310571592981.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.119Z"
+      "views_updated_at": "2026-12-21T05:43:27.938Z"
     },
     {
       "video_id": "7715242434522795270",
@@ -321,7 +337,7 @@
       "source_url": "https://www.tiktok.com/@ewelina_stanek/video/7715051863846047009",
       "views": 671,
       "cover_url": "covers/tiktok/7715051863846047009.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.397Z"
+      "views_updated_at": "2026-12-21T05:43:28.028Z"
     },
     {
       "video_id": "7714987116345724199",
@@ -337,7 +353,7 @@
       "source_url": "https://vm.tiktok.com/ZN8xJLLBt/",
       "views": 272,
       "cover_url": "covers/tiktok/7714987116345724199.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.567Z"
+      "views_updated_at": "2026-12-21T05:43:27.779Z"
     },
     {
       "video_id": "7715240460612209922",
@@ -353,7 +369,23 @@
       "source_url": "https://vm.tiktok.com/ZN8xSFU4r/",
       "views": 304,
       "cover_url": "covers/tiktok/7715240460612209922.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.673Z"
+      "views_updated_at": "2026-12-21T05:43:27.983Z"
+    },
+    {
+      "video_id": "7714920611616705813",
+      "url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
+      "owner": "강미경",
+      "creator": "katherinecornielll",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "스페인",
+      "level": "Mid",
+      "upload_date": "2026-12-03",
+      "original_url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
+      "source_url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
+      "views": 1002,
+      "cover_url": "covers/tiktok/7714920611616705813.jpg",
+      "views_updated_at": "2026-12-21T05:43:28.263Z"
     },
     {
       "video_id": "7716042683936017684",
@@ -369,7 +401,7 @@
       "source_url": "https://www.tiktok.com/@monicarosalesruiz/video/7716042683936017684",
       "views": 445,
       "cover_url": "covers/tiktok/7716042683936017684.jpg",
-      "views_updated_at": "2026-12-21T01:13:55.035Z"
+      "views_updated_at": "2026-12-21T05:43:28.170Z"
     },
     {
       "video_id": "7716176827294715150",
@@ -385,7 +417,7 @@
       "source_url": "https://www.tiktok.com/@zamirakoufati/video/7716176827294715150",
       "views": 374,
       "cover_url": "covers/tiktok/7716176827294715150.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.878Z"
+      "views_updated_at": "2026-12-21T05:44:17.252Z"
     },
     {
       "video_id": "7715648450771176710",
@@ -401,7 +433,7 @@
       "source_url": "https://www.tiktok.com/@esmeveso/video/7715648450771176710",
       "views": 312,
       "cover_url": "covers/tiktok/7715648450771176710.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.151Z"
+      "views_updated_at": "2026-12-21T05:44:17.482Z"
     },
     {
       "video_id": "7715599121763011860",
@@ -417,7 +449,7 @@
       "source_url": "https://www.tiktok.com/@esmeveso/video/7715599121763011860",
       "views": 451,
       "cover_url": "covers/tiktok/7715599121763011860.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.406Z"
+      "views_updated_at": "2026-12-21T05:44:18.099Z"
     },
     {
       "video_id": "7715604510139239698",
@@ -433,7 +465,7 @@
       "source_url": "https://vt.tiktok.com/ZSsGoqRaB/",
       "views": 207,
       "cover_url": "covers/tiktok/7715604510139239698.jpg",
-      "views_updated_at": "2026-12-21T01:14:52.971Z"
+      "views_updated_at": "2026-12-21T05:44:18.237Z"
     },
     {
       "video_id": "7715547890768284948",
@@ -447,9 +479,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@wissameca/video/7715547890768284948",
       "source_url": "https://www.tiktok.com/@wissameca/video/7715547890768284948",
-      "views": 607,
+      "views": 609,
       "cover_url": "covers/tiktok/7715547890768284948.jpg",
-      "views_updated_at": "2026-12-21T01:14:52.379Z"
+      "views_updated_at": "2026-12-21T05:44:17.295Z"
     },
     {
       "video_id": "7715451814551866646",
@@ -465,7 +497,7 @@
       "source_url": "https://www.tiktok.com/@sophieinskincare/video/7715451814551866646",
       "views": 743,
       "cover_url": "covers/tiktok/7715451814551866646.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.776Z"
+      "views_updated_at": "2026-12-21T05:44:17.123Z"
     },
     {
       "video_id": "7715370047643847969",
@@ -479,9 +511,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@glowmodemom/video/7715370047643847969",
       "source_url": "https://www.tiktok.com/@glowmodemom/video/7715370047643847969",
-      "views": 3250,
+      "views": 3252,
       "cover_url": "covers/tiktok/7715370047643847969.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.066Z"
+      "views_updated_at": "2026-12-21T05:44:17.910Z"
     },
     {
       "video_id": "7715930800927132941",
@@ -495,9 +527,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@valeriaacoxta/video/7715930800927132941",
       "source_url": "https://www.tiktok.com/@valeriaacoxta/video/7715930800927132941",
-      "views": 1344,
+      "views": 1347,
       "cover_url": "covers/tiktok/7715930800927132941.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.965Z"
+      "views_updated_at": "2026-12-21T05:44:17.327Z"
     },
     {
       "video_id": "7716041207209594119",
@@ -513,7 +545,7 @@
       "source_url": "https://www.tiktok.com/@yanet_bastarc/video/7716041207209594119",
       "views": 561,
       "cover_url": "covers/tiktok/7716041207209594119.jpg",
-      "views_updated_at": "2026-12-21T01:14:52.819Z"
+      "views_updated_at": "2026-12-21T05:44:17.210Z"
     },
     {
       "video_id": "7715940158956244255",
@@ -529,7 +561,7 @@
       "source_url": "https://www.tiktok.com/@aleee_castillon/video/7715940158956244255",
       "views": 402,
       "cover_url": "covers/tiktok/7715940158956244255.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.495Z"
+      "views_updated_at": "2026-12-21T05:44:17.523Z"
     },
     {
       "video_id": "7715921389068307743",
@@ -543,9 +575,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@__asn06/video/7715921389068307743",
       "source_url": "https://www.tiktok.com/@__asn06/video/7715921389068307743",
-      "views": 166,
+      "views": 167,
       "cover_url": "covers/tiktok/7715921389068307743.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.611Z"
+      "views_updated_at": "2026-12-21T05:44:17.422Z"
     },
     {
       "video_id": "7715752251670777127",
@@ -561,7 +593,7 @@
       "source_url": "https://www.tiktok.com/@aldijanatufekcic/video/7715752251670777127",
       "views": 411,
       "cover_url": "covers/tiktok/7715752251670777127.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.868Z"
+      "views_updated_at": "2026-12-21T05:44:17.565Z"
     },
     {
       "video_id": "7715533365968964884",
@@ -575,9 +607,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@yasminetrabelsi/video/7715533365968964884",
       "source_url": "https://www.tiktok.com/@yasminetrabelsi/video/7715533365968964884",
-      "views": 1430,
+      "views": 1431,
       "cover_url": "covers/tiktok/7715533365968964884.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.235Z"
+      "views_updated_at": "2026-12-21T05:44:17.621Z"
     },
     {
       "video_id": "7715822319721139495",
@@ -593,7 +625,7 @@
       "source_url": "https://vm.tiktok.com/ZGd4ftCsM/",
       "views": 826,
       "cover_url": "covers/tiktok/7715822319721139495.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.590Z"
+      "views_updated_at": "2026-12-21T05:44:17.384Z"
     },
     {
       "video_id": "7716299339261414663",
@@ -609,7 +641,7 @@
       "source_url": "https://www.tiktok.com/@reviewby_pb/video/7716299339261414663",
       "views": 264,
       "cover_url": "covers/tiktok/7716299339261414663.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.315Z"
+      "views_updated_at": "2026-12-21T05:44:17.989Z"
     },
     {
       "video_id": "7716186418447535382",
@@ -625,7 +657,7 @@
       "source_url": "https://www.tiktok.com/@emilykaymatthews/video/7716186418447535382",
       "views": 646,
       "cover_url": "covers/tiktok/7716186418447535382.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.293Z"
+      "views_updated_at": "2026-12-21T05:44:17.707Z"
     },
     {
       "video_id": "7716308545997655304",
@@ -641,7 +673,7 @@
       "source_url": "https://www.tiktok.com/@bina...rai/video/7716308545997655304",
       "views": 562,
       "cover_url": "covers/tiktok/7716308545997655304.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.207Z"
+      "views_updated_at": "2026-12-21T05:44:17.853Z"
     },
     {
       "video_id": "7716412076566007048",
@@ -657,7 +689,7 @@
       "source_url": "https://vt.tiktok.com/ZSs3MhBvW/",
       "views": 646,
       "cover_url": "covers/tiktok/7716412076566007048.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.117Z"
+      "views_updated_at": "2026-12-21T05:44:18.039Z"
     },
     {
       "video_id": "7715932330480667943",
@@ -673,7 +705,7 @@
       "source_url": "https://www.tiktok.com/@beautydiariesbywars/video/7715932330480667943",
       "views": 3962,
       "cover_url": "covers/tiktok/7715932330480667943.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.429Z"
+      "views_updated_at": "2026-12-21T05:44:17.662Z"
     },
     {
       "video_id": "7716253509330423047",
@@ -689,7 +721,7 @@
       "source_url": "https://www.tiktok.com/@punamshrestha020/video/7716253509330423047",
       "views": 14000,
       "cover_url": "covers/tiktok/7716253509330423047.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.946Z"
+      "views_updated_at": "2026-12-21T05:44:17.744Z"
     },
     {
       "video_id": "7716602374055398663",
@@ -703,9 +735,9 @@
       "upload_date": "2026-12-07",
       "original_url": "https://vt.tiktok.com/ZSsweUUcS/",
       "source_url": "https://vt.tiktok.com/ZSsweUUcS/",
-      "views": 180,
+      "views": 181,
       "cover_url": "covers/tiktok/7716602374055398663.jpg",
-      "views_updated_at": "2026-12-21T01:14:53.676Z"
+      "views_updated_at": "2026-12-21T05:44:18.195Z"
     },
     {
       "video_id": "7716566968224058646",
@@ -721,7 +753,7 @@
       "source_url": "https://www.tiktok.com/@valery.vanity/video/7716566968224058646",
       "views": 742,
       "cover_url": "covers/tiktok/7716566968224058646.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.793Z"
+      "views_updated_at": "2026-12-21T05:44:18.276Z"
     },
     {
       "video_id": "7716673588983581985",
@@ -737,7 +769,7 @@
       "source_url": "https://www.tiktok.com/@finding_balance11/video/7716673588983581985",
       "views": 414,
       "cover_url": "covers/tiktok/7716673588983581985.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.033Z"
+      "views_updated_at": "2026-12-21T05:44:17.808Z"
     },
     {
       "video_id": "7716178934605417748",
@@ -753,7 +785,7 @@
       "source_url": "https://www.tiktok.com/@eucahv/video/7716178934605417748",
       "views": 474,
       "cover_url": "covers/tiktok/7716178934605417748.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.517Z"
+      "views_updated_at": "2026-12-21T05:44:18.138Z"
     },
     {
       "video_id": "7716634345909275926",
@@ -769,7 +801,7 @@
       "source_url": "https://www.tiktok.com/@lovella.szczubial/video/7716634345909275926",
       "views": 667,
       "cover_url": "covers/tiktok/7716634345909275926.jpg",
-      "views_updated_at": "2026-12-21T01:14:54.701Z"
+      "views_updated_at": "2026-12-21T05:44:17.954Z"
     },
     {
       "video_id": "7716459057741171986",
@@ -785,7 +817,7 @@
       "source_url": "https://www.tiktok.com/@dannahsofia/video/7716459057741171986",
       "views": 174,
       "cover_url": "covers/tiktok/7716459057741171986.jpg",
-      "views_updated_at": "2026-12-21T01:16:47.824Z"
+      "views_updated_at": "2026-12-21T05:45:43.859Z"
     },
     {
       "video_id": "7716966051732278548",
@@ -801,7 +833,7 @@
       "source_url": "https://www.tiktok.com/@yadh_a/video/7716966051732278548",
       "views": 169,
       "cover_url": "covers/tiktok/7716966051732278548.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.695Z"
+      "views_updated_at": "2026-12-21T05:45:43.923Z"
     },
     {
       "video_id": "7716891242717564182",
@@ -817,7 +849,7 @@
       "source_url": "https://www.tiktok.com/@justyertypicalgal/video/7716891242717564182",
       "views": 360,
       "cover_url": "covers/tiktok/7716891242717564182.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.251Z"
+      "views_updated_at": "2026-12-21T05:45:44.532Z"
     },
     {
       "video_id": "7716927394229013799",
@@ -833,7 +865,7 @@
       "source_url": "https://www.tiktok.com/@jessiejeffries/video/7716927394229013799",
       "views": 204,
       "cover_url": "covers/tiktok/7716927394229013799.jpg",
-      "views_updated_at": "2026-12-21T01:16:47.925Z"
+      "views_updated_at": "2026-12-21T05:45:43.589Z"
     },
     {
       "video_id": "7716972714086403350",
@@ -849,7 +881,7 @@
       "source_url": "https://www.tiktok.com/@clarisa_evas/video/7716972714086403350",
       "views": 596,
       "cover_url": "covers/tiktok/7716972714086403350.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.781Z"
+      "views_updated_at": "2026-12-21T05:45:44.101Z"
     },
     {
       "video_id": "7717044830701964566",
@@ -865,7 +897,7 @@
       "source_url": "https://www.tiktok.com/@tristestoy/video/7717044830701964566",
       "views": 480,
       "cover_url": "covers/tiktok/7717044830701964566.jpg",
-      "views_updated_at": "2026-12-21T01:16:47.738Z"
+      "views_updated_at": "2026-12-21T05:45:44.050Z"
     },
     {
       "video_id": "7716994103220686102",
@@ -881,7 +913,7 @@
       "source_url": "https://www.tiktok.com/@_iamdunni_/video/7716994103220686102",
       "views": 320,
       "cover_url": "covers/tiktok/7716994103220686102.jpg",
-      "views_updated_at": "2026-12-21T01:16:47.323Z"
+      "views_updated_at": "2026-12-21T05:45:44.407Z"
     },
     {
       "video_id": "7716588931852094742",
@@ -897,7 +929,7 @@
       "source_url": "https://www.tiktok.com/@rose.in.wales/video/7716588931852094742",
       "views": 225,
       "cover_url": "covers/tiktok/7716588931852094742.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.004Z"
+      "views_updated_at": "2026-12-21T05:45:44.618Z"
     },
     {
       "video_id": "7708820274078092566",
@@ -913,7 +945,7 @@
       "source_url": "https://www.tiktok.com/@justyertypicalgal/video/7708820274078092566",
       "views": 55,
       "cover_url": "covers/tiktok/7708820274078092566.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.415Z"
+      "views_updated_at": "2026-12-21T05:45:43.698Z"
     },
     {
       "video_id": "7717293546239282439",
@@ -929,7 +961,7 @@
       "source_url": "https://www.tiktok.com/@waju_o/video/7717293546239282439",
       "views": 336,
       "cover_url": "covers/tiktok/7717293546239282439.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.609Z"
+      "views_updated_at": "2026-12-21T05:45:44.214Z"
     },
     {
       "video_id": "7717249772406492424",
@@ -945,7 +977,7 @@
       "source_url": "https://www.tiktok.com/@blackboysdiary/video/7717249772406492424",
       "views": 9058,
       "cover_url": "covers/tiktok/7717249772406492424.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.826Z"
+      "views_updated_at": "2026-12-21T05:45:44.747Z"
     },
     {
       "video_id": "7717219618678459687",
@@ -961,7 +993,7 @@
       "source_url": "https://www.tiktok.com/@mariapriore3/video/7717219618678459687",
       "views": 235,
       "cover_url": "covers/tiktok/7717219618678459687.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.182Z"
+      "views_updated_at": "2026-12-21T05:45:43.811Z"
     },
     {
       "video_id": "7717334777816468769",
@@ -975,9 +1007,9 @@
       "upload_date": "2026-12-09",
       "original_url": "https://www.tiktok.com/@samanthafxye/video/7717334777816468769",
       "source_url": "https://www.tiktok.com/@samanthafxye/video/7717334777816468769",
-      "views": 508,
+      "views": 512,
       "cover_url": "covers/tiktok/7717334777816468769.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.522Z"
+      "views_updated_at": "2026-12-21T05:45:43.775Z"
     },
     {
       "video_id": "7717499580736195848",
@@ -991,9 +1023,9 @@
       "upload_date": "2026-12-09",
       "original_url": "https://www.tiktok.com/@imthanicos/video/7717499580736195848",
       "source_url": "https://www.tiktok.com/@imthanicos/video/7717499580736195848",
-      "views": 189,
+      "views": 191,
       "cover_url": "covers/tiktok/7717499580736195848.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.099Z"
+      "views_updated_at": "2026-12-21T05:45:44.657Z"
     },
     {
       "video_id": "7717829303605693709",
@@ -1007,9 +1039,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@softsakuras/video/7717829303605693709",
       "source_url": "https://www.tiktok.com/@softsakuras/video/7717829303605693709",
-      "views": 280,
+      "views": 284,
       "cover_url": "covers/tiktok/7717829303605693709.jpg",
-      "views_updated_at": "2026-12-21T01:16:50.008Z"
+      "views_updated_at": "2026-12-21T05:45:43.971Z"
     },
     {
       "video_id": "7717074292151799060",
@@ -1025,7 +1057,7 @@
       "source_url": "https://www.tiktok.com/@bere.hylix/video/7717074292151799060",
       "views": 98,
       "cover_url": "covers/tiktok/7717074292151799060.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.167Z"
+      "views_updated_at": "2026-12-21T05:45:44.009Z"
     },
     {
       "video_id": "7717910256868723988",
@@ -1041,7 +1073,7 @@
       "source_url": "https://www.tiktok.com/@jesschavez664/video/7717910256868723988",
       "views": 152,
       "cover_url": "covers/tiktok/7717910256868723988.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.287Z"
+      "views_updated_at": "2026-12-21T05:45:44.181Z"
     },
     {
       "video_id": "7717753530542558486",
@@ -1057,7 +1089,7 @@
       "source_url": "https://www.tiktok.com/@thelinda_aj/video/7717753530542558486",
       "views": 248,
       "cover_url": "covers/tiktok/7717753530542558486.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.509Z"
+      "views_updated_at": "2026-12-21T05:45:44.356Z"
     },
     {
       "video_id": "7718053143967321352",
@@ -1073,7 +1105,7 @@
       "source_url": "https://www.tiktok.com/@sams_shoppingaddiction/video/7718053143967321352",
       "views": 258,
       "cover_url": "covers/tiktok/7718053143967321352.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.344Z"
+      "views_updated_at": "2026-12-21T05:45:44.270Z"
     },
     {
       "video_id": "7718063194723437857",
@@ -1089,7 +1121,7 @@
       "source_url": "https://www.tiktok.com/@my.cozydiary/video/7718063194723437857",
       "views": 717,
       "cover_url": "covers/tiktok/7718063194723437857.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.436Z"
+      "views_updated_at": "2026-12-21T05:45:44.494Z"
     },
     {
       "video_id": "7718512283025984789",
@@ -1103,9 +1135,9 @@
       "upload_date": "2026-12-12",
       "original_url": "https://www.tiktok.com/@glowwithlavi/video/7718512283025984789",
       "source_url": "https://www.tiktok.com/@glowwithlavi/video/7718512283025984789",
-      "views": 570,
+      "views": 571,
       "cover_url": "covers/tiktok/7718512283025984789.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.739Z"
+      "views_updated_at": "2026-12-21T05:45:44.457Z"
     },
     {
       "video_id": "7718359857090317574",
@@ -1119,9 +1151,9 @@
       "upload_date": "2026-12-12",
       "original_url": "https://www.tiktok.com/@albertmlv_/video/7718359857090317574",
       "source_url": "https://www.tiktok.com/@albertmlv_/video/7718359857090317574",
-      "views": 239,
+      "views": 240,
       "cover_url": "covers/tiktok/7718359857090317574.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.870Z"
+      "views_updated_at": "2026-12-21T05:45:44.575Z"
     },
     {
       "video_id": "7718202890195701031",
@@ -1135,9 +1167,9 @@
       "upload_date": "2026-12-12",
       "original_url": "https://www.tiktok.com/@jjj.yasamin/video/7718202890195701031",
       "source_url": "https://www.tiktok.com/@jjj.yasamin/video/7718202890195701031",
-      "views": 684,
+      "views": 685,
       "cover_url": "covers/tiktok/7718202890195701031.jpg",
-      "views_updated_at": "2026-12-21T01:16:48.980Z"
+      "views_updated_at": "2026-12-21T05:45:44.703Z"
     },
     {
       "video_id": "7718910600813858087",
@@ -1153,7 +1185,7 @@
       "source_url": "https://www.tiktok.com/@magdanowak06/video/7718910600813858087",
       "views": 264,
       "cover_url": "covers/tiktok/7718910600813858087.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.919Z"
+      "views_updated_at": "2026-12-21T05:45:44.320Z"
     },
     {
       "video_id": "7718850587235732769",
@@ -1169,7 +1201,7 @@
       "source_url": "https://www.tiktok.com/@nonozer/video/7718850587235732769",
       "views": 755,
       "cover_url": "covers/tiktok/7718850587235732769.jpg",
-      "views_updated_at": "2026-12-21T01:16:49.071Z"
+      "views_updated_at": "2026-12-21T05:45:44.790Z"
     },
     {
       "video_id": "7718872277097450791",
@@ -1183,9 +1215,9 @@
       "upload_date": "2026-12-13",
       "original_url": "https://www.tiktok.com/@lilouchrg/video/7718872277097450791",
       "source_url": "https://www.tiktok.com/@lilouchrg/video/7718872277097450791",
-      "views": 853,
+      "views": 858,
       "cover_url": "covers/tiktok/7718872277097450791.jpg",
-      "views_updated_at": "2026-12-21T01:18:11.649Z"
+      "views_updated_at": "2026-12-21T05:47:28.671Z"
     },
     {
       "video_id": "7718946742850293031",
@@ -1201,7 +1233,7 @@
       "source_url": "https://www.tiktok.com/@yalosworld/video/7718946742850293031",
       "views": 328,
       "cover_url": "covers/tiktok/7718946742850293031.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.990Z"
+      "views_updated_at": "2026-12-21T05:47:28.907Z"
     },
     {
       "video_id": "7719300994621836564",
@@ -1215,9 +1247,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@emmiereviews/video/7719300994621836564",
       "source_url": "https://www.tiktok.com/@emmiereviews/video/7719300994621836564",
-      "views": 922,
+      "views": 923,
       "cover_url": "covers/tiktok/7719300994621836564.jpg",
-      "views_updated_at": "2026-12-21T01:18:11.362Z"
+      "views_updated_at": "2026-12-21T05:47:28.589Z"
     },
     {
       "video_id": "7719286716661599521",
@@ -1233,7 +1265,7 @@
       "source_url": "https://www.tiktok.com/@user212120005/video/7719286716661599521",
       "views": 389,
       "cover_url": "covers/tiktok/7719286716661599521.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.463Z"
+      "views_updated_at": "2026-12-21T05:47:28.333Z"
     },
     {
       "video_id": "7719258837227670823",
@@ -1249,7 +1281,7 @@
       "source_url": "https://www.tiktok.com/@skincare.lover.xo/video/7719258837227670823",
       "views": 328,
       "cover_url": "covers/tiktok/7719258837227670823.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.257Z"
+      "views_updated_at": "2026-12-21T05:47:29.002Z"
     },
     {
       "video_id": "7719181486292815156",
@@ -1265,7 +1297,7 @@
       "source_url": "https://www.tiktok.com/@maruchancc/video/7719181486292815156",
       "views": 514,
       "cover_url": "covers/tiktok/7719181486292815156.jpg",
-      "views_updated_at": "2026-12-21T01:18:11.961Z"
+      "views_updated_at": "2026-12-21T05:47:28.298Z"
     },
     {
       "video_id": "7719347262899375378",
@@ -1279,9 +1311,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@lajessikitaa/video/7719347262899375378",
       "source_url": "https://www.tiktok.com/@lajessikitaa/video/7719347262899375378",
-      "views": 208,
+      "views": 211,
       "cover_url": "covers/tiktok/7719347262899375378.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.819Z"
+      "views_updated_at": "2026-12-21T05:47:28.224Z"
     },
     {
       "video_id": "7719332095373397269",
@@ -1295,9 +1327,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@jimenaacarrera/video/7719332095373397269",
       "source_url": "https://www.tiktok.com/@jimenaacarrera/video/7719332095373397269",
-      "views": 323,
+      "views": 327,
       "cover_url": "covers/tiktok/7719332095373397269.jpg",
-      "views_updated_at": "2026-12-21T01:18:11.732Z"
+      "views_updated_at": "2026-12-21T05:47:29.209Z"
     },
     {
       "video_id": "7719627828886654229",
@@ -1311,9 +1343,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@lupspot/video/7719627828886654229",
       "source_url": "https://www.tiktok.com/@lupspot/video/7719627828886654229",
-      "views": 165,
+      "views": 167,
       "cover_url": "covers/tiktok/7719627828886654229.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.374Z"
+      "views_updated_at": "2026-12-21T05:47:28.451Z"
     },
     {
       "video_id": "7718077044449365270",
@@ -1329,7 +1361,7 @@
       "source_url": "https://www.tiktok.com/@maariavh/video/7718077044449365270",
       "views": 307,
       "cover_url": "covers/tiktok/7718077044449365270.jpg",
-      "views_updated_at": "2026-12-21T01:18:11.873Z"
+      "views_updated_at": "2026-12-21T05:47:28.544Z"
     },
     {
       "video_id": "7719506582832172291",
@@ -1343,9 +1375,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@jollibarbie/video/7719506582832172291",
       "source_url": "https://www.tiktok.com/@jollibarbie/video/7719506582832172291",
-      "views": 373,
+      "views": 377,
       "cover_url": "covers/tiktok/7719506582832172291.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.734Z"
+      "views_updated_at": "2026-12-21T05:47:29.126Z"
     },
     {
       "video_id": "7719593751764634902",
@@ -1359,9 +1391,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@jeflinejacob/video/7719593751764634902",
       "source_url": "https://www.tiktok.com/@jeflinejacob/video/7719593751764634902",
-      "views": 479,
+      "views": 483,
       "cover_url": "covers/tiktok/7719593751764634902.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.076Z"
+      "views_updated_at": "2026-12-21T05:47:28.631Z"
     },
     {
       "video_id": "7719736612980149525",
@@ -1375,9 +1407,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@charlyn.quintela/video/7719736612980149525",
       "source_url": "https://www.tiktok.com/@charlyn.quintela/video/7719736612980149525",
-      "views": 269,
+      "views": 271,
       "cover_url": "covers/tiktok/7719736612980149525.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.167Z"
+      "views_updated_at": "2026-12-21T05:47:28.395Z"
     },
     {
       "video_id": "7719739395795848479",
@@ -1391,9 +1423,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@lannyprates/video/7719739395795848479",
       "source_url": "https://www.tiktok.com/@lannyprates/video/7719739395795848479",
-      "views": 105,
+      "views": 106,
       "cover_url": "covers/tiktok/7719739395795848479.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.579Z"
+      "views_updated_at": "2026-12-21T05:47:28.836Z"
     },
     {
       "video_id": "7719764553248083213",
@@ -1407,9 +1439,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@xocchhii/video/7719764553248083213",
       "source_url": "https://www.tiktok.com/@xocchhii/video/7719764553248083213",
-      "views": 482,
+      "views": 485,
       "cover_url": "covers/tiktok/7719764553248083213.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.496Z"
+      "views_updated_at": "2026-12-21T05:47:28.491Z"
     },
     {
       "video_id": "7719703121261350183",
@@ -1425,7 +1457,7 @@
       "source_url": "https://www.tiktok.com/@kellyjakey/video/7719703121261350183",
       "views": 251,
       "cover_url": "covers/tiktok/7719703121261350183.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.403Z"
+      "views_updated_at": "2026-12-21T05:47:29.168Z"
     },
     {
       "video_id": "7719894081895157014",
@@ -1439,9 +1471,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@klbeauty28/video/7719894081895157014",
       "source_url": "https://www.tiktok.com/@klbeauty28/video/7719894081895157014",
-      "views": 279,
+      "views": 280,
       "cover_url": "covers/tiktok/7719894081895157014.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.553Z"
+      "views_updated_at": "2026-12-21T05:47:28.791Z"
     },
     {
       "video_id": "7720286189835570454",
@@ -1457,7 +1489,7 @@
       "source_url": "https://www.tiktok.com/@sophskincare__/video/7720286189835570454",
       "views": 304,
       "cover_url": "covers/tiktok/7720286189835570454.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.648Z"
+      "views_updated_at": "2026-12-21T05:47:28.707Z"
     },
     {
       "video_id": "7720398870613658902",
@@ -1471,9 +1503,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@hauwa8790/video/7720398870613658902",
       "source_url": "https://www.tiktok.com/@hauwa8790/video/7720398870613658902",
-      "views": 361,
+      "views": 364,
       "cover_url": "covers/tiktok/7720398870613658902.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.313Z"
+      "views_updated_at": "2026-12-21T05:47:28.951Z"
     },
     {
       "video_id": "7715924858147704103",
@@ -1489,7 +1521,7 @@
       "source_url": "https://www.tiktok.com/@chiara.ugc.creat/video/7715924858147704103",
       "views": 264,
       "cover_url": "covers/tiktok/7715924858147704103.jpg",
-      "views_updated_at": "2026-12-21T01:18:12.896Z"
+      "views_updated_at": "2026-12-21T05:47:28.750Z"
     },
     {
       "video_id": "7716295021212847393",
@@ -1505,7 +1537,7 @@
       "source_url": "https://www.tiktok.com/@ugccalabre_/video/7716295021212847393",
       "views": 384,
       "cover_url": "covers/tiktok/7716295021212847393.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.743Z"
+      "views_updated_at": "2026-12-21T05:47:28.876Z"
     },
     {
       "video_id": "7716264249638669607",
@@ -1521,7 +1553,7 @@
       "source_url": "https://www.tiktok.com/@alessiamagagnino/video/7716264249638669607",
       "views": 461,
       "cover_url": "covers/tiktok/7716264249638669607.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.833Z"
+      "views_updated_at": "2026-12-21T05:47:29.043Z"
     },
     {
       "video_id": "7716638570731162913",
@@ -1535,9 +1567,9 @@
       "upload_date": "2026-12-07",
       "original_url": "https://www.tiktok.com/@giuliadecrescenzo/video/7716638570731162913",
       "source_url": "https://www.tiktok.com/@giuliadecrescenzo/video/7716638570731162913",
-      "views": 573,
+      "views": 577,
       "cover_url": "covers/tiktok/7716638570731162913.jpg",
-      "views_updated_at": "2026-12-21T01:18:13.219Z"
+      "views_updated_at": "2026-12-21T05:47:29.084Z"
     },
     {
       "video_id": "7716570145761676577",
@@ -1553,7 +1585,7 @@
       "source_url": "https://www.tiktok.com/@giorgialamia/video/7716570145761676577",
       "views": 458,
       "cover_url": "covers/tiktok/7716570145761676577.jpg",
-      "views_updated_at": "2026-12-21T01:18:57.977Z"
+      "views_updated_at": "2026-12-21T05:48:06.049Z"
     },
     {
       "video_id": "7716987819851386118",
@@ -1567,9 +1599,9 @@
       "upload_date": "2026-12-08",
       "original_url": "https://www.tiktok.com/@kokocurated/video/7716987819851386118",
       "source_url": "https://www.tiktok.com/@kokocurated/video/7716987819851386118",
-      "views": 2142,
+      "views": 2158,
       "cover_url": "covers/tiktok/7716987819851386118.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.873Z"
+      "views_updated_at": "2026-12-21T05:48:06.106Z"
     },
     {
       "video_id": "7717011804441939233",
@@ -1585,7 +1617,7 @@
       "source_url": "https://www.tiktok.com/@glowwithgiogio/video/7717011804441939233",
       "views": 319,
       "cover_url": "covers/tiktok/7717011804441939233.jpg",
-      "views_updated_at": "2026-12-21T01:18:58.859Z"
+      "views_updated_at": "2026-12-21T05:48:06.360Z"
     },
     {
       "video_id": "7717331340663835943",
@@ -1599,9 +1631,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@lucalipomi/video/7717331340663835943",
       "source_url": "https://www.tiktok.com/@lucalipomi/video/7717331340663835943",
-      "views": 502,
+      "views": 504,
       "cover_url": "covers/tiktok/7717331340663835943.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.189Z"
+      "views_updated_at": "2026-12-21T05:48:06.248Z"
     },
     {
       "video_id": "7717784390239128865",
@@ -1617,7 +1649,7 @@
       "source_url": "https://www.tiktok.com/@florencia_dure/video/7717784390239128865",
       "views": 239,
       "cover_url": "covers/tiktok/7717784390239128865.jpg",
-      "views_updated_at": "2026-12-21T01:18:58.287Z"
+      "views_updated_at": "2026-12-21T05:48:06.002Z"
     },
     {
       "video_id": "7717649168403156257",
@@ -1633,7 +1665,7 @@
       "source_url": "https://www.tiktok.com/@beautylovenarmy/video/7717649168403156257",
       "views": 312,
       "cover_url": "covers/tiktok/7717649168403156257.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.549Z"
+      "views_updated_at": "2026-12-21T05:48:05.928Z"
     },
     {
       "video_id": "7717985858451754279",
@@ -1647,9 +1679,9 @@
       "upload_date": "2026-12-11",
       "original_url": "https://www.tiktok.com/@francescanicolettiii/video/7717985858451754279",
       "source_url": "https://www.tiktok.com/@francescanicolettiii/video/7717985858451754279",
-      "views": 290,
+      "views": 291,
       "cover_url": "covers/tiktok/7717985858451754279.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.829Z"
+      "views_updated_at": "2026-12-21T05:48:06.161Z"
     },
     {
       "video_id": "7717985125950115094",
@@ -1665,7 +1697,7 @@
       "source_url": "https://www.tiktok.com/@.heyitsjosephine/video/7717985125950115094",
       "views": 621,
       "cover_url": "covers/tiktok/7717985125950115094.jpg",
-      "views_updated_at": "2026-12-21T01:18:58.566Z"
+      "views_updated_at": "2026-12-21T05:48:06.943Z"
     },
     {
       "video_id": "7718343138569358631",
@@ -1681,7 +1713,7 @@
       "source_url": "https://www.tiktok.com/@danielle.ugc.crea/video/7718343138569358631",
       "views": 311,
       "cover_url": "covers/tiktok/7718343138569358631.jpg",
-      "views_updated_at": "2026-12-21T01:18:58.708Z"
+      "views_updated_at": "2026-12-21T05:48:07.017Z"
     },
     {
       "video_id": "7718867404071226657",
@@ -1697,7 +1729,7 @@
       "source_url": "https://www.tiktok.com/@aurorapagliaro/video/7718867404071226657",
       "views": 414,
       "cover_url": "covers/tiktok/7718867404071226657.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.636Z"
+      "views_updated_at": "2026-12-21T05:48:06.658Z"
     },
     {
       "video_id": "7718882946878311710",
@@ -1711,9 +1743,9 @@
       "upload_date": "2026-12-13",
       "original_url": "https://www.tiktok.com/@dixie.j.miller/video/7718882946878311710",
       "source_url": "https://www.tiktok.com/@dixie.j.miller/video/7718882946878311710",
-      "views": 324,
+      "views": 327,
       "cover_url": "covers/tiktok/7718882946878311710.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.273Z"
+      "views_updated_at": "2026-12-21T05:48:06.205Z"
     },
     {
       "video_id": "7718740416366972182",
@@ -1729,7 +1761,7 @@
       "source_url": "https://www.tiktok.com/@chamlingrai2007/video/7718740416366972182",
       "views": 393,
       "cover_url": "covers/tiktok/7718740416366972182.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.457Z"
+      "views_updated_at": "2026-12-21T05:48:06.444Z"
     },
     {
       "video_id": "7719161191649611041",
@@ -1745,7 +1777,7 @@
       "source_url": "https://www.tiktok.com/@skincarecodes/video/7719161191649611041",
       "views": 737,
       "cover_url": "covers/tiktok/7719161191649611041.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.365Z"
+      "views_updated_at": "2026-12-21T05:48:06.302Z"
     },
     {
       "video_id": "7717289998218808579",
@@ -1759,9 +1791,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@francesca_aru/video/7717289998218808579",
       "source_url": "https://www.tiktok.com/@francesca_aru/video/7717289998218808579",
-      "views": 372,
+      "views": 373,
       "cover_url": "covers/tiktok/7717289998218808579.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.096Z"
+      "views_updated_at": "2026-12-21T05:48:06.396Z"
     },
     {
       "video_id": "7719195927701032225",
@@ -1777,7 +1809,7 @@
       "source_url": "https://www.tiktok.com/@giorgiaaemme/video/7719195927701032225",
       "views": 382,
       "cover_url": "covers/tiktok/7719195927701032225.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.112Z"
+      "views_updated_at": "2026-12-21T05:48:06.880Z"
     },
     {
       "video_id": "7715791119157611809",
@@ -1793,7 +1825,7 @@
       "source_url": "https://www.tiktok.com/@chiaraitaliano1/video/7715791119157611809",
       "views": 472,
       "cover_url": "covers/tiktok/7715791119157611809.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.911Z"
+      "views_updated_at": "2026-12-21T05:48:06.579Z"
     },
     {
       "video_id": "7719599716865969447",
@@ -1809,7 +1841,7 @@
       "source_url": "https://www.tiktok.com/@gretac83_03/video/7719599716865969447",
       "views": 402,
       "cover_url": "covers/tiktok/7719599716865969447.jpg",
-      "views_updated_at": "2026-12-21T01:18:59.732Z"
+      "views_updated_at": "2026-12-21T05:48:06.483Z"
     },
     {
       "video_id": "7719968509668658454",
@@ -1825,7 +1857,7 @@
       "source_url": "https://www.tiktok.com/@sujatadaily_uk/video/7719968509668658454",
       "views": 250,
       "cover_url": "covers/tiktok/7719968509668658454.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.008Z"
+      "views_updated_at": "2026-12-21T05:48:06.614Z"
     },
     {
       "video_id": "7719917543342869799",
@@ -1841,7 +1873,7 @@
       "source_url": "https://www.tiktok.com/@sabrinauricchio/video/7719917543342869799",
       "views": 370,
       "cover_url": "covers/tiktok/7719917543342869799.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.609Z"
+      "views_updated_at": "2026-12-21T05:48:06.546Z"
     },
     {
       "video_id": "7719943287695609121",
@@ -1855,9 +1887,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@txtatyana/video/7719943287695609121",
       "source_url": "https://www.tiktok.com/@txtatyana/video/7719943287695609121",
-      "views": 319,
+      "views": 320,
       "cover_url": "covers/tiktok/7719943287695609121.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.689Z"
+      "views_updated_at": "2026-12-21T05:48:06.700Z"
     },
     {
       "video_id": "7719894516462931222",
@@ -1873,7 +1905,7 @@
       "source_url": "https://www.tiktok.com/@horvath.panna/video/7719894516462931222",
       "views": 802,
       "cover_url": "covers/tiktok/7719894516462931222.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.207Z"
+      "views_updated_at": "2026-12-21T05:48:06.981Z"
     },
     {
       "video_id": "7719788009113128214",
@@ -1887,9 +1919,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@joyobioma33/video/7719788009113128214",
       "source_url": "https://www.tiktok.com/@joyobioma33/video/7719788009113128214",
-      "views": 335,
+      "views": 336,
       "cover_url": "covers/tiktok/7719788009113128214.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.787Z"
+      "views_updated_at": "2026-12-21T05:48:06.748Z"
     },
     {
       "video_id": "7720049827450490125",
@@ -1905,7 +1937,7 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7720049827450490125",
       "views": 414,
       "cover_url": "covers/tiktok/7720049827450490125.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.416Z"
+      "views_updated_at": "2026-12-21T05:48:06.790Z"
     },
     {
       "video_id": "7720070217111588127",
@@ -1921,7 +1953,7 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7720070217111588127",
       "views": 527,
       "cover_url": "covers/tiktok/7720070217111588127.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.299Z"
+      "views_updated_at": "2026-12-21T05:48:06.837Z"
     },
     {
       "video_id": "7720109172099910942",
@@ -1937,7 +1969,7 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7720109172099910942",
       "views": 26,
       "cover_url": "covers/tiktok/7720109172099910942.jpg",
-      "views_updated_at": "2026-12-21T01:19:00.522Z"
+      "views_updated_at": "2026-12-21T05:48:07.060Z"
     },
     {
       "video_id": "7720392213049625876",
@@ -1951,9 +1983,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@smritee_07/video/7720392213049625876",
       "source_url": "https://www.tiktok.com/@smritee_07/video/7720392213049625876",
-      "views": 396,
+      "views": 398,
       "cover_url": "covers/tiktok/7720392213049625876.jpg",
-      "views_updated_at": "2026-12-21T01:19:20.732Z"
+      "views_updated_at": "2026-12-21T05:48:38.052Z"
     },
     {
       "video_id": "7719476984958569761",
@@ -1967,9 +1999,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@lucyskinbeauty/video/7719476984958569761",
       "source_url": "https://www.tiktok.com/@lucyskinbeauty/video/7719476984958569761",
-      "views": 605,
+      "views": 606,
       "cover_url": "covers/tiktok/7719476984958569761.jpg",
-      "views_updated_at": "2026-12-21T01:19:20.169Z"
+      "views_updated_at": "2026-12-21T05:48:37.923Z"
     },
     {
       "video_id": "7720262447529037095",
@@ -1983,41 +2015,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@lookinglazedonut/video/7720262447529037095",
       "source_url": "https://www.tiktok.com/@lookinglazedonut/video/7720262447529037095",
-      "views": 705,
+      "views": 712,
       "cover_url": "covers/tiktok/7720262447529037095.jpg",
-      "views_updated_at": "2026-12-21T01:19:20.646Z"
-    },
-    {
-      "video_id": "7718981275196853517",
-      "url": "https://www.tiktok.com/@jhocrist/video/7718981275196853517",
-      "owner": "강미경",
-      "creator": "jhocrist",
-      "platform": "TikTok",
-      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
-      "country": "미국",
-      "level": "Nano",
-      "upload_date": "2026-12-14",
-      "original_url": "https://www.tiktok.com/@jhocrist/video/7718981275196853517",
-      "source_url": "https://www.tiktok.com/@jhocrist/video/7718981275196853517",
-      "views": 654,
-      "cover_url": "covers/tiktok/7718981275196853517.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.165Z"
-    },
-    {
-      "video_id": "7714920611616705813",
-      "url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
-      "owner": "강미경",
-      "creator": "katherinecornielll",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "스페인",
-      "level": "Mid",
-      "upload_date": "2026-12-03",
-      "original_url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
-      "source_url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
-      "views": 997,
-      "cover_url": "covers/tiktok/7714920611616705813.jpg",
-      "views_updated_at": "2026-12-21T01:13:54.878Z"
+      "views_updated_at": "2026-12-21T05:48:38.008Z"
     }
   ]
 }
