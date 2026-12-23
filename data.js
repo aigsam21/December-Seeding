@@ -1,50 +1,51 @@
+
 const DATA = {
   "owner": [
-    ["강미경", 75, 109],
-    ["신유", 40, 50],
-    ["유연식", 39, 55]
+    ["강미경", 81, 119],
+    ["신유", 46, 59],
+    ["유연식", 39, 56]
   ],
   "country": [
-    ["미국", 20, 26],
-    ["캐나다", 13, 17],
-    ["멕시코", 21, 33],
-    ["영국", 29, 39],
-    ["이탈리아", 24, 34],
+    ["미국", 21, 27],
+    ["캐나다", 13, 19],
+    ["멕시코", 24, 38],
+    ["영국", 30, 40],
+    ["이탈리아", 29, 41],
     ["폴란드", 9, 11],
-    ["스페인", 16, 25],
+    ["스페인", 17, 27],
     ["네덜란드", 4, 4],
-    ["독일", 9, 13],
+    ["독일", 10, 15],
     ["프랑스", 9, 12]
   ],
   "product": [
-    ["Cemenrete Calcium Multi Balm", 18, 29],
-    ["Peel Shot Black Rice Ampoule", 90, 122],
-    ["Peel Shot Kojic Acid Turmeric Body Spray", 45, 62],
+    ["Cemenrete Calcium Multi Balm", 22, 35],
+    ["Peel Shot Black Rice Ampoule", 96, 131],
+    ["Peel Shot Kojic Acid Turmeric Body Spray", 47, 67],
     ["Peel Shot White Rice Ampoule", 1, 1]
   ],
   "platform": [
-    ["Instagram", 48, 48],
-    ["TikTok", 148, 158],
+    ["Instagram", 53, 53],
+    ["TikTok", 160, 173],
     ["기타", 8, 8]
   ],
   "venn": {
-    "tiktokOnly": 104,
+    "tiktokOnly": 111,
     "instagramOnly": 6,
-    "bothOnly": 36,
+    "bothOnly": 41,
     "allThree": 6,
     "tiktokOther": 2,
     "instagramOther": 0,
     "otherOnly": 0
   },
   "level": [
-    ["Nano", 131],
-    ["Micro", 20],
-    ["Mid", 3],
+    ["Nano", 141],
+    ["Micro", 21],
+    ["Mid", 4],
     ["Macro", 0],
     ["미확인", 0]
   ],
   "total": [
-    154,
-    214
+    166,
+    234
   ]
 };
