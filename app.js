@@ -37,11 +37,7 @@ ${cells.map(x => `<td>${x}</td>`).join('')}
 </table>
 </div>`;
 
-const owners = ['강미경', '신유', '유연식']
-    .map(n =>
-        (DATA.owner || []).find(r => r[0] === n)
-        || [n, 0, 0]
-    );
+const owners = ['강미경', '신유', '유연식'];
 
 const total = DATA.total || [0, 0];
 
@@ -91,25 +87,15 @@ ${heading('01', '12월 콘텐츠 및 크리에이터 현황')}
 
 <p class="note">월별 콘텐츠 / 크리에이터 수</p>
 
-${table(
-    [
-        '담당자',
-        ...Array.from(
-            {length: 8},
-            (_, i) => `${i+5}월<small>콘텐츠 / 크리에이터</small>`
-        )
-    ],
-    hist.map((a, i) => [
-        i === 3 ? 'total' : '',
-        i === 3 ? 'TOTAL' : owners[i][0],
-        ...pairs([
-            ...a,
-            ...(i === 3
-                ? [total[1], total[0]]
-                : [owners[i][2], owners[i][1]])
-        ])
-    ])
-)}
+<div class="scroll">
+<table>
+<thead><tr><th>담당자</th>${Array.from({length:8}, (_, i) => `<th>${i+5}월<small>콘텐츠 / 크리에이터</small></th>`).join('')}</tr></thead>
+<tbody>
+${hist.map((a,i) => `<tr class="${i===3?'total':''}"><td>${i===3?'TOTAL':owners[i]}</td>${pairs(a).map(x=>`<td>${x}</td>`).join('')}${i===0?'<td rowspan="3" style="text-align:center;vertical-align:middle;font-weight:bold">본사</td>':i===3?`<td>${pairs([total[1],total[0]])[0]}</td>`:''}</tr>`).join('')}
+</tbody>
+</table>
+</div>
+<p class="note">※ 12월부터 본사에서 시딩 업무를 직접 운영</p>
 
 </section>
 
@@ -243,22 +229,14 @@ function render(groups) {
         ? f(sum(a))
         : '—';
 
-    const own = n => videos.filter(v => v.owner === n);
 
     document.querySelector('#owner').innerHTML = `
 
-    ${heading('02', '담당자별 12월 KPI')}
+    ${heading('02', '12월 전체 KPI')}
 
     ${table(
-        ['담당자', '콘텐츠', '크리에이터', '조회수'],
+        ['구분', '콘텐츠', '크리에이터', '조회수'],
         [
-            ...owners.map(([n, c, v]) => [
-                '',
-                n,
-                f(v) + '개',
-                f(c) + '명',
-                value(own(n))
-            ]),
             [
                 'total',
                 'TOTAL',
@@ -299,18 +277,17 @@ function render(groups) {
     <h3>조회수 TOP 12</h3>
 
     ${table(
-        ['순위', '플랫폼', '담당자', '크리에이터', '조회수', '영상'],
+        ['순위', '플랫폼', '크리에이터', '조회수', '영상'],
         top.length
             ? top.map((v, i) => [
                 '',
                 i + 1,
                 esc(v.platform),
-                esc(v.owner),
                 esc(v.creator),
                 f(v.views),
                 link(v)
             ])
-            : [['', '—', '—', '—', '집계 대기', '—', '—']]
+            : [['', '—', '—', '집계 대기', '—', '—']]
     )}
 
     `;
@@ -766,7 +743,7 @@ async function loadGalleryPlatform(
         unique.set(key, {
             ...m,
             ...s,
-            owner: (s.owner || m.owner) === '본사' ? '신유' : (s.owner || m.owner),
+            owner: s.owner || m.owner,
             platform,
             url: m.url || s.url,
             views: Number.isFinite(m.views) &&
@@ -904,7 +881,6 @@ function renderGallery(videos) {
 
                 <div class="gallery-meta">
                     <span>${esc(v.country || '—')}</span>
-                    <span>${esc(v.owner || '—')}</span>
                 </div>
 
             </div>`;
