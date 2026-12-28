@@ -750,3 +750,19 @@ a.gallery-card:focus-visible {
 .gallery-meta span:last-child {
     color: #52657e;
 }
+/* Highlight December only */
+
+.history tbody tr:not(.total) td:last-child:not([rowspan]) {
+    background: #fff;
+    color: #141414;
+}
+
+.history td[rowspan="3"] {
+    background: #f8f4ec;
+    color: #9b702e;
+}
+
+.history .total td:last-child {
+    background: #b68c4d;
+    color: #fff;
+}
