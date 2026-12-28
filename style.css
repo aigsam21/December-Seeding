@@ -723,3 +723,30 @@ a.gallery-card:focus-visible {
     }
 
 }
+
+/* DECEMBER 2026 UPDATE */
+
+.history td[rowspan="3"] {
+    background: #f8f4ec;
+    color: #9b702e;
+    font-weight: 700;
+    text-align: center;
+    vertical-align: middle;
+}
+
+.history .total td:last-child {
+    background: #b68c4d;
+    color: white;
+}
+
+.history .total td:last-child .secondary {
+    color: #fff;
+}
+
+.gallery-meta {
+    justify-content: flex-start;
+}
+
+.gallery-meta span:last-child {
+    color: #52657e;
+}
