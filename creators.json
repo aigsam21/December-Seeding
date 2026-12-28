@@ -2,36 +2,105 @@
   {
     "creator": "itsdanisanchez",
     "followers": 4400,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itsdanisanchez",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "rubis2106",
     "followers": 3400,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rubis2106",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
+    "creator": "veranialima",
+    "followers": 2600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@veranialima",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "ugc_kasey",
+    "followers": 1300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kartkasey",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "ugc_gulima",
+    "followers": 1200,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": []
+  },
+  {
     "creator": "mayrencoord",
     "followers": 9100,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mayrencoord",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "glow.by.adiba",
     "followers": 1000,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glow.by.adiba",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -47,70 +116,135 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
   {
+    "creator": "rosaliamoa",
+    "followers": 9400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rosaliamoa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
     "creator": "shinewithbebo",
     "followers": 1400,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@shinewithbebo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "llisalam",
     "followers": 2700,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lisa.discovers",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "yerlin_deoleo",
     "followers": 2500,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yerlin_deoleo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "weronikaszulcc",
     "followers": 8200,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@weronikaszulcc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "hai_zambeste13",
     "followers": 10800,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@hai_zambeste13",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
   {
     "creator": "alejandragilugc",
     "followers": 2900,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@alejandragilugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "_olivskincare",
     "followers": 1800,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@_olivskincare",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -126,34 +260,55 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "maryamola.02",
     "followers": 3500,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@maryamola.02",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "sofiyaprasai",
     "followers": 3600,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sofiyaprasai",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "shivani_sahi",
     "followers": 1300,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@shivani_sahi",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -169,34 +324,55 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": ".viridianez",
     "followers": 5200,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@.viridianez",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "kiiran_ch",
     "followers": 30400,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kiiran_ch",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
   {
     "creator": "by_glowra",
     "followers": 8800,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@by_glowra",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -212,25 +388,39 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "naiaaa25",
     "followers": 1100,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@naiaaa25",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "city_girl4310",
     "followers": 3400,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@city_girl4310",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -246,7 +436,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Mid"
   },
@@ -262,7 +452,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -278,7 +468,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -294,16 +484,7 @@
       }
     ],
     "owners": [
-      "유연식"
-    ],
-    "level": "Nano"
-  },
-  {
-    "creator": "mr_and_mrs_sindhu0403",
-    "followers": 6900,
-    "profiles": [],
-    "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -319,7 +500,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -335,7 +516,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -351,7 +532,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -360,7 +541,23 @@
     "followers": 4500,
     "profiles": [],
     "owners": [
-      "유연식"
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "mr_and_mrs_sindhu0403",
+    "followers": 6900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mr_and_mrs_sindhu0403",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
     ],
     "level": "Nano"
   },
@@ -376,7 +573,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -392,7 +589,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -408,7 +605,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -424,7 +621,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -440,25 +637,39 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "heidiva54",
     "followers": 11400,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@heidiva54",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Micro"
   },
   {
     "creator": "mmyuxo",
     "followers": 1300,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mmyuxo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -474,16 +685,23 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
   {
     "creator": "yourkittychuu",
     "followers": 1400,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yourkittychuu",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -499,7 +717,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -515,7 +733,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -531,16 +749,23 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Micro"
   },
   {
     "creator": "s_amaramora",
     "followers": 3000,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@s_amaramora",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -556,9 +781,25 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
+  },
+  {
+    "creator": ".cecisuarez",
+    "followers": 8000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@.cecisuarez",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
   },
   {
     "creator": "punamshrestha020",
@@ -572,16 +813,23 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
   {
     "creator": "elisacastroz",
     "followers": 2700,
-    "profiles": [],
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elisacastroz",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -597,7 +845,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -613,7 +861,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -629,7 +877,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -645,7 +893,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -661,7 +909,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Mid"
   },
@@ -677,7 +925,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -693,7 +941,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -709,7 +957,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -725,7 +973,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -741,7 +989,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -757,7 +1005,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -770,10 +1018,16 @@
         "url": "https://www.tiktok.com/@rose.in.wales",
         "from_video_url": true,
         "source": "video_url"
+      },
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rosebartolomejones",
+        "from_video_url": true,
+        "source": "video_url"
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -789,7 +1043,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -805,7 +1059,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -821,7 +1075,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -837,7 +1091,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -853,9 +1107,25 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Mid"
+  },
+  {
+    "creator": "gozdestone1",
+    "followers": 7100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@gozdestone1",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
   },
   {
     "creator": "softsakuras",
@@ -869,7 +1139,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -885,7 +1155,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -901,7 +1171,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -910,7 +1180,7 @@
     "followers": 1100,
     "profiles": [],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -926,7 +1196,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -942,7 +1212,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -958,7 +1228,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -974,7 +1244,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -990,7 +1260,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Mid"
   },
@@ -1006,7 +1276,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1022,7 +1292,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1038,7 +1308,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -1054,7 +1324,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1070,7 +1340,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -1086,7 +1356,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1102,7 +1372,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1118,7 +1388,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1134,7 +1404,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1150,7 +1420,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1166,7 +1436,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1182,7 +1452,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1198,7 +1468,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1214,7 +1484,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1230,7 +1500,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1246,7 +1516,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1262,7 +1532,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1278,7 +1548,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1294,7 +1564,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1310,7 +1580,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1326,7 +1596,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1342,7 +1612,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1358,9 +1628,73 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
+  },
+  {
+    "creator": "nora.bayram",
+    "followers": 3400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nora.bayram",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "priscillabicca",
+    "followers": 1900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@priscillabicca",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "itz.chomzyy",
+    "followers": 7700,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itz.chomzyy",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "gabulousworldwide",
+    "followers": 31800,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@gabbi.shops",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
   },
   {
     "creator": "chiara.ugc.creat",
@@ -1374,7 +1708,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1390,7 +1724,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1406,7 +1740,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1422,7 +1756,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1438,7 +1772,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1454,7 +1788,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1470,7 +1804,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1486,7 +1820,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1502,7 +1836,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1518,7 +1852,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1527,7 +1861,7 @@
     "followers": 3800,
     "profiles": [],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1543,7 +1877,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1559,7 +1893,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1575,7 +1909,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1584,7 +1918,7 @@
     "followers": 2500,
     "profiles": [],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1600,7 +1934,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1616,7 +1950,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1632,7 +1966,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -1648,7 +1982,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1664,7 +1998,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -1680,7 +2014,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -1689,9 +2023,41 @@
     "followers": 8100,
     "profiles": [],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
+  },
+  {
+    "creator": "soyyiratorres",
+    "followers": 3700,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@soyyiratorres",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "latesteusestylee",
+    "followers": 10900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@latesteusestylee",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
   },
   {
     "creator": "chiaraitaliano1",
@@ -1705,7 +2071,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1721,9 +2087,25 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Micro"
+  },
+  {
+    "creator": "ristelh",
+    "followers": 2900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ristelh",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
   },
   {
     "creator": "sujatadaily_uk",
@@ -1737,7 +2119,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1753,7 +2135,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1769,7 +2151,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1785,7 +2167,7 @@
       }
     ],
     "owners": [
-      "유연식"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1801,7 +2183,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1817,7 +2199,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1833,7 +2215,7 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
   },
@@ -1849,7 +2231,7 @@
       }
     ],
     "owners": [
-      "신유"
+      "본사"
     ],
     "level": "Micro"
   },
@@ -1865,8 +2247,1130 @@
       }
     ],
     "owners": [
-      "강미경"
+      "본사"
     ],
     "level": "Nano"
+  },
+  {
+    "creator": "ayo.shortieee",
+    "followers": 1100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ayo.shortieee",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "1204m0",
+    "followers": 2600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@1204m0",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "claudiamontella.ugc",
+    "followers": 1000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@claudiamontella.ugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "savinonmelody",
+    "followers": 3100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@savinonmelody",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "_.cherryvii._",
+    "followers": 2300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@_.cherryvii._",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "soy.marleny",
+    "followers": 5200,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@soy.marleny",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "sybildoll_makeup_art",
+    "followers": 2200,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sybildoll_makeup_art",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "rebeccainbeautyland",
+    "followers": 2200,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@rebeccainbeautyland",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "skin_holic",
+    "followers": 2400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@skin_holic",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "aesthetic.champagne",
+    "followers": 7700,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@aesthetic.champagne",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "marta.baronee",
+    "followers": 9600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@marta.baronee",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "atuncolorao",
+    "followers": 2400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@atuncolorao",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "nayliva",
+    "followers": 3500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nayliva",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "tanuja.dahal4",
+    "followers": 1100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@tanuja.dahal4",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "official_prabh228",
+    "followers": 2800,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@official_prabh228",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "sofiavillarejo",
+    "followers": 10700,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@sofiavillarejo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "skinbymery25",
+    "followers": 1100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@skinbymery25",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "dayy_ugc",
+    "followers": 2000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dayy_ugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "andygepe",
+    "followers": 1900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@andygepe",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "thatgirlsonuu_",
+    "followers": 1600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@thatgirlsonuu_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "naycc",
+    "followers": 10600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@naycc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "vanessamontiiel",
+    "followers": 2600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@vanessamontiiel",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "yarababy93",
+    "followers": 6300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@yarababy93",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "heyitsoreofe",
+    "followers": 1500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@heyitsoreofe",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "mirtom28",
+    "followers": 2600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mirtom28",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "elleemakeupartist",
+    "followers": 2400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@elleemakeupartist",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "valeriacastelli",
+    "followers": 9800,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@valeriacastelli",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "maranicole99",
+    "followers": 3900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@maranicole99",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "nalu.0025",
+    "followers": 5000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@nalu.0025",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "maylinugc",
+    "followers": 1400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@maylinugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "esory_basnet14",
+    "followers": 9100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@esory_basnet14",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "skin_ritual_with_s",
+    "followers": 1100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@skin_ritual_with_smriti",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "dariihdzz",
+    "followers": 11500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dariihdzz",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "lheritiere_",
+    "followers": 11500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lheritiere_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "adriana.ugcparis",
+    "followers": 1000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@adriana.ugcparis",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "marikaa19_",
+    "followers": 2200,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@marikaa19_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "mariagiuliamiccol",
+    "followers": 1700,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@mariagiuliamiccol",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "alessiadc_",
+    "followers": 3700,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@alessiadc_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "xmoonfinds",
+    "followers": 3400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@xmoonfinds",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "namimayah",
+    "followers": 6900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@chefdellapelle",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "ploy_phanidat",
+    "followers": 64900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Mid",
+    "profiles": []
+  },
+  {
+    "creator": "selenitaaguzman",
+    "followers": 10500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@selenitaaguzman",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "thaiscdewes",
+    "followers": 1500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@thaiscdewes",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "jenn_5u",
+    "followers": 10400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@jenn_5u",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "gaboo13",
+    "followers": 3000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@gaboo13",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "whoisasxa",
+    "followers": 1100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@whoisasxa",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "manuelaa.resch",
+    "followers": 3000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@manuelaa.resch",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "dirosachhhh",
+    "followers": 1300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@dirosachhhh",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "zalma_gc",
+    "followers": 5800,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@zalma_gc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "archivesdetori",
+    "followers": 8000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@archivesdetori",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "lavisha_sareen",
+    "followers": 1500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lavisha_sareen",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "glow.and.grow515",
+    "followers": 1100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@glow.and.grow515",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "ninahikari_",
+    "followers": 1300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ninahikari_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "solarbeautymuse",
+    "followers": 2100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@solarbeautymuse",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "denisealphy",
+    "followers": 2500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@denisealphy",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "ilamoi",
+    "followers": 2200,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ilamoi",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "marabusinessfibromama",
+    "followers": 8700,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@marabusinessfibromama",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "judithfico",
+    "followers": 5300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@judithfico",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "midulcerutina28",
+    "followers": 3000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@midulcerutina28",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "kliz083",
+    "followers": 4000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@kliz083",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "itzeperez0",
+    "followers": 8100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@itzeperez0",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "xxlinlin",
+    "followers": 4300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@xxlinlin",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "milenamakeup",
+    "followers": 3900,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@milenamakeup",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "tia_bookss",
+    "followers": 6100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": []
+  },
+  {
+    "creator": "lesliiiexoxo",
+    "followers": 2400,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@lesliiiexoxo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "alessiacaccioppini_",
+    "followers": 1500,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@alessiacaccioppini_",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "maru.ugcsocial",
+    "followers": 2100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@maru.ugcsocial",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "beautybyvixie",
+    "followers": 1100,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@beautybyvixie",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "ellisa_ugc",
+    "followers": 1600,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ellisa_ugc",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "luna_muna.8",
+    "followers": 2000,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@luna_muna.8",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
+  },
+  {
+    "creator": "faliciaxo",
+    "followers": 4300,
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano",
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@faliciaxo",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ]
   }
 ]
