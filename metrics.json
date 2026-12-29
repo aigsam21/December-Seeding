@@ -1,5 +1,5 @@
 {
-  "updated_at": "2026-12-28T03:21:28.830Z",
+  "updated_at": "2026-12-29T01:45:25.476Z",
   "test_mode": false,
   "partial": true,
   "videos": [
@@ -17,7 +17,7 @@
       "source_url": "https://www.tiktok.com/@itsdanisanchez/video/7713821342121921812",
       "views": 538,
       "cover_url": "covers/tiktok/7713821342121921812.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.676Z"
+      "views_updated_at": "2026-12-29T01:37:30.500Z"
     },
     {
       "video_id": "7714585124725165333",
@@ -31,9 +31,41 @@
       "upload_date": "2026-12-02",
       "original_url": "https://www.tiktok.com/@rubis2106/video/7714585124725165333",
       "source_url": "https://www.tiktok.com/@rubis2106/video/7714585124725165333",
-      "views": 335,
+      "views": 339,
       "cover_url": "covers/tiktok/7714585124725165333.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.542Z"
+      "views_updated_at": "2026-12-29T01:37:32.112Z"
+    },
+    {
+      "video_id": "7714378778918636852",
+      "url": "https://www.tiktok.com/@veranialima/video/7714378778918636852",
+      "owner": "본사",
+      "creator": "veranialima",
+      "platform": "TikTok",
+      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
+      "country": "멕시코",
+      "level": "Nano",
+      "upload_date": "2026-12-02",
+      "original_url": "https://www.tiktok.com/@veranialima/video/7714378778918636852",
+      "source_url": "https://www.tiktok.com/@veranialima/video/7714378778918636852",
+      "views": 707,
+      "cover_url": "covers/tiktok/7714378778918636852.jpg",
+      "views_updated_at": "2026-12-29T01:37:31.316Z"
+    },
+    {
+      "video_id": "7715865180520877325",
+      "url": "https://www.tiktok.com/@kartkasey/video/7715865180520877325",
+      "owner": "본사",
+      "creator": "ugc_kasey",
+      "platform": "TikTok",
+      "product": "Peel Shot TX (Tranexamic Acid) Body Spray",
+      "country": "미국",
+      "level": "Nano",
+      "upload_date": "2026-12-06",
+      "original_url": "https://www.tiktok.com/@kartkasey/video/7715865180520877325",
+      "source_url": "https://www.tiktok.com/@kartkasey/video/7715865180520877325",
+      "views": 91,
+      "cover_url": "covers/tiktok/7715865180520877325.jpg",
+      "views_updated_at": "2026-12-29T01:37:31.218Z"
     },
     {
       "video_id": "7714546075129924884",
@@ -47,9 +79,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://www.tiktok.com/@mayrencoord/video/7714546075129924884",
       "source_url": "https://www.tiktok.com/@mayrencoord/video/7714546075129924884",
-      "views": 818,
+      "views": 827,
       "cover_url": "covers/tiktok/7714546075129924884.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.251Z"
+      "views_updated_at": "2026-12-29T01:37:32.573Z"
     },
     {
       "video_id": "7714038868617547021",
@@ -63,9 +95,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://www.tiktok.com/@glow.by.adiba/video/7714038868617547021",
       "source_url": "https://www.tiktok.com/@glow.by.adiba/video/7714038868617547021",
-      "views": 539,
+      "views": 540,
       "cover_url": "covers/tiktok/7714038868617547021.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.624Z"
+      "views_updated_at": "2026-12-29T01:37:30.971Z"
     },
     {
       "video_id": "7718981275196853517",
@@ -81,7 +113,7 @@
       "source_url": "https://www.tiktok.com/@jhocrist/video/7718981275196853517",
       "views": 655,
       "cover_url": "covers/tiktok/7718981275196853517.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.379Z"
+      "views_updated_at": "2026-12-29T01:37:31.537Z"
     },
     {
       "video_id": "7721964065010011399",
@@ -95,9 +127,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@rosaliamoa/video/7721964065010011399",
       "source_url": "https://www.tiktok.com/@rosaliamoa/video/7721964065010011399",
-      "views": 452,
+      "views": 454,
       "cover_url": "covers/tiktok/7721964065010011399.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.206Z"
+      "views_updated_at": "2026-12-29T01:37:30.884Z"
     },
     {
       "video_id": "7714563479700540690",
@@ -111,9 +143,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://www.tiktok.com/@shinewithbebo/video/7714563479700540690",
       "source_url": "https://www.tiktok.com/@shinewithbebo/video/7714563479700540690",
-      "views": 314,
+      "views": 315,
       "cover_url": "covers/tiktok/7714563479700540690.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.124Z"
+      "views_updated_at": "2026-12-29T01:37:31.823Z"
     },
     {
       "video_id": "7714490130022583558",
@@ -127,9 +159,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://www.tiktok.com/@lisa.discovers/video/7714490130022583558",
       "source_url": "https://www.tiktok.com/@lisa.discovers/video/7714490130022583558",
-      "views": 335,
+      "views": 337,
       "cover_url": "covers/tiktok/7714490130022583558.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.299Z"
+      "views_updated_at": "2026-12-29T01:37:31.126Z"
     },
     {
       "video_id": "7714538206959586580",
@@ -145,7 +177,7 @@
       "source_url": "https://www.tiktok.com/@yerlin_deoleo/video/7714538206959586580",
       "views": 345,
       "cover_url": "covers/tiktok/7714538206959586580.jpg",
-      "views_updated_at": "2026-12-28T03:15:23.070Z"
+      "views_updated_at": "2026-12-29T01:37:31.636Z"
     },
     {
       "video_id": "7714266595668872487",
@@ -159,9 +191,9 @@
       "upload_date": "2026-12-01",
       "original_url": "https://www.tiktok.com/@weronikaszulcc/video/7714266595668872487",
       "source_url": "https://www.tiktok.com/@weronikaszulcc/video/7714266595668872487",
-      "views": 345,
+      "views": 346,
       "cover_url": "covers/tiktok/7714266595668872487.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.580Z"
+      "views_updated_at": "2026-12-29T01:37:32.670Z"
     },
     {
       "video_id": "7714349555709480214",
@@ -177,7 +209,7 @@
       "source_url": "https://www.tiktok.com/@hai_zambeste13/video/7714349555709480214",
       "views": 326,
       "cover_url": "covers/tiktok/7714349555709480214.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.486Z"
+      "views_updated_at": "2026-12-29T01:37:31.726Z"
     },
     {
       "video_id": "7714745193567767830",
@@ -193,7 +225,7 @@
       "source_url": "https://www.tiktok.com/@alejandragilugc/video/7714745193567767830",
       "views": 406,
       "cover_url": "covers/tiktok/7714745193567767830.jpg",
-      "views_updated_at": "2026-12-28T03:15:23.026Z"
+      "views_updated_at": "2026-12-29T01:37:31.442Z"
     },
     {
       "video_id": "7714624104996900135",
@@ -209,7 +241,7 @@
       "source_url": "https://www.tiktok.com/@_olivskincare/video/7714624104996900135",
       "views": 757,
       "cover_url": "covers/tiktok/7714624104996900135.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.732Z"
+      "views_updated_at": "2026-12-29T01:37:31.918Z"
     },
     {
       "video_id": "7714288271710358823",
@@ -223,9 +255,9 @@
       "upload_date": "2026-12-02",
       "original_url": "https://www.tiktok.com/@marinecosy/video/7714288271710358823",
       "source_url": "https://www.tiktok.com/@marinecosy/video/7714288271710358823",
-      "views": 4458,
+      "views": 4472,
       "cover_url": "covers/tiktok/7714288271710358823.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.946Z"
+      "views_updated_at": "2026-12-29T01:37:32.381Z"
     },
     {
       "video_id": "7715137934399180071",
@@ -239,9 +271,9 @@
       "upload_date": "2026-12-02",
       "original_url": "https://www.tiktok.com/@marinecosy/video/7715137934399180071",
       "source_url": "https://www.tiktok.com/@marinecosy/video/7715137934399180071",
-      "views": 1807,
+      "views": 1993,
       "cover_url": "covers/tiktok/7715137934399180071.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.983Z"
+      "views_updated_at": "2026-12-29T01:37:32.299Z"
     },
     {
       "video_id": "7714819826128063752",
@@ -255,9 +287,9 @@
       "upload_date": "2026-12-02",
       "original_url": "https://www.tiktok.com/@maryamola.02/video/7714819826128063752",
       "source_url": "https://www.tiktok.com/@maryamola.02/video/7714819826128063752",
-      "views": 707,
+      "views": 709,
       "cover_url": "covers/tiktok/7714819826128063752.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.902Z"
+      "views_updated_at": "2026-12-29T01:37:33.045Z"
     },
     {
       "video_id": "7714725142839971111",
@@ -271,9 +303,9 @@
       "upload_date": "2026-12-02",
       "original_url": "https://www.tiktok.com/@sofiyaprasai/video/7714725142839971111",
       "source_url": "https://www.tiktok.com/@sofiyaprasai/video/7714725142839971111",
-      "views": 966,
+      "views": 969,
       "cover_url": "covers/tiktok/7714725142839971111.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.815Z"
+      "views_updated_at": "2026-12-29T01:37:32.212Z"
     },
     {
       "video_id": "7714613191489244438",
@@ -289,7 +321,7 @@
       "source_url": "https://www.tiktok.com/@shivani_sahi/video/7714613191489244438",
       "views": 227,
       "cover_url": "covers/tiktok/7714613191489244438.jpg",
-      "views_updated_at": "2026-12-28T03:15:23.112Z"
+      "views_updated_at": "2026-12-29T01:37:32.856Z"
     },
     {
       "video_id": "7714922366966566157",
@@ -305,7 +337,7 @@
       "source_url": "https://www.tiktok.com/@azhyahuh/video/7714922366966566157",
       "views": 51,
       "cover_url": "covers/tiktok/7714922366966566157.jpg",
-      "views_updated_at": "2026-12-28T03:15:23.157Z"
+      "views_updated_at": "2026-12-29T01:37:32.015Z"
     },
     {
       "video_id": "7722093578230582531",
@@ -321,7 +353,7 @@
       "source_url": "https://www.tiktok.com/@shivani_sahi/video/7722093578230582531",
       "views": 252,
       "cover_url": "covers/tiktok/7722093578230582531.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.769Z"
+      "views_updated_at": "2026-12-29T01:37:32.946Z"
     },
     {
       "video_id": "7715159328910576904",
@@ -335,9 +367,9 @@
       "upload_date": "2026-12-03",
       "original_url": "https://www.tiktok.com/@.viridianez/video/7715159328910576904",
       "source_url": "https://www.tiktok.com/@.viridianez/video/7715159328910576904",
-      "views": 231,
+      "views": 232,
       "cover_url": "covers/tiktok/7715159328910576904.jpg",
-      "views_updated_at": "2026-12-28T03:15:23.198Z"
+      "views_updated_at": "2026-12-29T01:37:32.478Z"
     },
     {
       "video_id": "7715094310571592981",
@@ -351,9 +383,9 @@
       "upload_date": "2026-12-03",
       "original_url": "https://www.tiktok.com/@kiiran_ch/video/7715094310571592981",
       "source_url": "https://www.tiktok.com/@kiiran_ch/video/7715094310571592981",
-      "views": 2626,
+      "views": 2631,
       "cover_url": "covers/tiktok/7715094310571592981.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.860Z"
+      "views_updated_at": "2026-12-29T01:37:32.768Z"
     },
     {
       "video_id": "7715242434522795270",
@@ -383,9 +415,9 @@
       "upload_date": "2026-12-03",
       "original_url": "https://www.tiktok.com/@ewelina_stanek/video/7715051863846047009",
       "source_url": "https://www.tiktok.com/@ewelina_stanek/video/7715051863846047009",
-      "views": 679,
+      "views": 682,
       "cover_url": "covers/tiktok/7715051863846047009.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.060Z"
+      "views_updated_at": "2026-12-29T01:38:24.336Z"
     },
     {
       "video_id": "7714987116345724199",
@@ -399,9 +431,9 @@
       "upload_date": "2026-12-03",
       "original_url": "https://www.tiktok.com/@naiaaa25/video/7714987116345724199",
       "source_url": "https://www.tiktok.com/@naiaaa25/video/7714987116345724199",
-      "views": 272,
+      "views": 273,
       "cover_url": "covers/tiktok/7714987116345724199.jpg",
-      "views_updated_at": "2026-12-28T03:16:05.974Z"
+      "views_updated_at": "2026-12-29T01:38:23.419Z"
     },
     {
       "video_id": "7715240460612209922",
@@ -417,7 +449,7 @@
       "source_url": "https://www.tiktok.com/@city_girl4310/video/7715240460612209922",
       "views": 311,
       "cover_url": "covers/tiktok/7715240460612209922.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.110Z"
+      "views_updated_at": "2026-12-29T01:38:24.104Z"
     },
     {
       "video_id": "7714920611616705813",
@@ -431,9 +463,9 @@
       "upload_date": "2026-12-03",
       "original_url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
       "source_url": "https://www.tiktok.com/@katherinecornielll/video/7714920611616705813",
-      "views": 1241,
+      "views": 1270,
       "cover_url": "covers/tiktok/7714920611616705813.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.239Z"
+      "views_updated_at": "2026-12-29T01:38:24.595Z"
     },
     {
       "video_id": "7716042683936017684",
@@ -447,9 +479,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@monicarosalesruiz/video/7716042683936017684",
       "source_url": "https://www.tiktok.com/@monicarosalesruiz/video/7716042683936017684",
-      "views": 465,
+      "views": 467,
       "cover_url": "covers/tiktok/7716042683936017684.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.198Z"
+      "views_updated_at": "2026-12-29T01:38:25.798Z"
     },
     {
       "video_id": "7716176827294715150",
@@ -465,7 +497,7 @@
       "source_url": "https://www.tiktok.com/@zamirakoufati/video/7716176827294715150",
       "views": 380,
       "cover_url": "covers/tiktok/7716176827294715150.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.153Z"
+      "views_updated_at": "2026-12-29T01:38:23.868Z"
     },
     {
       "video_id": "7715648450771176710",
@@ -479,9 +511,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@esmeveso/video/7715648450771176710",
       "source_url": "https://www.tiktok.com/@esmeveso/video/7715648450771176710",
-      "views": 316,
+      "views": 317,
       "cover_url": "covers/tiktok/7715648450771176710.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.142Z"
+      "views_updated_at": "2026-12-29T01:38:24.790Z"
     },
     {
       "video_id": "7715599121763011860",
@@ -495,9 +527,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@esmeveso/video/7715599121763011860",
       "source_url": "https://www.tiktok.com/@esmeveso/video/7715599121763011860",
-      "views": 457,
+      "views": 458,
       "cover_url": "covers/tiktok/7715599121763011860.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.495Z"
+      "views_updated_at": "2026-12-29T01:38:24.019Z"
     },
     {
       "video_id": "7715547890768284948",
@@ -511,9 +543,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@wissameca/video/7715547890768284948",
       "source_url": "https://www.tiktok.com/@wissameca/video/7715547890768284948",
-      "views": 689,
+      "views": 695,
       "cover_url": "covers/tiktok/7715547890768284948.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.649Z"
+      "views_updated_at": "2026-12-29T01:38:26.009Z"
     },
     {
       "video_id": "7715451814551866646",
@@ -529,7 +561,7 @@
       "source_url": "https://www.tiktok.com/@sophieinskincare/video/7715451814551866646",
       "views": 746,
       "cover_url": "covers/tiktok/7715451814551866646.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.336Z"
+      "views_updated_at": "2026-12-29T01:38:24.189Z"
     },
     {
       "video_id": "7715370047643847969",
@@ -543,9 +575,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@glowmodemom/video/7715370047643847969",
       "source_url": "https://www.tiktok.com/@glowmodemom/video/7715370047643847969",
-      "views": 3425,
+      "views": 3452,
       "cover_url": "covers/tiktok/7715370047643847969.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.519Z"
+      "views_updated_at": "2026-12-29T01:38:24.691Z"
     },
     {
       "video_id": "7715604510139239698",
@@ -561,7 +593,7 @@
       "source_url": "https://www.tiktok.com/@mr_and_mrs_sindhu0403/video/7715604510139239698",
       "views": 207,
       "cover_url": "covers/tiktok/7715604510139239698.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.458Z"
+      "views_updated_at": "2026-12-29T01:38:25.313Z"
     },
     {
       "video_id": "7721944779470261511",
@@ -575,9 +607,9 @@
       "upload_date": "2026-12-04",
       "original_url": "https://www.tiktok.com/@mr_and_mrs_sindhu0403/video/7721944779470261511",
       "source_url": "https://www.tiktok.com/@mr_and_mrs_sindhu0403/video/7721944779470261511",
-      "views": 245,
+      "views": 250,
       "cover_url": "covers/tiktok/7721944779470261511.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.476Z"
+      "views_updated_at": "2026-12-29T01:38:24.421Z"
     },
     {
       "video_id": "7715930800927132941",
@@ -591,9 +623,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@valeriaacoxta/video/7715930800927132941",
       "source_url": "https://www.tiktok.com/@valeriaacoxta/video/7715930800927132941",
-      "views": 1403,
+      "views": 1409,
       "cover_url": "covers/tiktok/7715930800927132941.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.694Z"
+      "views_updated_at": "2026-12-29T01:38:24.511Z"
     },
     {
       "video_id": "7716041207209594119",
@@ -607,9 +639,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@yanet_bastarc/video/7716041207209594119",
       "source_url": "https://www.tiktok.com/@yanet_bastarc/video/7716041207209594119",
-      "views": 565,
+      "views": 566,
       "cover_url": "covers/tiktok/7716041207209594119.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.435Z"
+      "views_updated_at": "2026-12-29T01:38:25.558Z"
     },
     {
       "video_id": "7715940158956244255",
@@ -623,9 +655,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@aleee_castillon/video/7715940158956244255",
       "source_url": "https://www.tiktok.com/@aleee_castillon/video/7715940158956244255",
-      "views": 411,
+      "views": 415,
       "cover_url": "covers/tiktok/7715940158956244255.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.384Z"
+      "views_updated_at": "2026-12-29T01:38:24.878Z"
     },
     {
       "video_id": "7715921389068307743",
@@ -641,7 +673,7 @@
       "source_url": "https://www.tiktok.com/@__asn06/video/7715921389068307743",
       "views": 173,
       "cover_url": "covers/tiktok/7715921389068307743.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.099Z"
+      "views_updated_at": "2026-12-29T01:38:25.169Z"
     },
     {
       "video_id": "7715752251670777127",
@@ -657,7 +689,7 @@
       "source_url": "https://www.tiktok.com/@aldijanatufekcic/video/7715752251670777127",
       "views": 412,
       "cover_url": "covers/tiktok/7715752251670777127.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.317Z"
+      "views_updated_at": "2026-12-29T01:38:26.099Z"
     },
     {
       "video_id": "7715533365968964884",
@@ -671,9 +703,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@yasminetrabelsi/video/7715533365968964884",
       "source_url": "https://www.tiktok.com/@yasminetrabelsi/video/7715533365968964884",
-      "views": 1565,
+      "views": 1595,
       "cover_url": "covers/tiktok/7715533365968964884.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.615Z"
+      "views_updated_at": "2026-12-29T01:38:25.680Z"
     },
     {
       "video_id": "7715822319721139495",
@@ -689,7 +721,7 @@
       "source_url": "https://www.tiktok.com/@yourkittychuu/video/7715822319721139495",
       "views": 834,
       "cover_url": "covers/tiktok/7715822319721139495.jpg",
-      "views_updated_at": "2026-12-28T03:16:06.566Z"
+      "views_updated_at": "2026-12-29T01:38:25.081Z"
     },
     {
       "video_id": "7716257315220884744",
@@ -705,7 +737,7 @@
       "source_url": "https://www.tiktok.com/@mmyuxo/video/7716257315220884744",
       "views": 379,
       "cover_url": "covers/tiktok/7716257315220884744.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.186Z"
+      "views_updated_at": "2026-12-29T01:38:24.978Z"
     },
     {
       "video_id": "7722674905493359911",
@@ -719,9 +751,9 @@
       "upload_date": "2026-12-05",
       "original_url": "https://www.tiktok.com/@heidiva54/video/7722674905493359911",
       "source_url": "https://www.tiktok.com/@heidiva54/video/7722674905493359911",
-      "views": 278,
+      "views": 280,
       "cover_url": "covers/tiktok/7722674905493359911.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.359Z"
+      "views_updated_at": "2026-12-29T01:38:26.189Z"
     },
     {
       "video_id": "7716299339261414663",
@@ -735,9 +767,9 @@
       "upload_date": "2026-12-06",
       "original_url": "https://www.tiktok.com/@reviewby_pb/video/7716299339261414663",
       "source_url": "https://www.tiktok.com/@reviewby_pb/video/7716299339261414663",
-      "views": 277,
+      "views": 282,
       "cover_url": "covers/tiktok/7716299339261414663.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.228Z"
+      "views_updated_at": "2026-12-29T01:38:26.273Z"
     },
     {
       "video_id": "7716186418447535382",
@@ -753,7 +785,7 @@
       "source_url": "https://www.tiktok.com/@emilykaymatthews/video/7716186418447535382",
       "views": 654,
       "cover_url": "covers/tiktok/7716186418447535382.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.397Z"
+      "views_updated_at": "2026-12-29T01:38:25.411Z"
     },
     {
       "video_id": "7716308545997655304",
@@ -767,9 +799,9 @@
       "upload_date": "2026-12-06",
       "original_url": "https://www.tiktok.com/@bina...rai/video/7716308545997655304",
       "source_url": "https://www.tiktok.com/@bina...rai/video/7716308545997655304",
-      "views": 578,
+      "views": 581,
       "cover_url": "covers/tiktok/7716308545997655304.jpg",
-      "views_updated_at": "2026-12-28T03:16:07.268Z"
+      "views_updated_at": "2026-12-29T01:38:25.921Z"
     },
     {
       "video_id": "7716412076566007048",
@@ -783,9 +815,9 @@
       "upload_date": "2026-12-06",
       "original_url": "https://www.tiktok.com/@s_amaramora/video/7716412076566007048",
       "source_url": "https://www.tiktok.com/@s_amaramora/video/7716412076566007048",
-      "views": 668,
+      "views": 670,
       "cover_url": "covers/tiktok/7716412076566007048.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.687Z"
+      "views_updated_at": "2026-12-29T01:39:06.157Z"
     },
     {
       "video_id": "7715932330480667943",
@@ -799,9 +831,9 @@
       "upload_date": "2026-12-06",
       "original_url": "https://www.tiktok.com/@beautydiariesbywars/video/7715932330480667943",
       "source_url": "https://www.tiktok.com/@beautydiariesbywars/video/7715932330480667943",
-      "views": 3967,
+      "views": 3968,
       "cover_url": "covers/tiktok/7715932330480667943.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.641Z"
+      "views_updated_at": "2026-12-29T01:39:05.045Z"
     },
     {
       "video_id": "7715991260103855367",
@@ -817,7 +849,7 @@
       "source_url": "https://www.tiktok.com/@.cecisuarez/video/7715991260103855367",
       "views": 208,
       "cover_url": "covers/tiktok/7715991260103855367.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.395Z"
+      "views_updated_at": "2026-12-29T01:39:04.261Z"
     },
     {
       "video_id": "7716253509330423047",
@@ -833,7 +865,7 @@
       "source_url": "https://www.tiktok.com/@punamshrestha020/video/7716253509330423047",
       "views": 14100,
       "cover_url": "covers/tiktok/7716253509330423047.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.401Z"
+      "views_updated_at": "2026-12-29T01:39:04.641Z"
     },
     {
       "video_id": "7716602374055398663",
@@ -849,7 +881,7 @@
       "source_url": "https://www.tiktok.com/@elisacastroz/video/7716602374055398663",
       "views": 183,
       "cover_url": "covers/tiktok/7716602374055398663.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.578Z"
+      "views_updated_at": "2026-12-29T01:39:05.193Z"
     },
     {
       "video_id": "7716566968224058646",
@@ -865,7 +897,7 @@
       "source_url": "https://www.tiktok.com/@valery.vanity/video/7716566968224058646",
       "views": 743,
       "cover_url": "covers/tiktok/7716566968224058646.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.530Z"
+      "views_updated_at": "2026-12-29T01:39:04.732Z"
     },
     {
       "video_id": "7716673588983581985",
@@ -881,7 +913,7 @@
       "source_url": "https://www.tiktok.com/@finding_balance11/video/7716673588983581985",
       "views": 423,
       "cover_url": "covers/tiktok/7716673588983581985.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.775Z"
+      "views_updated_at": "2026-12-29T01:39:06.717Z"
     },
     {
       "video_id": "7716178934605417748",
@@ -895,9 +927,9 @@
       "upload_date": "2026-12-07",
       "original_url": "https://www.tiktok.com/@eucahv/video/7716178934605417748",
       "source_url": "https://www.tiktok.com/@eucahv/video/7716178934605417748",
-      "views": 507,
+      "views": 509,
       "cover_url": "covers/tiktok/7716178934605417748.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.476Z"
+      "views_updated_at": "2026-12-29T01:39:07.081Z"
     },
     {
       "video_id": "7716634345909275926",
@@ -913,7 +945,7 @@
       "source_url": "https://www.tiktok.com/@lovella.szczubial/video/7716634345909275926",
       "views": 679,
       "cover_url": "covers/tiktok/7716634345909275926.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.666Z"
+      "views_updated_at": "2026-12-29T01:39:05.475Z"
     },
     {
       "video_id": "7716459057741171986",
@@ -927,9 +959,9 @@
       "upload_date": "2026-12-07",
       "original_url": "https://www.tiktok.com/@dannahsofia/video/7716459057741171986",
       "source_url": "https://www.tiktok.com/@dannahsofia/video/7716459057741171986",
-      "views": 181,
+      "views": 182,
       "cover_url": "covers/tiktok/7716459057741171986.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.733Z"
+      "views_updated_at": "2026-12-29T01:39:05.381Z"
     },
     {
       "video_id": "7716966051732278548",
@@ -943,9 +975,9 @@
       "upload_date": "2026-12-08",
       "original_url": "https://www.tiktok.com/@yadh_a/video/7716966051732278548",
       "source_url": "https://www.tiktok.com/@yadh_a/video/7716966051732278548",
-      "views": 174,
+      "views": 175,
       "cover_url": "covers/tiktok/7716966051732278548.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.828Z"
+      "views_updated_at": "2026-12-29T01:39:05.285Z"
     },
     {
       "video_id": "7716891242717564182",
@@ -961,7 +993,7 @@
       "source_url": "https://www.tiktok.com/@justyertypicalgal/video/7716891242717564182",
       "views": 360,
       "cover_url": "covers/tiktok/7716891242717564182.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.975Z"
+      "views_updated_at": "2026-12-29T01:39:05.856Z"
     },
     {
       "video_id": "7716927394229013799",
@@ -975,9 +1007,9 @@
       "upload_date": "2026-12-08",
       "original_url": "https://www.tiktok.com/@jessiejeffries/video/7716927394229013799",
       "source_url": "https://www.tiktok.com/@jessiejeffries/video/7716927394229013799",
-      "views": 208,
+      "views": 210,
       "cover_url": "covers/tiktok/7716927394229013799.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.305Z"
+      "views_updated_at": "2026-12-29T01:39:06.240Z"
     },
     {
       "video_id": "7716972714086403350",
@@ -991,9 +1023,9 @@
       "upload_date": "2026-12-08",
       "original_url": "https://www.tiktok.com/@clarisa_evas/video/7716972714086403350",
       "source_url": "https://www.tiktok.com/@clarisa_evas/video/7716972714086403350",
-      "views": 619,
+      "views": 622,
       "cover_url": "covers/tiktok/7716972714086403350.jpg",
-      "views_updated_at": "2026-12-28T03:16:50.901Z"
+      "views_updated_at": "2026-12-29T01:39:05.772Z"
     },
     {
       "video_id": "7717044830701964566",
@@ -1009,7 +1041,7 @@
       "source_url": "https://www.tiktok.com/@tristestoy/video/7717044830701964566",
       "views": 486,
       "cover_url": "covers/tiktok/7717044830701964566.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.134Z"
+      "views_updated_at": "2026-12-29T01:39:06.986Z"
     },
     {
       "video_id": "7716994103220686102",
@@ -1023,9 +1055,9 @@
       "upload_date": "2026-12-08",
       "original_url": "https://www.tiktok.com/@_iamdunni_/video/7716994103220686102",
       "source_url": "https://www.tiktok.com/@_iamdunni_/video/7716994103220686102",
-      "views": 333,
+      "views": 334,
       "cover_url": "covers/tiktok/7716994103220686102.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.086Z"
+      "views_updated_at": "2026-12-29T01:39:06.619Z"
     },
     {
       "video_id": "7716588931852094742",
@@ -1041,7 +1073,7 @@
       "source_url": "https://www.tiktok.com/@rose.in.wales/video/7716588931852094742",
       "views": 227,
       "cover_url": "covers/tiktok/7716588931852094742.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.035Z"
+      "views_updated_at": "2026-12-29T01:39:05.677Z"
     },
     {
       "video_id": "7708820274078092566",
@@ -1057,7 +1089,39 @@
       "source_url": "https://www.tiktok.com/@justyertypicalgal/video/7708820274078092566",
       "views": 55,
       "cover_url": "covers/tiktok/7708820274078092566.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.219Z"
+      "views_updated_at": "2026-12-29T01:39:05.944Z"
+    },
+    {
+      "video_id": "7723669772788927765",
+      "url": "https://www.tiktok.com/@rosebartolomejones/video/7723669772788927765",
+      "owner": "본사",
+      "creator": "rosebartolomejones",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-08",
+      "original_url": "https://www.tiktok.com/@rosebartolomejones/video/7723669772788927765",
+      "source_url": "https://www.tiktok.com/@rosebartolomejones/video/7723669772788927765",
+      "views": 1370,
+      "cover_url": "covers/tiktok/7723669772788927765.jpg",
+      "views_updated_at": "2026-12-29T01:39:06.044Z"
+    },
+    {
+      "video_id": "7723669394663968033",
+      "url": "https://www.tiktok.com/@rose.in.wales/video/7723669394663968033",
+      "owner": "본사",
+      "creator": "rosebartolomejones",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-08",
+      "original_url": "https://www.tiktok.com/@rose.in.wales/video/7723669394663968033",
+      "source_url": "https://www.tiktok.com/@rose.in.wales/video/7723669394663968033",
+      "views": 234,
+      "cover_url": "covers/tiktok/7723669394663968033.jpg",
+      "views_updated_at": "2026-12-29T01:39:05.588Z"
     },
     {
       "video_id": "7717293546239282439",
@@ -1071,9 +1135,9 @@
       "upload_date": "2026-12-09",
       "original_url": "https://www.tiktok.com/@waju_o/video/7717293546239282439",
       "source_url": "https://www.tiktok.com/@waju_o/video/7717293546239282439",
-      "views": 361,
+      "views": 364,
       "cover_url": "covers/tiktok/7717293546239282439.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.526Z"
+      "views_updated_at": "2026-12-29T01:39:06.803Z"
     },
     {
       "video_id": "7717249772406492424",
@@ -1087,9 +1151,9 @@
       "upload_date": "2026-12-09",
       "original_url": "https://www.tiktok.com/@blackboysdiary/video/7717249772406492424",
       "source_url": "https://www.tiktok.com/@blackboysdiary/video/7717249772406492424",
-      "views": 9112,
+      "views": 9116,
       "cover_url": "covers/tiktok/7717249772406492424.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.264Z"
+      "views_updated_at": "2026-12-29T01:39:06.530Z"
     },
     {
       "video_id": "7717219618678459687",
@@ -1105,7 +1169,7 @@
       "source_url": "https://www.tiktok.com/@mariapriore3/video/7717219618678459687",
       "views": 237,
       "cover_url": "covers/tiktok/7717219618678459687.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.605Z"
+      "views_updated_at": "2026-12-29T01:39:06.890Z"
     },
     {
       "video_id": "7717334777816468769",
@@ -1119,9 +1183,9 @@
       "upload_date": "2026-12-09",
       "original_url": "https://www.tiktok.com/@samanthafxye/video/7717334777816468769",
       "source_url": "https://www.tiktok.com/@samanthafxye/video/7717334777816468769",
-      "views": 625,
+      "views": 632,
       "cover_url": "covers/tiktok/7717334777816468769.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.347Z"
+      "views_updated_at": "2026-12-29T01:39:06.353Z"
     },
     {
       "video_id": "7717499580736195848",
@@ -1135,9 +1199,9 @@
       "upload_date": "2026-12-09",
       "original_url": "https://www.tiktok.com/@imthanicos/video/7717499580736195848",
       "source_url": "https://www.tiktok.com/@imthanicos/video/7717499580736195848",
-      "views": 199,
+      "views": 200,
       "cover_url": "covers/tiktok/7717499580736195848.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.459Z"
+      "views_updated_at": "2026-12-29T01:39:06.443Z"
     },
     {
       "video_id": "7717229444787670311",
@@ -1151,9 +1215,9 @@
       "upload_date": "2026-12-09",
       "original_url": "https://www.tiktok.com/@gozdestone1/video/7717229444787670311",
       "source_url": "https://www.tiktok.com/@gozdestone1/video/7717229444787670311",
-      "views": 277,
+      "views": 279,
       "cover_url": "covers/tiktok/7717229444787670311.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.550Z"
+      "views_updated_at": "2026-12-29T01:39:58.047Z"
     },
     {
       "video_id": "7717829303605693709",
@@ -1167,9 +1231,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@softsakuras/video/7717829303605693709",
       "source_url": "https://www.tiktok.com/@softsakuras/video/7717829303605693709",
-      "views": 294,
+      "views": 296,
       "cover_url": "covers/tiktok/7717829303605693709.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.544Z"
+      "views_updated_at": "2026-12-29T01:39:59.424Z"
     },
     {
       "video_id": "7717074292151799060",
@@ -1183,9 +1247,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@bere.hylix/video/7717074292151799060",
       "source_url": "https://www.tiktok.com/@bere.hylix/video/7717074292151799060",
-      "views": 99,
+      "views": 102,
       "cover_url": "covers/tiktok/7717074292151799060.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.117Z"
+      "views_updated_at": "2026-12-29T01:39:58.140Z"
     },
     {
       "video_id": "7717910256868723988",
@@ -1201,7 +1265,7 @@
       "source_url": "https://www.tiktok.com/@jesschavez664/video/7717910256868723988",
       "views": 164,
       "cover_url": "covers/tiktok/7717910256868723988.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.457Z"
+      "views_updated_at": "2026-12-29T01:39:58.327Z"
     },
     {
       "video_id": "7717753530542558486",
@@ -1215,9 +1279,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@thelinda_aj/video/7717753530542558486",
       "source_url": "https://www.tiktok.com/@thelinda_aj/video/7717753530542558486",
-      "views": 261,
+      "views": 262,
       "cover_url": "covers/tiktok/7717753530542558486.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.590Z"
+      "views_updated_at": "2026-12-29T01:39:57.756Z"
     },
     {
       "video_id": "7718053143967321352",
@@ -1231,9 +1295,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@sams_shoppingaddiction/video/7718053143967321352",
       "source_url": "https://www.tiktok.com/@sams_shoppingaddiction/video/7718053143967321352",
-      "views": 280,
+      "views": 286,
       "cover_url": "covers/tiktok/7718053143967321352.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.211Z"
+      "views_updated_at": "2026-12-29T01:39:58.665Z"
     },
     {
       "video_id": "7718063194723437857",
@@ -1247,9 +1311,9 @@
       "upload_date": "2026-12-11",
       "original_url": "https://www.tiktok.com/@my.cozydiary/video/7718063194723437857",
       "source_url": "https://www.tiktok.com/@my.cozydiary/video/7718063194723437857",
-      "views": 729,
+      "views": 730,
       "cover_url": "covers/tiktok/7718063194723437857.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.460Z"
+      "views_updated_at": "2026-12-29T01:39:58.233Z"
     },
     {
       "video_id": "7718512283025984789",
@@ -1265,7 +1329,7 @@
       "source_url": "https://www.tiktok.com/@glowwithlavi/video/7718512283025984789",
       "views": 576,
       "cover_url": "covers/tiktok/7718512283025984789.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.826Z"
+      "views_updated_at": "2026-12-29T01:39:59.518Z"
     },
     {
       "video_id": "7718359857090317574",
@@ -1275,13 +1339,13 @@
       "platform": "TikTok",
       "product": "Peel Shot Kojic Acid Turmeric Body Spray",
       "country": "멕시코",
-      "level": "Mid",
+      "level": "Nano",
       "upload_date": "2026-12-12",
       "original_url": "https://www.tiktok.com/@albertmlv_/video/7718359857090317574",
       "source_url": "https://www.tiktok.com/@albertmlv_/video/7718359857090317574",
-      "views": 250,
+      "views": 251,
       "cover_url": "covers/tiktok/7718359857090317574.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.666Z"
+      "views_updated_at": "2026-12-29T01:39:57.375Z"
     },
     {
       "video_id": "7718202890195701031",
@@ -1295,9 +1359,9 @@
       "upload_date": "2026-12-12",
       "original_url": "https://www.tiktok.com/@jjj.yasamin/video/7718202890195701031",
       "source_url": "https://www.tiktok.com/@jjj.yasamin/video/7718202890195701031",
-      "views": 712,
+      "views": 718,
       "cover_url": "covers/tiktok/7718202890195701031.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.745Z"
+      "views_updated_at": "2026-12-29T01:39:57.908Z"
     },
     {
       "video_id": "7718910600813858087",
@@ -1313,7 +1377,7 @@
       "source_url": "https://www.tiktok.com/@magdanowak06/video/7718910600813858087",
       "views": 269,
       "cover_url": "covers/tiktok/7718910600813858087.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.624Z"
+      "views_updated_at": "2026-12-29T01:39:58.507Z"
     },
     {
       "video_id": "7718850587235732769",
@@ -1327,9 +1391,9 @@
       "upload_date": "2026-12-13",
       "original_url": "https://www.tiktok.com/@nonozer/video/7718850587235732769",
       "source_url": "https://www.tiktok.com/@nonozer/video/7718850587235732769",
-      "views": 796,
+      "views": 802,
       "cover_url": "covers/tiktok/7718850587235732769.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.706Z"
+      "views_updated_at": "2026-12-29T01:39:58.868Z"
     },
     {
       "video_id": "7718872277097450791",
@@ -1343,9 +1407,9 @@
       "upload_date": "2026-12-13",
       "original_url": "https://www.tiktok.com/@lilouchrg/video/7718872277097450791",
       "source_url": "https://www.tiktok.com/@lilouchrg/video/7718872277097450791",
-      "views": 1087,
+      "views": 1118,
       "cover_url": "covers/tiktok/7718872277097450791.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.865Z"
+      "views_updated_at": "2026-12-29T01:39:59.069Z"
     },
     {
       "video_id": "7718946742850293031",
@@ -1359,9 +1423,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@yalosworld/video/7718946742850293031",
       "source_url": "https://www.tiktok.com/@yalosworld/video/7718946742850293031",
-      "views": 345,
+      "views": 347,
       "cover_url": "covers/tiktok/7718946742850293031.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.784Z"
+      "views_updated_at": "2026-12-29T01:39:58.419Z"
     },
     {
       "video_id": "7719300994621836564",
@@ -1375,9 +1439,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@emmiereviews/video/7719300994621836564",
       "source_url": "https://www.tiktok.com/@emmiereviews/video/7719300994621836564",
-      "views": 930,
+      "views": 931,
       "cover_url": "covers/tiktok/7719300994621836564.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.948Z"
+      "views_updated_at": "2026-12-29T01:39:59.165Z"
     },
     {
       "video_id": "7719286716661599521",
@@ -1391,9 +1455,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@user212120005/video/7719286716661599521",
       "source_url": "https://www.tiktok.com/@user212120005/video/7719286716661599521",
-      "views": 436,
+      "views": 439,
       "cover_url": "covers/tiktok/7719286716661599521.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.157Z"
+      "views_updated_at": "2026-12-29T01:39:58.777Z"
     },
     {
       "video_id": "7719258837227670823",
@@ -1407,15 +1471,15 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@skincare.lover.xo/video/7719258837227670823",
       "source_url": "https://www.tiktok.com/@skincare.lover.xo/video/7719258837227670823",
-      "views": 844,
+      "views": 876,
       "cover_url": "covers/tiktok/7719258837227670823.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.386Z"
+      "views_updated_at": "2026-12-29T01:39:59.265Z"
     },
     {
       "video_id": "7719181486292815156",
       "url": "https://www.tiktok.com/@maruchancc/video/7719181486292815156",
       "owner": "본사",
-      "creator": "Guadalupechanc",
+      "creator": "guadalupechanc",
       "platform": "TikTok",
       "product": "Peel Shot Kojic Acid Turmeric Body Spray",
       "country": "멕시코",
@@ -1423,9 +1487,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@maruchancc/video/7719181486292815156",
       "source_url": "https://www.tiktok.com/@maruchancc/video/7719181486292815156",
-      "views": 537,
+      "views": 540,
       "cover_url": "covers/tiktok/7719181486292815156.jpg",
-      "views_updated_at": "2026-12-28T03:17:28.909Z"
+      "views_updated_at": "2026-12-29T01:40:00.064Z"
     },
     {
       "video_id": "7719347262899375378",
@@ -1439,9 +1503,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@lajessikitaa/video/7719347262899375378",
       "source_url": "https://www.tiktok.com/@lajessikitaa/video/7719347262899375378",
-      "views": 226,
+      "views": 229,
       "cover_url": "covers/tiktok/7719347262899375378.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.348Z"
+      "views_updated_at": "2026-12-29T01:39:59.973Z"
     },
     {
       "video_id": "7722022456453598470",
@@ -1455,9 +1519,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@lajessikitaa/video/7722022456453598470",
       "source_url": "https://www.tiktok.com/@lajessikitaa/video/7722022456453598470",
-      "views": 218,
+      "views": 221,
       "cover_url": "covers/tiktok/7722022456453598470.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.307Z"
+      "views_updated_at": "2026-12-29T01:39:59.887Z"
     },
     {
       "video_id": "7719332095373397269",
@@ -1471,9 +1535,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@jimenaacarrera/video/7719332095373397269",
       "source_url": "https://www.tiktok.com/@jimenaacarrera/video/7719332095373397269",
-      "views": 381,
+      "views": 397,
       "cover_url": "covers/tiktok/7719332095373397269.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.070Z"
+      "views_updated_at": "2026-12-29T01:39:59.703Z"
     },
     {
       "video_id": "7719627828886654229",
@@ -1487,9 +1551,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@lupspot/video/7719627828886654229",
       "source_url": "https://www.tiktok.com/@lupspot/video/7719627828886654229",
-      "views": 183,
+      "views": 185,
       "cover_url": "covers/tiktok/7719627828886654229.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.252Z"
+      "views_updated_at": "2026-12-29T01:39:59.604Z"
     },
     {
       "video_id": "7718077044449365270",
@@ -1505,7 +1569,7 @@
       "source_url": "https://www.tiktok.com/@maariavh/video/7718077044449365270",
       "views": 312,
       "cover_url": "covers/tiktok/7718077044449365270.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.499Z"
+      "views_updated_at": "2026-12-29T01:39:59.798Z"
     },
     {
       "video_id": "7719506582832172291",
@@ -1519,9 +1583,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@jollibarbie/video/7719506582832172291",
       "source_url": "https://www.tiktok.com/@jollibarbie/video/7719506582832172291",
-      "views": 435,
+      "views": 439,
       "cover_url": "covers/tiktok/7719506582832172291.jpg",
-      "views_updated_at": "2026-12-28T03:17:29.420Z"
+      "views_updated_at": "2026-12-29T01:39:58.974Z"
     },
     {
       "video_id": "7719593751764634902",
@@ -1535,9 +1599,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@jeflinejacob/video/7719593751764634902",
       "source_url": "https://www.tiktok.com/@jeflinejacob/video/7719593751764634902",
-      "views": 566,
+      "views": 573,
       "cover_url": "covers/tiktok/7719593751764634902.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.592Z"
+      "views_updated_at": "2026-12-29T01:40:45.868Z"
     },
     {
       "video_id": "7719736612980149525",
@@ -1551,9 +1615,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@charlyn.quintela/video/7719736612980149525",
       "source_url": "https://www.tiktok.com/@charlyn.quintela/video/7719736612980149525",
-      "views": 314,
+      "views": 315,
       "cover_url": "covers/tiktok/7719736612980149525.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.335Z"
+      "views_updated_at": "2026-12-29T01:40:46.360Z"
     },
     {
       "video_id": "7719739395795848479",
@@ -1569,7 +1633,7 @@
       "source_url": "https://www.tiktok.com/@lannyprates/video/7719739395795848479",
       "views": 117,
       "cover_url": "covers/tiktok/7719739395795848479.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.514Z"
+      "views_updated_at": "2026-12-29T01:40:46.955Z"
     },
     {
       "video_id": "7719764553248083213",
@@ -1583,9 +1647,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@xocchhii/video/7719764553248083213",
       "source_url": "https://www.tiktok.com/@xocchhii/video/7719764553248083213",
-      "views": 547,
+      "views": 550,
       "cover_url": "covers/tiktok/7719764553248083213.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.248Z"
+      "views_updated_at": "2026-12-29T01:40:45.587Z"
     },
     {
       "video_id": "7719703121261350183",
@@ -1601,7 +1665,7 @@
       "source_url": "https://www.tiktok.com/@kellyjakey/video/7719703121261350183",
       "views": 251,
       "cover_url": "covers/tiktok/7719703121261350183.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.657Z"
+      "views_updated_at": "2026-12-29T01:40:45.096Z"
     },
     {
       "video_id": "7719894081895157014",
@@ -1615,9 +1679,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@klbeauty28/video/7719894081895157014",
       "source_url": "https://www.tiktok.com/@klbeauty28/video/7719894081895157014",
-      "views": 295,
+      "views": 298,
       "cover_url": "covers/tiktok/7719894081895157014.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.441Z"
+      "views_updated_at": "2026-12-29T01:40:44.336Z"
     },
     {
       "video_id": "7722087557474897174",
@@ -1631,9 +1695,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@klbeauty28/video/7722087557474897174",
       "source_url": "https://www.tiktok.com/@klbeauty28/video/7722087557474897174",
-      "views": 324,
+      "views": 332,
       "cover_url": "covers/tiktok/7722087557474897174.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.481Z"
+      "views_updated_at": "2026-12-29T01:40:44.789Z"
     },
     {
       "video_id": "7720286189835570454",
@@ -1647,9 +1711,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@sophskincare__/video/7720286189835570454",
       "source_url": "https://www.tiktok.com/@sophskincare__/video/7720286189835570454",
-      "views": 353,
+      "views": 357,
       "cover_url": "covers/tiktok/7720286189835570454.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.708Z"
+      "views_updated_at": "2026-12-29T01:40:45.673Z"
     },
     {
       "video_id": "7720398870613658902",
@@ -1663,9 +1727,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@hauwa8790/video/7720398870613658902",
       "source_url": "https://www.tiktok.com/@hauwa8790/video/7720398870613658902",
-      "views": 382,
+      "views": 384,
       "cover_url": "covers/tiktok/7720398870613658902.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.525Z"
+      "views_updated_at": "2026-12-29T01:40:45.370Z"
     },
     {
       "video_id": "7720672768433343757",
@@ -1681,7 +1745,7 @@
       "source_url": "https://www.tiktok.com/@nora.bayram/video/7720672768433343757",
       "views": 709,
       "cover_url": "covers/tiktok/7720672768433343757.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.033Z"
+      "views_updated_at": "2026-12-29T01:40:44.939Z"
     },
     {
       "video_id": "7720674688271273229",
@@ -1697,7 +1761,7 @@
       "source_url": "https://www.tiktok.com/@nora.bayram/video/7720674688271273229",
       "views": 577,
       "cover_url": "covers/tiktok/7720674688271273229.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.843Z"
+      "views_updated_at": "2026-12-29T01:40:45.244Z"
     },
     {
       "video_id": "7721059823898479892",
@@ -1713,7 +1777,7 @@
       "source_url": "https://www.tiktok.com/@priscillabicca/video/7721059823898479892",
       "views": 267,
       "cover_url": "covers/tiktok/7721059823898479892.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.756Z"
+      "views_updated_at": "2026-12-29T01:40:46.455Z"
     },
     {
       "video_id": "7721104644214181153",
@@ -1727,9 +1791,9 @@
       "upload_date": "2026-12-19",
       "original_url": "https://www.tiktok.com/@itz.chomzyy/video/7721104644214181153",
       "source_url": "https://www.tiktok.com/@itz.chomzyy/video/7721104644214181153",
-      "views": 540,
+      "views": 550,
       "cover_url": "covers/tiktok/7721104644214181153.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.876Z"
+      "views_updated_at": "2026-12-29T01:40:46.052Z"
     },
     {
       "video_id": "7721940743941672206",
@@ -1743,9 +1807,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@gabbi.shops/video/7721940743941672206",
       "source_url": "https://www.tiktok.com/@gabbi.shops/video/7721940743941672206",
-      "views": 661,
+      "views": 664,
       "cover_url": "covers/tiktok/7721940743941672206.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.469Z"
+      "views_updated_at": "2026-12-29T01:40:45.769Z"
     },
     {
       "video_id": "7715924858147704103",
@@ -1761,7 +1825,7 @@
       "source_url": "https://www.tiktok.com/@chiara.ugc.creat/video/7715924858147704103",
       "views": 268,
       "cover_url": "covers/tiktok/7715924858147704103.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.074Z"
+      "views_updated_at": "2026-12-29T01:40:47.151Z"
     },
     {
       "video_id": "7716295021212847393",
@@ -1775,9 +1839,9 @@
       "upload_date": "2026-12-06",
       "original_url": "https://www.tiktok.com/@ugccalabre_/video/7716295021212847393",
       "source_url": "https://www.tiktok.com/@ugccalabre_/video/7716295021212847393",
-      "views": 386,
+      "views": 387,
       "cover_url": "covers/tiktok/7716295021212847393.jpg",
-      "views_updated_at": "2026-12-28T03:18:12.798Z"
+      "views_updated_at": "2026-12-29T01:40:45.955Z"
     },
     {
       "video_id": "7716264249638669607",
@@ -1791,9 +1855,9 @@
       "upload_date": "2026-12-06",
       "original_url": "https://www.tiktok.com/@alessiamagagnino/video/7716264249638669607",
       "source_url": "https://www.tiktok.com/@alessiamagagnino/video/7716264249638669607",
-      "views": 473,
+      "views": 476,
       "cover_url": "covers/tiktok/7716264249638669607.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.206Z"
+      "views_updated_at": "2026-12-29T01:40:47.335Z"
     },
     {
       "video_id": "7716638570731162913",
@@ -1807,9 +1871,9 @@
       "upload_date": "2026-12-07",
       "original_url": "https://www.tiktok.com/@giuliadecrescenzo/video/7716638570731162913",
       "source_url": "https://www.tiktok.com/@giuliadecrescenzo/video/7716638570731162913",
-      "views": 632,
+      "views": 633,
       "cover_url": "covers/tiktok/7716638570731162913.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.116Z"
+      "views_updated_at": "2026-12-29T01:40:46.735Z"
     },
     {
       "video_id": "7716570145761676577",
@@ -1823,9 +1887,9 @@
       "upload_date": "2026-12-07",
       "original_url": "https://www.tiktok.com/@giorgialamia/video/7716570145761676577",
       "source_url": "https://www.tiktok.com/@giorgialamia/video/7716570145761676577",
-      "views": 477,
+      "views": 479,
       "cover_url": "covers/tiktok/7716570145761676577.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.333Z"
+      "views_updated_at": "2026-12-29T01:40:46.146Z"
     },
     {
       "video_id": "7716987819851386118",
@@ -1839,9 +1903,9 @@
       "upload_date": "2026-12-08",
       "original_url": "https://www.tiktok.com/@kokocurated/video/7716987819851386118",
       "source_url": "https://www.tiktok.com/@kokocurated/video/7716987819851386118",
-      "views": 2326,
+      "views": 2342,
       "cover_url": "covers/tiktok/7716987819851386118.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.428Z"
+      "views_updated_at": "2026-12-29T01:40:46.551Z"
     },
     {
       "video_id": "7717011804441939233",
@@ -1857,7 +1921,7 @@
       "source_url": "https://www.tiktok.com/@glowwithgiogio/video/7717011804441939233",
       "views": 324,
       "cover_url": "covers/tiktok/7717011804441939233.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.151Z"
+      "views_updated_at": "2026-12-29T01:40:47.050Z"
     },
     {
       "video_id": "7721830713326079238",
@@ -1871,9 +1935,9 @@
       "upload_date": "2026-12-08",
       "original_url": "https://www.tiktok.com/@kokocurated/video/7721830713326079238",
       "source_url": "https://www.tiktok.com/@kokocurated/video/7721830713326079238",
-      "views": 1691,
+      "views": 1744,
       "cover_url": "covers/tiktok/7721830713326079238.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.387Z"
+      "views_updated_at": "2026-12-29T01:40:46.641Z"
     },
     {
       "video_id": "7717331340663835943",
@@ -1887,9 +1951,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@lucalipomi/video/7717331340663835943",
       "source_url": "https://www.tiktok.com/@lucalipomi/video/7717331340663835943",
-      "views": 517,
+      "views": 518,
       "cover_url": "covers/tiktok/7717331340663835943.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.291Z"
+      "views_updated_at": "2026-12-29T01:40:46.852Z"
     },
     {
       "video_id": "7717784390239128865",
@@ -1903,9 +1967,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@florencia_dure/video/7717784390239128865",
       "source_url": "https://www.tiktok.com/@florencia_dure/video/7717784390239128865",
-      "views": 242,
+      "views": 245,
       "cover_url": "covers/tiktok/7717784390239128865.jpg",
-      "views_updated_at": "2026-12-28T03:18:13.553Z"
+      "views_updated_at": "2026-12-29T01:40:47.244Z"
     },
     {
       "video_id": "7717649168403156257",
@@ -1921,7 +1985,7 @@
       "source_url": "https://www.tiktok.com/@beautylovenarmy/video/7717649168403156257",
       "views": 313,
       "cover_url": "covers/tiktok/7717649168403156257.jpg",
-      "views_updated_at": "2026-12-28T03:19:02.956Z"
+      "views_updated_at": "2026-12-29T01:41:56.646Z"
     },
     {
       "video_id": "7722462668560420135",
@@ -1935,9 +1999,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@beautylovenarmy/video/7722462668560420135",
       "source_url": "https://www.tiktok.com/@beautylovenarmy/video/7722462668560420135",
-      "views": 309,
+      "views": 324,
       "cover_url": "covers/tiktok/7722462668560420135.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.133Z"
+      "views_updated_at": "2026-12-29T01:41:56.806Z"
     },
     {
       "video_id": "7717985858451754279",
@@ -1951,9 +2015,9 @@
       "upload_date": "2026-12-11",
       "original_url": "https://www.tiktok.com/@francescanicolettiii/video/7717985858451754279",
       "source_url": "https://www.tiktok.com/@francescanicolettiii/video/7717985858451754279",
-      "views": 297,
+      "views": 299,
       "cover_url": "covers/tiktok/7717985858451754279.jpg",
-      "views_updated_at": "2026-12-28T03:19:02.906Z"
+      "views_updated_at": "2026-12-29T01:41:56.944Z"
     },
     {
       "video_id": "7717985125950115094",
@@ -1967,9 +2031,9 @@
       "upload_date": "2026-12-11",
       "original_url": "https://www.tiktok.com/@.heyitsjosephine/video/7717985125950115094",
       "source_url": "https://www.tiktok.com/@.heyitsjosephine/video/7717985125950115094",
-      "views": 641,
+      "views": 645,
       "cover_url": "covers/tiktok/7717985125950115094.jpg",
-      "views_updated_at": "2026-12-28T03:19:02.720Z"
+      "views_updated_at": "2026-12-29T01:41:58.121Z"
     },
     {
       "video_id": "7718343138569358631",
@@ -1983,9 +2047,9 @@
       "upload_date": "2026-12-12",
       "original_url": "https://www.tiktok.com/@danielle.ugc.crea/video/7718343138569358631",
       "source_url": "https://www.tiktok.com/@danielle.ugc.crea/video/7718343138569358631",
-      "views": 340,
+      "views": 343,
       "cover_url": "covers/tiktok/7718343138569358631.jpg",
-      "views_updated_at": "2026-12-28T03:19:02.767Z"
+      "views_updated_at": "2026-12-29T01:41:56.264Z"
     },
     {
       "video_id": "7718867404071226657",
@@ -1999,9 +2063,9 @@
       "upload_date": "2026-12-13",
       "original_url": "https://www.tiktok.com/@aurorapagliaro/video/7718867404071226657",
       "source_url": "https://www.tiktok.com/@aurorapagliaro/video/7718867404071226657",
-      "views": 438,
+      "views": 441,
       "cover_url": "covers/tiktok/7718867404071226657.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.550Z"
+      "views_updated_at": "2026-12-29T01:41:58.769Z"
     },
     {
       "video_id": "7718882946878311710",
@@ -2015,9 +2079,9 @@
       "upload_date": "2026-12-13",
       "original_url": "https://www.tiktok.com/@dixie.j.miller/video/7718882946878311710",
       "source_url": "https://www.tiktok.com/@dixie.j.miller/video/7718882946878311710",
-      "views": 441,
+      "views": 452,
       "cover_url": "covers/tiktok/7718882946878311710.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.093Z"
+      "views_updated_at": "2026-12-29T01:41:57.085Z"
     },
     {
       "video_id": "7718740416366972182",
@@ -2033,7 +2097,7 @@
       "source_url": "https://www.tiktok.com/@chamlingrai2007/video/7718740416366972182",
       "views": 426,
       "cover_url": "covers/tiktok/7718740416366972182.jpg",
-      "views_updated_at": "2026-12-28T03:19:02.532Z"
+      "views_updated_at": "2026-12-29T01:41:57.918Z"
     },
     {
       "video_id": "7719161191649611041",
@@ -2047,9 +2111,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@skincarecodes/video/7719161191649611041",
       "source_url": "https://www.tiktok.com/@skincarecodes/video/7719161191649611041",
-      "views": 760,
+      "views": 761,
       "cover_url": "covers/tiktok/7719161191649611041.jpg",
-      "views_updated_at": "2026-12-28T03:19:02.839Z"
+      "views_updated_at": "2026-12-29T01:41:57.826Z"
     },
     {
       "video_id": "7717289998218808579",
@@ -2065,7 +2129,7 @@
       "source_url": "https://www.tiktok.com/@francesca_aru/video/7717289998218808579",
       "views": 405,
       "cover_url": "covers/tiktok/7717289998218808579.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.007Z"
+      "views_updated_at": "2026-12-29T01:41:57.354Z"
     },
     {
       "video_id": "7719195927701032225",
@@ -2079,9 +2143,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@giorgiaaemme/video/7719195927701032225",
       "source_url": "https://www.tiktok.com/@giorgiaaemme/video/7719195927701032225",
-      "views": 399,
+      "views": 400,
       "cover_url": "covers/tiktok/7719195927701032225.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.050Z"
+      "views_updated_at": "2026-12-29T01:41:58.216Z"
     },
     {
       "video_id": "7719006665709800717",
@@ -2095,9 +2159,9 @@
       "upload_date": "2026-12-14",
       "original_url": "https://www.tiktok.com/@soyyiratorres/video/7719006665709800717",
       "source_url": "https://www.tiktok.com/@soyyiratorres/video/7719006665709800717",
-      "views": 150,
+      "views": 151,
       "cover_url": "covers/tiktok/7719006665709800717.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.466Z"
+      "views_updated_at": "2026-12-29T01:41:57.463Z"
     },
     {
       "video_id": "7719185530642009377",
@@ -2113,7 +2177,7 @@
       "source_url": "https://www.tiktok.com/@latesteusestylee/video/7719185530642009377",
       "views": 994,
       "cover_url": "covers/tiktok/7719185530642009377.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.353Z"
+      "views_updated_at": "2026-12-29T01:41:57.739Z"
     },
     {
       "video_id": "7715791119157611809",
@@ -2127,9 +2191,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@chiaraitaliano1/video/7715791119157611809",
       "source_url": "https://www.tiktok.com/@chiaraitaliano1/video/7715791119157611809",
-      "views": 485,
+      "views": 489,
       "cover_url": "covers/tiktok/7715791119157611809.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.504Z"
+      "views_updated_at": "2026-12-29T01:41:57.553Z"
     },
     {
       "video_id": "7719599716865969447",
@@ -2143,9 +2207,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@gretac83_03/video/7719599716865969447",
       "source_url": "https://www.tiktok.com/@gretac83_03/video/7719599716865969447",
-      "views": 436,
+      "views": 440,
       "cover_url": "covers/tiktok/7719599716865969447.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.281Z"
+      "views_updated_at": "2026-12-29T01:41:57.645Z"
     },
     {
       "video_id": "7719642843723189537",
@@ -2159,9 +2223,9 @@
       "upload_date": "2026-12-15",
       "original_url": "https://www.tiktok.com/@ristelh/video/7719642843723189537",
       "source_url": "https://www.tiktok.com/@ristelh/video/7719642843723189537",
-      "views": 681,
+      "views": 699,
       "cover_url": "covers/tiktok/7719642843723189537.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.593Z"
+      "views_updated_at": "2026-12-29T01:41:59.046Z"
     },
     {
       "video_id": "7719968509668658454",
@@ -2177,7 +2241,7 @@
       "source_url": "https://www.tiktok.com/@sujatadaily_uk/video/7719968509668658454",
       "views": 269,
       "cover_url": "covers/tiktok/7719968509668658454.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.192Z"
+      "views_updated_at": "2026-12-29T01:41:59.138Z"
     },
     {
       "video_id": "7719917543342869799",
@@ -2191,9 +2255,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@sabrinauricchio/video/7719917543342869799",
       "source_url": "https://www.tiktok.com/@sabrinauricchio/video/7719917543342869799",
-      "views": 403,
+      "views": 415,
       "cover_url": "covers/tiktok/7719917543342869799.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.315Z"
+      "views_updated_at": "2026-12-29T01:41:58.405Z"
     },
     {
       "video_id": "7719943287695609121",
@@ -2207,9 +2271,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@txtatyana/video/7719943287695609121",
       "source_url": "https://www.tiktok.com/@txtatyana/video/7719943287695609121",
-      "views": 339,
+      "views": 340,
       "cover_url": "covers/tiktok/7719943287695609121.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.425Z"
+      "views_updated_at": "2026-12-29T01:41:58.314Z"
     },
     {
       "video_id": "7719894516462931222",
@@ -2223,9 +2287,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@horvath.panna/video/7719894516462931222",
       "source_url": "https://www.tiktok.com/@horvath.panna/video/7719894516462931222",
-      "views": 821,
+      "views": 823,
       "cover_url": "covers/tiktok/7719894516462931222.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.839Z"
+      "views_updated_at": "2026-12-29T01:41:58.494Z"
     },
     {
       "video_id": "7719788009113128214",
@@ -2239,15 +2303,15 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@joyobioma33/video/7719788009113128214",
       "source_url": "https://www.tiktok.com/@joyobioma33/video/7719788009113128214",
-      "views": 355,
+      "views": 357,
       "cover_url": "covers/tiktok/7719788009113128214.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.392Z"
+      "views_updated_at": "2026-12-29T01:41:59.226Z"
     },
     {
       "video_id": "7720049827450490125",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7720049827450490125",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2255,15 +2319,15 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@pamela_delatorre/video/7720049827450490125",
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7720049827450490125",
-      "views": 423,
+      "views": 427,
       "cover_url": "covers/tiktok/7720049827450490125.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.800Z"
+      "views_updated_at": "2026-12-29T01:41:58.684Z"
     },
     {
       "video_id": "7720070217111588127",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7720070217111588127",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2271,15 +2335,15 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@pamela_delatorre/video/7720070217111588127",
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7720070217111588127",
-      "views": 538,
+      "views": 539,
       "cover_url": "covers/tiktok/7720070217111588127.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.734Z"
+      "views_updated_at": "2026-12-29T01:41:58.584Z"
     },
     {
       "video_id": "7720109172099910942",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7720109172099910942",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2289,13 +2353,13 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7720109172099910942",
       "views": 37,
       "cover_url": "covers/tiktok/7720109172099910942.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.641Z"
+      "views_updated_at": "2026-12-29T01:41:58.864Z"
     },
     {
       "video_id": "7720873137302228254",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7720873137302228254",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2305,13 +2369,13 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7720873137302228254",
       "views": 376,
       "cover_url": "covers/tiktok/7720873137302228254.jpg",
-      "views_updated_at": "2026-12-28T03:19:03.679Z"
+      "views_updated_at": "2026-12-29T01:41:58.961Z"
     },
     {
       "video_id": "7721141775384972558",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7721141775384972558",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2321,13 +2385,13 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7721141775384972558",
       "views": 433,
       "cover_url": "covers/tiktok/7721141775384972558.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.961Z"
+      "views_updated_at": "2026-12-29T01:42:57.558Z"
     },
     {
       "video_id": "7721142307403222303",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7721142307403222303",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2335,15 +2399,15 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@pamela_delatorre/video/7721142307403222303",
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7721142307403222303",
-      "views": 405,
+      "views": 408,
       "cover_url": "covers/tiktok/7721142307403222303.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.646Z"
+      "views_updated_at": "2026-12-29T01:42:58.109Z"
     },
     {
       "video_id": "7721244362574695710",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7721244362574695710",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2353,13 +2417,13 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7721244362574695710",
       "views": 350,
       "cover_url": "covers/tiktok/7721244362574695710.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.689Z"
+      "views_updated_at": "2026-12-29T01:42:55.746Z"
     },
     {
       "video_id": "7721548626425548062",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7721548626425548062",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2369,13 +2433,13 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7721548626425548062",
       "views": 490,
       "cover_url": "covers/tiktok/7721548626425548062.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.788Z"
+      "views_updated_at": "2026-12-29T01:42:56.325Z"
     },
     {
       "video_id": "7721598662345854239",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7721598662345854239",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2385,13 +2449,13 @@
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7721598662345854239",
       "views": 497,
       "cover_url": "covers/tiktok/7721598662345854239.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.873Z"
+      "views_updated_at": "2026-12-29T01:42:56.558Z"
     },
     {
       "video_id": "7721606823949683999",
       "url": "https://www.tiktok.com/@pamela_delatorre/video/7721606823949683999",
       "owner": "본사",
-      "creator": "Pamela_delatorre",
+      "creator": "pamela_delatorre",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "미국",
@@ -2399,9 +2463,9 @@
       "upload_date": "2026-12-16",
       "original_url": "https://www.tiktok.com/@pamela_delatorre/video/7721606823949683999",
       "source_url": "https://www.tiktok.com/@pamela_delatorre/video/7721606823949683999",
-      "views": 64,
+      "views": 65,
       "cover_url": "covers/tiktok/7721606823949683999.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.730Z"
+      "views_updated_at": "2026-12-29T01:42:56.656Z"
     },
     {
       "video_id": "7720392213049625876",
@@ -2415,9 +2479,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@smritee_07/video/7720392213049625876",
       "source_url": "https://www.tiktok.com/@smritee_07/video/7720392213049625876",
-      "views": 460,
+      "views": 461,
       "cover_url": "covers/tiktok/7720392213049625876.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.831Z"
+      "views_updated_at": "2026-12-29T01:42:57.281Z"
     },
     {
       "video_id": "7719476984958569761",
@@ -2431,9 +2495,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@lucyskinbeauty/video/7719476984958569761",
       "source_url": "https://www.tiktok.com/@lucyskinbeauty/video/7719476984958569761",
-      "views": 622,
+      "views": 624,
       "cover_url": "covers/tiktok/7719476984958569761.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.259Z"
+      "views_updated_at": "2026-12-29T01:42:56.122Z"
     },
     {
       "video_id": "7720262447529037095",
@@ -2447,9 +2511,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@lookinglazedonut/video/7720262447529037095",
       "source_url": "https://www.tiktok.com/@lookinglazedonut/video/7720262447529037095",
-      "views": 1024,
+      "views": 1041,
       "cover_url": "covers/tiktok/7720262447529037095.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.536Z"
+      "views_updated_at": "2026-12-29T01:42:58.260Z"
     },
     {
       "video_id": "7720439930131991822",
@@ -2463,9 +2527,9 @@
       "upload_date": "2026-12-17",
       "original_url": "https://www.tiktok.com/@ayo.shortieee/video/7720439930131991822",
       "source_url": "https://www.tiktok.com/@ayo.shortieee/video/7720439930131991822",
-      "views": 121,
+      "views": 122,
       "cover_url": "covers/tiktok/7720439930131991822.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.697Z"
+      "views_updated_at": "2026-12-29T01:42:56.465Z"
     },
     {
       "video_id": "7720773988560981266",
@@ -2479,9 +2543,9 @@
       "upload_date": "2026-12-18",
       "original_url": "https://www.tiktok.com/@1204m0/video/7720773988560981266",
       "source_url": "https://www.tiktok.com/@1204m0/video/7720773988560981266",
-      "views": 94,
+      "views": 95,
       "cover_url": "covers/tiktok/7720773988560981266.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.413Z"
+      "views_updated_at": "2026-12-29T01:42:56.748Z"
     },
     {
       "video_id": "7720635071530585377",
@@ -2497,7 +2561,7 @@
       "source_url": "https://www.tiktok.com/@claudiamontella.ugc/video/7720635071530585377",
       "views": 309,
       "cover_url": "covers/tiktok/7720635071530585377.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.061Z"
+      "views_updated_at": "2026-12-29T01:42:57.101Z"
     },
     {
       "video_id": "7721045516749917479",
@@ -2511,9 +2575,9 @@
       "upload_date": "2026-12-19",
       "original_url": "https://www.tiktok.com/@savinonmelody/video/7721045516749917479",
       "source_url": "https://www.tiktok.com/@savinonmelody/video/7721045516749917479",
-      "views": 312,
+      "views": 317,
       "cover_url": "covers/tiktok/7721045516749917479.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.917Z"
+      "views_updated_at": "2026-12-29T01:42:56.948Z"
     },
     {
       "video_id": "7721059081888435469",
@@ -2529,7 +2593,7 @@
       "source_url": "https://www.tiktok.com/@_.cherryvii._/video/7721059081888435469",
       "views": 526,
       "cover_url": "covers/tiktok/7721059081888435469.jpg",
-      "views_updated_at": "2026-12-28T03:19:34.996Z"
+      "views_updated_at": "2026-12-29T01:42:56.846Z"
     },
     {
       "video_id": "7721495273599552781",
@@ -2543,9 +2607,9 @@
       "upload_date": "2026-12-20",
       "original_url": "https://www.tiktok.com/@soy.marleny/video/7721495273599552781",
       "source_url": "https://www.tiktok.com/@soy.marleny/video/7721495273599552781",
-      "views": 991,
+      "views": 992,
       "cover_url": "covers/tiktok/7721495273599552781.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.157Z"
+      "views_updated_at": "2026-12-29T01:42:57.185Z"
     },
     {
       "video_id": "7721803594063793429",
@@ -2559,9 +2623,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@sybildoll_makeup_art/video/7721803594063793429",
       "source_url": "https://www.tiktok.com/@sybildoll_makeup_art/video/7721803594063793429",
-      "views": 113,
+      "views": 117,
       "cover_url": "covers/tiktok/7721803594063793429.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.115Z"
+      "views_updated_at": "2026-12-29T01:42:58.348Z"
     },
     {
       "video_id": "7721811750613470497",
@@ -2575,9 +2639,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@rebeccainbeautyland/video/7721811750613470497",
       "source_url": "https://www.tiktok.com/@rebeccainbeautyland/video/7721811750613470497",
-      "views": 328,
+      "views": 329,
       "cover_url": "covers/tiktok/7721811750613470497.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.551Z"
+      "views_updated_at": "2026-12-29T01:42:58.438Z"
     },
     {
       "video_id": "7721836576447188263",
@@ -2591,9 +2655,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@skin_holic/video/7721836576447188263",
       "source_url": "https://www.tiktok.com/@skin_holic/video/7721836576447188263",
-      "views": 347,
+      "views": 350,
       "cover_url": "covers/tiktok/7721836576447188263.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.314Z"
+      "views_updated_at": "2026-12-29T01:42:58.017Z"
     },
     {
       "video_id": "7721713883429293351",
@@ -2607,9 +2671,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@aesthetic.champagne/video/7721713883429293351",
       "source_url": "https://www.tiktok.com/@aesthetic.champagne/video/7721713883429293351",
-      "views": 293,
+      "views": 296,
       "cover_url": "covers/tiktok/7721713883429293351.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.742Z"
+      "views_updated_at": "2026-12-29T01:42:57.374Z"
     },
     {
       "video_id": "7721779744659836193",
@@ -2623,9 +2687,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@marta.baronee/video/7721779744659836193",
       "source_url": "https://www.tiktok.com/@marta.baronee/video/7721779744659836193",
-      "views": 1030,
+      "views": 1055,
       "cover_url": "covers/tiktok/7721779744659836193.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.589Z"
+      "views_updated_at": "2026-12-29T01:42:57.468Z"
     },
     {
       "video_id": "7721674520620207382",
@@ -2639,9 +2703,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@atuncolorao/video/7721674520620207382",
       "source_url": "https://www.tiktok.com/@atuncolorao/video/7721674520620207382",
-      "views": 333,
+      "views": 337,
       "cover_url": "covers/tiktok/7721674520620207382.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.211Z"
+      "views_updated_at": "2026-12-29T01:42:57.733Z"
     },
     {
       "video_id": "7721669423811153185",
@@ -2655,9 +2719,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@nayliva/video/7721669423811153185",
       "source_url": "https://www.tiktok.com/@nayliva/video/7721669423811153185",
-      "views": 244,
+      "views": 247,
       "cover_url": "covers/tiktok/7721669423811153185.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.373Z"
+      "views_updated_at": "2026-12-29T01:42:58.534Z"
     },
     {
       "video_id": "7721776628589710614",
@@ -2671,9 +2735,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@tanuja.dahal4/video/7721776628589710614",
       "source_url": "https://www.tiktok.com/@tanuja.dahal4/video/7721776628589710614",
-      "views": 294,
+      "views": 302,
       "cover_url": "covers/tiktok/7721776628589710614.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.466Z"
+      "views_updated_at": "2026-12-29T01:42:57.646Z"
     },
     {
       "video_id": "7721815458235649302",
@@ -2687,9 +2751,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@official_prabh228/video/7721815458235649302",
       "source_url": "https://www.tiktok.com/@official_prabh228/video/7721815458235649302",
-      "views": 630,
+      "views": 632,
       "cover_url": "covers/tiktok/7721815458235649302.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.506Z"
+      "views_updated_at": "2026-12-29T01:42:57.829Z"
     },
     {
       "video_id": "7721849243689962755",
@@ -2703,9 +2767,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@sofiavillarejo/video/7721849243689962755",
       "source_url": "https://www.tiktok.com/@sofiavillarejo/video/7721849243689962755",
-      "views": 420,
+      "views": 429,
       "cover_url": "covers/tiktok/7721849243689962755.jpg",
-      "views_updated_at": "2026-12-28T03:19:35.631Z"
+      "views_updated_at": "2026-12-29T01:42:57.923Z"
     },
     {
       "video_id": "7721828078414023969",
@@ -2719,9 +2783,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@skinbymery25/video/7721828078414023969",
       "source_url": "https://www.tiktok.com/@skinbymery25/video/7721828078414023969",
-      "views": 293,
+      "views": 295,
       "cover_url": "covers/tiktok/7721828078414023969.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.079Z"
+      "views_updated_at": "2026-12-29T01:43:44.180Z"
     },
     {
       "video_id": "7721842824919928072",
@@ -2735,9 +2799,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@dayy_ugc/video/7721842824919928072",
       "source_url": "https://www.tiktok.com/@dayy_ugc/video/7721842824919928072",
-      "views": 426,
+      "views": 435,
       "cover_url": "covers/tiktok/7721842824919928072.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.506Z"
+      "views_updated_at": "2026-12-29T01:43:43.597Z"
     },
     {
       "video_id": "7721893656780737813",
@@ -2751,9 +2815,9 @@
       "upload_date": "2026-12-21",
       "original_url": "https://www.tiktok.com/@andygepe/video/7721893656780737813",
       "source_url": "https://www.tiktok.com/@andygepe/video/7721893656780737813",
-      "views": 215,
+      "views": 221,
       "cover_url": "covers/tiktok/7721893656780737813.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.617Z"
+      "views_updated_at": "2026-12-29T01:43:43.060Z"
     },
     {
       "video_id": "7717590479533034791",
@@ -2767,9 +2831,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@thatgirlsonuu_/video/7717590479533034791",
       "source_url": "https://www.tiktok.com/@thatgirlsonuu_/video/7717590479533034791",
-      "views": 407,
+      "views": 425,
       "cover_url": "covers/tiktok/7717590479533034791.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.488Z"
+      "views_updated_at": "2026-12-29T01:43:43.973Z"
     },
     {
       "video_id": "7722416819193023783",
@@ -2783,9 +2847,9 @@
       "upload_date": "2026-12-10",
       "original_url": "https://www.tiktok.com/@thatgirlsonuu_/video/7722416819193023783",
       "source_url": "https://www.tiktok.com/@thatgirlsonuu_/video/7722416819193023783",
-      "views": 283,
+      "views": 285,
       "cover_url": "covers/tiktok/7722416819193023783.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.039Z"
+      "views_updated_at": "2026-12-29T01:43:43.500Z"
     },
     {
       "video_id": "7722031963363691784",
@@ -2799,9 +2863,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@naycc/video/7722031963363691784",
       "source_url": "https://www.tiktok.com/@naycc/video/7722031963363691784",
-      "views": 117,
+      "views": 122,
       "cover_url": "covers/tiktok/7722031963363691784.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.206Z"
+      "views_updated_at": "2026-12-29T01:43:43.775Z"
     },
     {
       "video_id": "7722246509097405716",
@@ -2815,9 +2879,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@vanessamontiiel/video/7722246509097405716",
       "source_url": "https://www.tiktok.com/@vanessamontiiel/video/7722246509097405716",
-      "views": 216,
+      "views": 217,
       "cover_url": "covers/tiktok/7722246509097405716.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.583Z"
+      "views_updated_at": "2026-12-29T01:43:43.205Z"
     },
     {
       "video_id": "7722159107880357151",
@@ -2831,9 +2895,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@yarababy93/video/7722159107880357151",
       "source_url": "https://www.tiktok.com/@yarababy93/video/7722159107880357151",
-      "views": 332,
+      "views": 340,
       "cover_url": "covers/tiktok/7722159107880357151.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.760Z"
+      "views_updated_at": "2026-12-29T01:43:43.687Z"
     },
     {
       "video_id": "7722230452848741665",
@@ -2847,9 +2911,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@heyitsoreofe/video/7722230452848741665",
       "source_url": "https://www.tiktok.com/@heyitsoreofe/video/7722230452848741665",
-      "views": 314,
+      "views": 329,
       "cover_url": "covers/tiktok/7722230452848741665.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.717Z"
+      "views_updated_at": "2026-12-29T01:43:43.864Z"
     },
     {
       "video_id": "7722077369342741793",
@@ -2863,9 +2927,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@mirtom28/video/7722077369342741793",
       "source_url": "https://www.tiktok.com/@mirtom28/video/7722077369342741793",
-      "views": 338,
+      "views": 342,
       "cover_url": "covers/tiktok/7722077369342741793.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.665Z"
+      "views_updated_at": "2026-12-29T01:43:42.670Z"
     },
     {
       "video_id": "7722061266440719655",
@@ -2879,9 +2943,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@elleemakeupartist/video/7722061266440719655",
       "source_url": "https://www.tiktok.com/@elleemakeupartist/video/7722061266440719655",
-      "views": 310,
+      "views": 313,
       "cover_url": "covers/tiktok/7722061266440719655.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.126Z"
+      "views_updated_at": "2026-12-29T01:43:44.844Z"
     },
     {
       "video_id": "7722065037484920103",
@@ -2895,9 +2959,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@valeriacastelli/video/7722065037484920103",
       "source_url": "https://www.tiktok.com/@valeriacastelli/video/7722065037484920103",
-      "views": 427,
+      "views": 431,
       "cover_url": "covers/tiktok/7722065037484920103.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.809Z"
+      "views_updated_at": "2026-12-29T01:43:43.350Z"
     },
     {
       "video_id": "7722198248890322209",
@@ -2911,9 +2975,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@maranicole99/video/7722198248890322209",
       "source_url": "https://www.tiktok.com/@maranicole99/video/7722198248890322209",
-      "views": 757,
+      "views": 758,
       "cover_url": "covers/tiktok/7722198248890322209.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.896Z"
+      "views_updated_at": "2026-12-29T01:43:44.655Z"
     },
     {
       "video_id": "7722120983401860391",
@@ -2929,7 +2993,7 @@
       "source_url": "https://www.tiktok.com/@nalu.0025/video/7722120983401860391",
       "views": 610,
       "cover_url": "covers/tiktok/7722120983401860391.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.390Z"
+      "views_updated_at": "2026-12-29T01:43:45.415Z"
     },
     {
       "video_id": "7722589294669434145",
@@ -2943,9 +3007,9 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@maylinugc/video/7722589294669434145",
       "source_url": "https://www.tiktok.com/@maylinugc/video/7722589294669434145",
-      "views": 526,
+      "views": 527,
       "cover_url": "covers/tiktok/7722589294669434145.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.853Z"
+      "views_updated_at": "2026-12-29T01:43:44.067Z"
     },
     {
       "video_id": "7722624140716428574",
@@ -2959,9 +3023,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@esory_basnet14/video/7722624140716428574",
       "source_url": "https://www.tiktok.com/@esory_basnet14/video/7722624140716428574",
-      "views": 170,
+      "views": 177,
       "cover_url": "covers/tiktok/7722624140716428574.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.531Z"
+      "views_updated_at": "2026-12-29T01:43:45.275Z"
     },
     {
       "video_id": "7722577370246384916",
@@ -2975,9 +3039,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@skin_ritual_with_smriti/video/7722577370246384916",
       "source_url": "https://www.tiktok.com/@skin_ritual_with_smriti/video/7722577370246384916",
-      "views": 343,
+      "views": 372,
       "cover_url": "covers/tiktok/7722577370246384916.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.570Z"
+      "views_updated_at": "2026-12-29T01:43:44.931Z"
     },
     {
       "video_id": "7722363230919740680",
@@ -3007,9 +3071,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@lheritiere_/video/7722556325284072743",
       "source_url": "https://www.tiktok.com/@lheritiere_/video/7722556325284072743",
-      "views": 358,
+      "views": 374,
       "cover_url": "covers/tiktok/7722556325284072743.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.328Z"
+      "views_updated_at": "2026-12-29T01:43:44.752Z"
     },
     {
       "video_id": "7722590768266759457",
@@ -3023,9 +3087,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@adriana.ugcparis/video/7722590768266759457",
       "source_url": "https://www.tiktok.com/@adriana.ugcparis/video/7722590768266759457",
-      "views": 789,
+      "views": 792,
       "cover_url": "covers/tiktok/7722590768266759457.jpg",
-      "views_updated_at": "2026-12-28T03:20:12.933Z"
+      "views_updated_at": "2026-12-29T01:43:45.033Z"
     },
     {
       "video_id": "7722610655387208993",
@@ -3055,9 +3119,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@mariagiuliamiccol/video/7722458531366145319",
       "source_url": "https://www.tiktok.com/@mariagiuliamiccol/video/7722458531366145319",
-      "views": 419,
+      "views": 451,
       "cover_url": "covers/tiktok/7722458531366145319.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.166Z"
+      "views_updated_at": "2026-12-29T01:43:44.565Z"
     },
     {
       "video_id": "7722142268492107047",
@@ -3071,9 +3135,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@alessiadc_/video/7722142268492107047",
       "source_url": "https://www.tiktok.com/@alessiadc_/video/7722142268492107047",
-      "views": 313,
+      "views": 318,
       "cover_url": "covers/tiktok/7722142268492107047.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.624Z"
+      "views_updated_at": "2026-12-29T01:43:44.277Z"
     },
     {
       "video_id": "7722434444497308967",
@@ -3087,9 +3151,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@xmoonfinds/video/7722434444497308967",
       "source_url": "https://www.tiktok.com/@xmoonfinds/video/7722434444497308967",
-      "views": 722,
+      "views": 724,
       "cover_url": "covers/tiktok/7722434444497308967.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.284Z"
+      "views_updated_at": "2026-12-29T01:43:44.469Z"
     },
     {
       "video_id": "7722598949818764566",
@@ -3103,153 +3167,25 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@chefdellapelle/video/7722598949818764566",
       "source_url": "https://www.tiktok.com/@chefdellapelle/video/7722598949818764566",
-      "views": 303,
+      "views": 310,
       "cover_url": "covers/tiktok/7722598949818764566.jpg",
-      "views_updated_at": "2026-12-28T03:20:13.445Z"
+      "views_updated_at": "2026-12-29T01:43:45.175Z"
     },
     {
-      "video_id": "7715865180520877325",
-      "url": "https://www.tiktok.com/@kartkasey/video/7715865180520877325",
+      "video_id": "7722669963307240725",
+      "url": "https://www.tiktok.com/@selenitaaguzman/video/7722669963307240725",
       "owner": "본사",
-      "creator": "ugc_kasey",
-      "platform": "TikTok",
-      "product": "Peel Shot TX (Tranexamic Acid) Body Spray",
-      "country": "미국",
-      "level": "Nano",
-      "upload_date": "2026-12-06",
-      "original_url": "https://www.tiktok.com/@kartkasey/video/7715865180520877325",
-      "source_url": "https://www.tiktok.com/@kartkasey/video/7715865180520877325",
-      "views": 91,
-      "cover_url": "covers/tiktok/7715865180520877325.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.340Z"
-    },
-    {
-      "video_id": "7714378778918636852",
-      "url": "https://www.tiktok.com/@veranialima/video/7714378778918636852",
-      "owner": "본사",
-      "creator": "veranialima",
-      "platform": "TikTok",
-      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
-      "country": "멕시코",
-      "level": "Nano",
-      "upload_date": "2026-12-02",
-      "original_url": "https://www.tiktok.com/@veranialima/video/7714378778918636852",
-      "source_url": "https://www.tiktok.com/@veranialima/video/7714378778918636852",
-      "views": 703,
-      "cover_url": "covers/tiktok/7714378778918636852.jpg",
-      "views_updated_at": "2026-12-28T03:15:22.444Z"
-    },
-    {
-      "video_id": "7723669394663968033",
-      "url": "https://www.tiktok.com/@rose.in.wales/video/7723669394663968033",
-      "owner": "본사",
-      "creator": "rosebartolomejones",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "영국",
-      "level": "Nano",
-      "upload_date": "2026-12-08",
-      "original_url": "https://www.tiktok.com/@rose.in.wales/video/7723669394663968033",
-      "source_url": "https://www.tiktok.com/@rose.in.wales/video/7723669394663968033",
-      "views": 219,
-      "cover_url": "covers/tiktok/7723669394663968033.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.178Z"
-    },
-    {
-      "video_id": "7723669772788927765",
-      "url": "https://www.tiktok.com/@rosebartolomejones/video/7723669772788927765",
-      "owner": "본사",
-      "creator": "rosebartolomejones",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "영국",
-      "level": "Nano",
-      "upload_date": "2026-12-08",
-      "original_url": "https://www.tiktok.com/@rosebartolomejones/video/7723669772788927765",
-      "source_url": "https://www.tiktok.com/@rosebartolomejones/video/7723669772788927765",
-      "views": 1367,
-      "cover_url": "covers/tiktok/7723669772788927765.jpg",
-      "views_updated_at": "2026-12-28T03:16:51.569Z"
-    },
-    {
-      "video_id": "7723267822775848205",
-      "url": "https://www.tiktok.com/@whoisasxa/video/7723267822775848205",
-      "owner": "본사",
-      "creator": "whoisasxa",
-      "platform": "TikTok",
-      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
-      "country": "미국",
-      "level": "Nano",
-      "upload_date": "2026-12-21",
-      "original_url": "https://www.tiktok.com/@whoisasxa/video/7723267822775848205",
-      "source_url": "https://www.tiktok.com/@whoisasxa/video/7723267822775848205",
-      "views": 4297,
-      "cover_url": "covers/tiktok/7723267822775848205.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.509Z"
-    },
-    {
-      "video_id": "7722960849278700820",
-      "url": "https://www.tiktok.com/@vanessamontiiel/video/7722960849278700820",
-      "owner": "본사",
-      "creator": "vanessamontiiel",
+      "creator": "selenitaaguzman",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
       "country": "멕시코",
-      "level": "Nano",
-      "upload_date": "2026-12-22",
-      "original_url": "https://www.tiktok.com/@vanessamontiiel/video/7722960849278700820",
-      "source_url": "https://www.tiktok.com/@vanessamontiiel/video/7722960849278700820",
-      "views": 198,
-      "cover_url": "covers/tiktok/7722960849278700820.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.689Z"
-    },
-    {
-      "video_id": "7722594156803018017",
-      "url": "https://www.tiktok.com/@manuelaa.resch/video/7722594156803018017",
-      "owner": "본사",
-      "creator": "manuelaa.resch",
-      "platform": "TikTok",
-      "product": "Cemenrete Calcium Multi Balm",
-      "country": "이탈리아",
-      "level": "Nano",
+      "level": "Micro",
       "upload_date": "2026-12-23",
-      "original_url": "https://www.tiktok.com/@manuelaa.resch/video/7722594156803018017",
-      "source_url": "https://www.tiktok.com/@manuelaa.resch/video/7722594156803018017",
-      "views": 297,
-      "cover_url": "covers/tiktok/7722594156803018017.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.738Z"
-    },
-    {
-      "video_id": "7723081833096760584",
-      "url": "https://www.tiktok.com/@dirosachhhh/video/7723081833096760584",
-      "owner": "본사",
-      "creator": "dirosachhhh",
-      "platform": "TikTok",
-      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
-      "country": "멕시코",
-      "level": "Nano",
-      "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@dirosachhhh/video/7723081833096760584",
-      "source_url": "https://www.tiktok.com/@dirosachhhh/video/7723081833096760584",
-      "views": 237,
-      "cover_url": "covers/tiktok/7723081833096760584.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.785Z"
-    },
-    {
-      "video_id": "7722996005091708212",
-      "url": "https://www.tiktok.com/@zalma_gc/video/7722996005091708212",
-      "owner": "본사",
-      "creator": "zalma_gc",
-      "platform": "TikTok",
-      "product": "Cemenrete Calcium Multi Balm",
-      "country": "멕시코",
-      "level": "Nano",
-      "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@zalma_gc/video/7722996005091708212",
-      "source_url": "https://www.tiktok.com/@zalma_gc/video/7722996005091708212",
-      "views": 186,
-      "cover_url": "covers/tiktok/7722996005091708212.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.828Z"
+      "original_url": "https://www.tiktok.com/@selenitaaguzman/video/7722669963307240725",
+      "source_url": "https://www.tiktok.com/@selenitaaguzman/video/7722669963307240725",
+      "views": 216,
+      "cover_url": "covers/tiktok/7722669963307240725.jpg",
+      "views_updated_at": "2026-12-29T01:44:29.468Z"
     },
     {
       "video_id": "7722714154955574546",
@@ -3263,25 +3199,9 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@thaiscdewes/video/7722714154955574546",
       "source_url": "https://www.tiktok.com/@thaiscdewes/video/7722714154955574546",
-      "views": 106,
+      "views": 108,
       "cover_url": "covers/tiktok/7722714154955574546.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.867Z"
-    },
-    {
-      "video_id": "7723211611162316065",
-      "url": "https://www.tiktok.com/@nalu.0025/video/7723211611162316065",
-      "owner": "본사",
-      "creator": "nalu.0025",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "이탈리아",
-      "level": "Nano",
-      "upload_date": "2026-12-22",
-      "original_url": "https://www.tiktok.com/@nalu.0025/video/7723211611162316065",
-      "source_url": "https://www.tiktok.com/@nalu.0025/video/7723211611162316065",
-      "views": 735,
-      "cover_url": "covers/tiktok/7723211611162316065.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.952Z"
+      "views_updated_at": "2026-12-29T01:44:30.313Z"
     },
     {
       "video_id": "7722714099007687957",
@@ -3295,9 +3215,25 @@
       "upload_date": "2026-12-23",
       "original_url": "https://www.tiktok.com/@jenn_5u/video/7722714099007687957",
       "source_url": "https://www.tiktok.com/@jenn_5u/video/7722714099007687957",
-      "views": 220,
+      "views": 224,
       "cover_url": "covers/tiktok/7722714099007687957.jpg",
-      "views_updated_at": "2026-12-28T03:20:56.998Z"
+      "views_updated_at": "2026-12-29T01:44:30.555Z"
+    },
+    {
+      "video_id": "7723333994409889057",
+      "url": "https://www.tiktok.com/@ugccalabre_/video/7723333994409889057",
+      "owner": "본사",
+      "creator": "ugccalabre_",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-06",
+      "original_url": "https://www.tiktok.com/@ugccalabre_/video/7723333994409889057",
+      "source_url": "https://www.tiktok.com/@ugccalabre_/video/7723333994409889057",
+      "views": 725,
+      "cover_url": "covers/tiktok/7723333994409889057.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.829Z"
     },
     {
       "video_id": "7718545328361803015",
@@ -3311,57 +3247,41 @@
       "upload_date": "2026-12-12",
       "original_url": "https://www.tiktok.com/@gaboo13/video/7718545328361803015",
       "source_url": "https://www.tiktok.com/@gaboo13/video/7718545328361803015",
-      "views": 2435,
+      "views": 2470,
       "cover_url": "covers/tiktok/7718545328361803015.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.044Z"
+      "views_updated_at": "2026-12-29T01:44:29.863Z"
     },
     {
-      "video_id": "7722973507361017089",
-      "url": "https://www.tiktok.com/@lavisha_sareen/video/7722973507361017089",
+      "video_id": "7723267822775848205",
+      "url": "https://www.tiktok.com/@whoisasxa/video/7723267822775848205",
       "owner": "본사",
-      "creator": "lavisha_sareen",
+      "creator": "whoisasxa",
+      "platform": "TikTok",
+      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
+      "country": "미국",
+      "level": "Nano",
+      "upload_date": "2026-12-21",
+      "original_url": "https://www.tiktok.com/@whoisasxa/video/7723267822775848205",
+      "source_url": "https://www.tiktok.com/@whoisasxa/video/7723267822775848205",
+      "views": 4311,
+      "cover_url": "covers/tiktok/7723267822775848205.jpg",
+      "views_updated_at": "2026-12-29T01:44:32.416Z"
+    },
+    {
+      "video_id": "7722960849278700820",
+      "url": "https://www.tiktok.com/@vanessamontiiel/video/7722960849278700820",
+      "owner": "본사",
+      "creator": "vanessamontiiel",
       "platform": "TikTok",
       "product": "Cemenrete Calcium Multi Balm",
-      "country": "캐나다",
+      "country": "멕시코",
       "level": "Nano",
-      "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@lavisha_sareen/video/7722973507361017089",
-      "source_url": "https://www.tiktok.com/@lavisha_sareen/video/7722973507361017089",
-      "views": 109,
-      "cover_url": "covers/tiktok/7722973507361017089.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.084Z"
-    },
-    {
-      "video_id": "7722884121755766049",
-      "url": "https://www.tiktok.com/@denisealphy/video/7722884121755766049",
-      "owner": "본사",
-      "creator": "denisealphy",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "이탈리아",
-      "level": "Nano",
-      "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@denisealphy/video/7722884121755766049",
-      "source_url": "https://www.tiktok.com/@denisealphy/video/7722884121755766049",
-      "views": 558,
-      "cover_url": "covers/tiktok/7722884121755766049.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.122Z"
-    },
-    {
-      "video_id": "7722857049083710753",
-      "url": "https://www.tiktok.com/@judithfico/video/7722857049083710753",
-      "owner": "본사",
-      "creator": "judithfico",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "이탈리아",
-      "level": "Nano",
-      "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@judithfico/video/7722857049083710753",
-      "source_url": "https://www.tiktok.com/@judithfico/video/7722857049083710753",
-      "views": 547,
-      "cover_url": "covers/tiktok/7722857049083710753.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.160Z"
+      "upload_date": "2026-12-22",
+      "original_url": "https://www.tiktok.com/@vanessamontiiel/video/7722960849278700820",
+      "source_url": "https://www.tiktok.com/@vanessamontiiel/video/7722960849278700820",
+      "views": 211,
+      "cover_url": "covers/tiktok/7722960849278700820.jpg",
+      "views_updated_at": "2026-12-29T01:44:30.163Z"
     },
     {
       "video_id": "7722922341998562590",
@@ -3375,25 +3295,73 @@
       "upload_date": "2026-12-22",
       "original_url": "https://www.tiktok.com/@yarababy93/video/7722922341998562590",
       "source_url": "https://www.tiktok.com/@yarababy93/video/7722922341998562590",
-      "views": 445,
+      "views": 455,
       "cover_url": "covers/tiktok/7722922341998562590.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.198Z"
+      "views_updated_at": "2026-12-29T01:44:29.961Z"
     },
     {
-      "video_id": "7722984686745570593",
-      "url": "https://www.tiktok.com/@glow.and.grow515/video/7722984686745570593",
+      "video_id": "7723211611162316065",
+      "url": "https://www.tiktok.com/@nalu.0025/video/7723211611162316065",
       "owner": "본사",
-      "creator": "glow.and.grow515",
+      "creator": "nalu.0025",
       "platform": "TikTok",
       "product": "Peel Shot Black Rice Ampoule",
-      "country": "영국",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-22",
+      "original_url": "https://www.tiktok.com/@nalu.0025/video/7723211611162316065",
+      "source_url": "https://www.tiktok.com/@nalu.0025/video/7723211611162316065",
+      "views": 751,
+      "cover_url": "covers/tiktok/7723211611162316065.jpg",
+      "views_updated_at": "2026-12-29T01:44:30.840Z"
+    },
+    {
+      "video_id": "7722594156803018017",
+      "url": "https://www.tiktok.com/@manuelaa.resch/video/7722594156803018017",
+      "owner": "본사",
+      "creator": "manuelaa.resch",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-23",
+      "original_url": "https://www.tiktok.com/@manuelaa.resch/video/7722594156803018017",
+      "source_url": "https://www.tiktok.com/@manuelaa.resch/video/7722594156803018017",
+      "views": 300,
+      "cover_url": "covers/tiktok/7722594156803018017.jpg",
+      "views_updated_at": "2026-12-29T01:44:30.407Z"
+    },
+    {
+      "video_id": "7723081833096760584",
+      "url": "https://www.tiktok.com/@dirosachhhh/video/7723081833096760584",
+      "owner": "본사",
+      "creator": "dirosachhhh",
+      "platform": "TikTok",
+      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
+      "country": "멕시코",
       "level": "Nano",
       "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@glow.and.grow515/video/7722984686745570593",
-      "source_url": "https://www.tiktok.com/@glow.and.grow515/video/7722984686745570593",
-      "views": 357,
-      "cover_url": "covers/tiktok/7722984686745570593.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.239Z"
+      "original_url": "https://www.tiktok.com/@dirosachhhh/video/7723081833096760584",
+      "source_url": "https://www.tiktok.com/@dirosachhhh/video/7723081833096760584",
+      "views": 243,
+      "cover_url": "covers/tiktok/7723081833096760584.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.921Z"
+    },
+    {
+      "video_id": "7722996005091708212",
+      "url": "https://www.tiktok.com/@zalma_gc/video/7722996005091708212",
+      "owner": "본사",
+      "creator": "zalma_gc",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "멕시코",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@zalma_gc/video/7722996005091708212",
+      "source_url": "https://www.tiktok.com/@zalma_gc/video/7722996005091708212",
+      "views": 210,
+      "cover_url": "covers/tiktok/7722996005091708212.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.635Z"
     },
     {
       "video_id": "7723094138974932225",
@@ -3407,9 +3375,41 @@
       "upload_date": "2026-12-24",
       "original_url": "https://www.tiktok.com/@archivesdetori/video/7723094138974932225",
       "source_url": "https://www.tiktok.com/@archivesdetori/video/7723094138974932225",
-      "views": 280,
+      "views": 300,
       "cover_url": "covers/tiktok/7723094138974932225.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.282Z"
+      "views_updated_at": "2026-12-29T01:44:32.014Z"
+    },
+    {
+      "video_id": "7722973507361017089",
+      "url": "https://www.tiktok.com/@lavisha_sareen/video/7722973507361017089",
+      "owner": "본사",
+      "creator": "lavisha_sareen",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "캐나다",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@lavisha_sareen/video/7722973507361017089",
+      "source_url": "https://www.tiktok.com/@lavisha_sareen/video/7722973507361017089",
+      "views": 111,
+      "cover_url": "covers/tiktok/7722973507361017089.jpg",
+      "views_updated_at": "2026-12-29T01:44:30.653Z"
+    },
+    {
+      "video_id": "7722984686745570593",
+      "url": "https://www.tiktok.com/@glow.and.grow515/video/7722984686745570593",
+      "owner": "본사",
+      "creator": "glow.and.grow515",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@glow.and.grow515/video/7722984686745570593",
+      "source_url": "https://www.tiktok.com/@glow.and.grow515/video/7722984686745570593",
+      "views": 377,
+      "cover_url": "covers/tiktok/7722984686745570593.jpg",
+      "views_updated_at": "2026-12-29T01:44:30.946Z"
     },
     {
       "video_id": "7722882707356667175",
@@ -3423,25 +3423,57 @@
       "upload_date": "2026-12-24",
       "original_url": "https://www.tiktok.com/@ninahikari_/video/7722882707356667175",
       "source_url": "https://www.tiktok.com/@ninahikari_/video/7722882707356667175",
-      "views": 1669,
+      "views": 1679,
       "cover_url": "covers/tiktok/7722882707356667175.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.326Z"
+      "views_updated_at": "2026-12-29T01:44:30.745Z"
     },
     {
-      "video_id": "7722830669558123798",
-      "url": "https://www.tiktok.com/@midulcerutina28/video/7722830669558123798",
+      "video_id": "7722252412379008295",
+      "url": "https://www.tiktok.com/@solarbeautymuse/video/7722252412379008295",
       "owner": "본사",
-      "creator": "midulcerutina28",
+      "creator": "solarbeautymuse",
       "platform": "TikTok",
       "product": "Peel Shot Black Rice Ampoule",
-      "country": "스페인",
+      "country": "이탈리아",
       "level": "Nano",
       "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@midulcerutina28/video/7722830669558123798",
-      "source_url": "https://www.tiktok.com/@midulcerutina28/video/7722830669558123798",
-      "views": 358,
-      "cover_url": "covers/tiktok/7722830669558123798.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.357Z"
+      "original_url": "https://www.tiktok.com/@solarbeautymuse/video/7722252412379008295",
+      "source_url": "https://www.tiktok.com/@solarbeautymuse/video/7722252412379008295",
+      "views": 344,
+      "cover_url": "covers/tiktok/7722252412379008295.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.734Z"
+    },
+    {
+      "video_id": "7722884121755766049",
+      "url": "https://www.tiktok.com/@denisealphy/video/7722884121755766049",
+      "owner": "본사",
+      "creator": "denisealphy",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@denisealphy/video/7722884121755766049",
+      "source_url": "https://www.tiktok.com/@denisealphy/video/7722884121755766049",
+      "views": 563,
+      "cover_url": "covers/tiktok/7722884121755766049.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.050Z"
+    },
+    {
+      "video_id": "7722836861839887649",
+      "url": "https://www.tiktok.com/@ilamoi/video/7722836861839887649",
+      "owner": "본사",
+      "creator": "ilamoi",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@ilamoi/video/7722836861839887649",
+      "source_url": "https://www.tiktok.com/@ilamoi/video/7722836861839887649",
+      "views": 987,
+      "cover_url": "covers/tiktok/7722836861839887649.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.143Z"
     },
     {
       "video_id": "7722875699895258407",
@@ -3455,9 +3487,73 @@
       "upload_date": "2026-12-24",
       "original_url": "https://www.tiktok.com/@marabusinessfibromama/video/7722875699895258407",
       "source_url": "https://www.tiktok.com/@marabusinessfibromama/video/7722875699895258407",
-      "views": 260,
+      "views": 269,
       "cover_url": "covers/tiktok/7722875699895258407.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.401Z"
+      "views_updated_at": "2026-12-29T01:44:32.135Z"
+    },
+    {
+      "video_id": "7722857049083710753",
+      "url": "https://www.tiktok.com/@judithfico/video/7722857049083710753",
+      "owner": "본사",
+      "creator": "judithfico",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@judithfico/video/7722857049083710753",
+      "source_url": "https://www.tiktok.com/@judithfico/video/7722857049083710753",
+      "views": 575,
+      "cover_url": "covers/tiktok/7722857049083710753.jpg",
+      "views_updated_at": "2026-12-29T01:44:32.326Z"
+    },
+    {
+      "video_id": "7722830669558123798",
+      "url": "https://www.tiktok.com/@midulcerutina28/video/7722830669558123798",
+      "owner": "본사",
+      "creator": "midulcerutina28",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "스페인",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@midulcerutina28/video/7722830669558123798",
+      "source_url": "https://www.tiktok.com/@midulcerutina28/video/7722830669558123798",
+      "views": 379,
+      "cover_url": "covers/tiktok/7722830669558123798.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.245Z"
+    },
+    {
+      "video_id": "7723438790055906566",
+      "url": "https://www.tiktok.com/@kliz083/video/7723438790055906566",
+      "owner": "본사",
+      "creator": "kliz083",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "멕시코",
+      "level": "Nano",
+      "upload_date": "2026-12-25",
+      "original_url": "https://www.tiktok.com/@kliz083/video/7723438790055906566",
+      "source_url": "https://www.tiktok.com/@kliz083/video/7723438790055906566",
+      "views": 164,
+      "cover_url": "covers/tiktok/7723438790055906566.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.540Z"
+    },
+    {
+      "video_id": "7723486998404549906",
+      "url": "https://www.tiktok.com/@itzeperez0/video/7723486998404549906",
+      "owner": "본사",
+      "creator": "itzeperez0",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "멕시코",
+      "level": "Nano",
+      "upload_date": "2026-12-25",
+      "original_url": "https://www.tiktok.com/@itzeperez0/video/7723486998404549906",
+      "source_url": "https://www.tiktok.com/@itzeperez0/video/7723486998404549906",
+      "views": 189,
+      "cover_url": "covers/tiktok/7723486998404549906.jpg",
+      "views_updated_at": "2026-12-29T01:44:31.446Z"
     },
     {
       "video_id": "7723264975048838418",
@@ -3473,151 +3569,7 @@
       "source_url": "https://www.tiktok.com/@xxlinlin/video/7723264975048838418",
       "views": 155,
       "cover_url": "covers/tiktok/7723264975048838418.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.465Z"
-    },
-    {
-      "video_id": "7723438790055906566",
-      "url": "https://www.tiktok.com/@kliz083/video/7723438790055906566",
-      "owner": "본사",
-      "creator": "kliz083",
-      "platform": "TikTok",
-      "product": "Cemenrete Calcium Multi Balm",
-      "country": "멕시코",
-      "level": "Nano",
-      "upload_date": "2026-12-25",
-      "original_url": "https://www.tiktok.com/@kliz083/video/7723438790055906566",
-      "source_url": "https://www.tiktok.com/@kliz083/video/7723438790055906566",
-      "views": 158,
-      "cover_url": "covers/tiktok/7723438790055906566.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.521Z"
-    },
-    {
-      "video_id": "7722252412379008295",
-      "url": "https://www.tiktok.com/@solarbeautymuse/video/7722252412379008295",
-      "owner": "본사",
-      "creator": "solarbeautymuse",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "이탈리아",
-      "level": "Nano",
-      "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@solarbeautymuse/video/7722252412379008295",
-      "source_url": "https://www.tiktok.com/@solarbeautymuse/video/7722252412379008295",
-      "views": 336,
-      "cover_url": "covers/tiktok/7722252412379008295.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.567Z"
-    },
-    {
-      "video_id": "7722836861839887649",
-      "url": "https://www.tiktok.com/@ilamoi/video/7722836861839887649",
-      "owner": "본사",
-      "creator": "ilamoi",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "이탈리아",
-      "level": "Nano",
-      "upload_date": "2026-12-24",
-      "original_url": "https://www.tiktok.com/@ilamoi/video/7722836861839887649",
-      "source_url": "https://www.tiktok.com/@ilamoi/video/7722836861839887649",
-      "views": 947,
-      "cover_url": "covers/tiktok/7722836861839887649.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.612Z"
-    },
-    {
-      "video_id": "7723333994409889057",
-      "url": "https://www.tiktok.com/@ugccalabre_/video/7723333994409889057",
-      "owner": "본사",
-      "creator": "ugccalabre_",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "이탈리아",
-      "level": "Nano",
-      "upload_date": "2026-12-06",
-      "original_url": "https://www.tiktok.com/@ugccalabre_/video/7723333994409889057",
-      "source_url": "https://www.tiktok.com/@ugccalabre_/video/7723333994409889057",
-      "views": 723,
-      "cover_url": "covers/tiktok/7723333994409889057.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.652Z"
-    },
-    {
-      "video_id": "7722669963307240725",
-      "url": "https://www.tiktok.com/@selenitaaguzman/video/7722669963307240725",
-      "owner": "본사",
-      "creator": "selenitaaguzman",
-      "platform": "TikTok",
-      "product": "Cemenrete Calcium Multi Balm",
-      "country": "멕시코",
-      "level": "Micro",
-      "upload_date": "2026-12-23",
-      "original_url": "https://www.tiktok.com/@selenitaaguzman/video/7722669963307240725",
-      "source_url": "https://www.tiktok.com/@selenitaaguzman/video/7722669963307240725",
-      "views": 214,
-      "cover_url": "covers/tiktok/7722669963307240725.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.691Z"
-    },
-    {
-      "video_id": "7723486998404549906",
-      "url": "https://www.tiktok.com/@itzeperez0/video/7723486998404549906",
-      "owner": "본사",
-      "creator": "itzeperez0",
-      "platform": "TikTok",
-      "product": "Cemenrete Calcium Multi Balm",
-      "country": "멕시코",
-      "level": "Nano",
-      "upload_date": "2026-12-25",
-      "original_url": "https://www.tiktok.com/@itzeperez0/video/7723486998404549906",
-      "source_url": "https://www.tiktok.com/@itzeperez0/video/7723486998404549906",
-      "views": 184,
-      "cover_url": "covers/tiktok/7723486998404549906.jpg",
-      "views_updated_at": "2026-12-28T03:20:57.765Z"
-    },
-    {
-      "video_id": "7723222137053433127",
-      "url": "https://www.tiktok.com/@maru.ugcsocial/video/7723222137053433127",
-      "owner": "본사",
-      "creator": "maru.ugcsocial",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "스페인",
-      "level": "Nano",
-      "upload_date": "2026-12-25",
-      "original_url": "https://www.tiktok.com/@maru.ugcsocial/video/7723222137053433127",
-      "source_url": "https://www.tiktok.com/@maru.ugcsocial/video/7723222137053433127",
-      "views": 275,
-      "cover_url": "covers/tiktok/7723222137053433127.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.403Z"
-    },
-    {
-      "video_id": "7723413100044504353",
-      "url": "https://www.tiktok.com/@luna_muna.8/video/7723413100044504353",
-      "owner": "본사",
-      "creator": "luna_muna.8",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "네덜란드",
-      "level": "Nano",
-      "upload_date": "2026-12-26",
-      "original_url": "https://www.tiktok.com/@luna_muna.8/video/7723413100044504353",
-      "source_url": "https://www.tiktok.com/@luna_muna.8/video/7723413100044504353",
-      "views": 285,
-      "cover_url": "covers/tiktok/7723413100044504353.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.498Z"
-    },
-    {
-      "video_id": "7722928793274371367",
-      "url": "https://www.tiktok.com/@beautybyvixie/video/7722928793274371367",
-      "owner": "본사",
-      "creator": "beautybyvixie",
-      "platform": "TikTok",
-      "product": "Cemenrete Calcium Multi Balm",
-      "country": "영국",
-      "level": "Nano",
-      "upload_date": "2026-12-25",
-      "original_url": "https://www.tiktok.com/@beautybyvixie/video/7722928793274371367",
-      "source_url": "https://www.tiktok.com/@beautybyvixie/video/7722928793274371367",
-      "views": 258,
-      "cover_url": "covers/tiktok/7722928793274371367.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.543Z"
+      "views_updated_at": "2026-12-29T01:44:32.233Z"
     },
     {
       "video_id": "7723041426233232673",
@@ -3631,41 +3583,9 @@
       "upload_date": "2026-12-25",
       "original_url": "https://www.tiktok.com/@milenamakeup/video/7723041426233232673",
       "source_url": "https://www.tiktok.com/@milenamakeup/video/7723041426233232673",
-      "views": 724,
+      "views": 745,
       "cover_url": "covers/tiktok/7723041426233232673.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.575Z"
-    },
-    {
-      "video_id": "7722580307420990742",
-      "url": "https://www.tiktok.com/@lesliiiexoxo/video/7722580307420990742",
-      "owner": "본사",
-      "creator": "lesliiiexoxo",
-      "platform": "TikTok",
-      "product": "Peel Shot Black Rice Ampoule",
-      "country": "프랑스",
-      "level": "Nano",
-      "upload_date": "2026-12-25",
-      "original_url": "https://www.tiktok.com/@lesliiiexoxo/video/7722580307420990742",
-      "source_url": "https://www.tiktok.com/@lesliiiexoxo/video/7722580307420990742",
-      "views": 365,
-      "cover_url": "covers/tiktok/7722580307420990742.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.621Z"
-    },
-    {
-      "video_id": "7723254987001826599",
-      "url": "https://www.tiktok.com/@alessiacaccioppini_/video/7723254987001826599",
-      "owner": "본사",
-      "creator": "alessiacaccioppini_",
-      "platform": "TikTok",
-      "product": "Cemenrete Calcium Multi Balm",
-      "country": "이탈리아",
-      "level": "Nano",
-      "upload_date": "2026-12-25",
-      "original_url": "https://www.tiktok.com/@alessiacaccioppini_/video/7723254987001826599",
-      "source_url": "https://www.tiktok.com/@alessiacaccioppini_/video/7723254987001826599",
-      "views": 350,
-      "cover_url": "covers/tiktok/7723254987001826599.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.662Z"
+      "views_updated_at": "2026-12-29T01:45:23.570Z"
     },
     {
       "video_id": "7716651709136735510",
@@ -3679,9 +3599,73 @@
       "upload_date": "2026-12-25",
       "original_url": "https://www.tiktok.com/@lesliiiexoxo/video/7716651709136735510",
       "source_url": "https://www.tiktok.com/@lesliiiexoxo/video/7716651709136735510",
-      "views": 363,
+      "views": 364,
       "cover_url": "covers/tiktok/7716651709136735510.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.702Z"
+      "views_updated_at": "2026-12-29T01:45:24.428Z"
+    },
+    {
+      "video_id": "7722580307420990742",
+      "url": "https://www.tiktok.com/@lesliiiexoxo/video/7722580307420990742",
+      "owner": "본사",
+      "creator": "lesliiiexoxo",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "프랑스",
+      "level": "Nano",
+      "upload_date": "2026-12-25",
+      "original_url": "https://www.tiktok.com/@lesliiiexoxo/video/7722580307420990742",
+      "source_url": "https://www.tiktok.com/@lesliiiexoxo/video/7722580307420990742",
+      "views": 368,
+      "cover_url": "covers/tiktok/7722580307420990742.jpg",
+      "views_updated_at": "2026-12-29T01:45:22.903Z"
+    },
+    {
+      "video_id": "7723254987001826599",
+      "url": "https://www.tiktok.com/@alessiacaccioppini_/video/7723254987001826599",
+      "owner": "본사",
+      "creator": "alessiacaccioppini_",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-25",
+      "original_url": "https://www.tiktok.com/@alessiacaccioppini_/video/7723254987001826599",
+      "source_url": "https://www.tiktok.com/@alessiacaccioppini_/video/7723254987001826599",
+      "views": 352,
+      "cover_url": "covers/tiktok/7723254987001826599.jpg",
+      "views_updated_at": "2026-12-29T01:45:23.947Z"
+    },
+    {
+      "video_id": "7723222137053433127",
+      "url": "https://www.tiktok.com/@maru.ugcsocial/video/7723222137053433127",
+      "owner": "본사",
+      "creator": "maru.ugcsocial",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "스페인",
+      "level": "Nano",
+      "upload_date": "2026-12-25",
+      "original_url": "https://www.tiktok.com/@maru.ugcsocial/video/7723222137053433127",
+      "source_url": "https://www.tiktok.com/@maru.ugcsocial/video/7723222137053433127",
+      "views": 286,
+      "cover_url": "covers/tiktok/7723222137053433127.jpg",
+      "views_updated_at": "2026-12-29T01:45:25.202Z"
+    },
+    {
+      "video_id": "7722928793274371367",
+      "url": "https://www.tiktok.com/@beautybyvixie/video/7722928793274371367",
+      "owner": "본사",
+      "creator": "beautybyvixie",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-25",
+      "original_url": "https://www.tiktok.com/@beautybyvixie/video/7722928793274371367",
+      "source_url": "https://www.tiktok.com/@beautybyvixie/video/7722928793274371367",
+      "views": 264,
+      "cover_url": "covers/tiktok/7722928793274371367.jpg",
+      "views_updated_at": "2026-12-29T01:45:23.271Z"
     },
     {
       "video_id": "7723644415327178023",
@@ -3697,23 +3681,23 @@
       "source_url": "https://www.tiktok.com/@ellisa_ugc/video/7723644415327178023",
       "views": 245,
       "cover_url": "covers/tiktok/7723644415327178023.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.750Z"
+      "views_updated_at": "2026-12-29T01:45:24.124Z"
     },
     {
-      "video_id": "7724178358040382740",
-      "url": "https://www.tiktok.com/@faliciaxo/video/7724178358040382740",
+      "video_id": "7723413100044504353",
+      "url": "https://www.tiktok.com/@luna_muna.8/video/7723413100044504353",
       "owner": "본사",
-      "creator": "faliciaxo",
+      "creator": "luna_muna.8",
       "platform": "TikTok",
-      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
-      "country": "캐나다",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "네덜란드",
       "level": "Nano",
-      "upload_date": "2026-12-28",
-      "original_url": "https://www.tiktok.com/@faliciaxo/video/7724178358040382740",
-      "source_url": "https://www.tiktok.com/@faliciaxo/video/7724178358040382740",
-      "views": 32,
-      "cover_url": "covers/tiktok/7724178358040382740.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.787Z"
+      "upload_date": "2026-12-26",
+      "original_url": "https://www.tiktok.com/@luna_muna.8/video/7723413100044504353",
+      "source_url": "https://www.tiktok.com/@luna_muna.8/video/7723413100044504353",
+      "views": 293,
+      "cover_url": "covers/tiktok/7723413100044504353.jpg",
+      "views_updated_at": "2026-12-29T01:45:23.858Z"
     },
     {
       "video_id": "7724090209737985313",
@@ -3727,9 +3711,217 @@
       "upload_date": "2026-12-27",
       "original_url": "https://www.tiktok.com/@skincare.lover.xo/video/7724090209737985313",
       "source_url": "https://www.tiktok.com/@skincare.lover.xo/video/7724090209737985313",
-      "views": 963,
+      "views": 1104,
       "cover_url": "covers/tiktok/7724090209737985313.jpg",
-      "views_updated_at": "2026-12-28T03:21:28.830Z"
+      "views_updated_at": "2026-12-29T01:45:25.027Z"
+    },
+    {
+      "video_id": "7724178358040382740",
+      "url": "https://www.tiktok.com/@faliciaxo/video/7724178358040382740",
+      "owner": "본사",
+      "creator": "faliciaxo",
+      "platform": "TikTok",
+      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
+      "country": "캐나다",
+      "level": "Nano",
+      "upload_date": "2026-12-28",
+      "original_url": "https://www.tiktok.com/@faliciaxo/video/7724178358040382740",
+      "source_url": "https://www.tiktok.com/@faliciaxo/video/7724178358040382740",
+      "views": 274,
+      "cover_url": "covers/tiktok/7724178358040382740.jpg",
+      "views_updated_at": "2026-12-29T01:45:23.363Z"
+    },
+    {
+      "video_id": "7721779627383033109",
+      "url": "https://www.tiktok.com/@allythescientistt/video/7721779627383033109",
+      "owner": "본사",
+      "creator": "allythescientistt",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "캐나다",
+      "level": "Nano",
+      "upload_date": "2026-12-21",
+      "original_url": "https://www.tiktok.com/@allythescientistt/video/7721779627383033109",
+      "source_url": "https://www.tiktok.com/@allythescientistt/video/7721779627383033109",
+      "views": 844,
+      "cover_url": "covers/tiktok/7721779627383033109.jpg",
+      "views_updated_at": "2026-12-29T01:45:23.660Z"
+    },
+    {
+      "video_id": "7722857696122260769",
+      "url": "https://www.tiktok.com/@effieintown/video/7722857696122260769",
+      "owner": "본사",
+      "creator": "effieintown",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-25",
+      "original_url": "https://www.tiktok.com/@effieintown/video/7722857696122260769",
+      "source_url": "https://www.tiktok.com/@effieintown/video/7722857696122260769",
+      "views": 417,
+      "cover_url": "covers/tiktok/7722857696122260769.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.030Z"
+    },
+    {
+      "video_id": "7722763859924176161",
+      "url": "https://www.tiktok.com/@andree.giuliani/video/7722763859924176161",
+      "owner": "본사",
+      "creator": "andree.giuliani",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-24",
+      "original_url": "https://www.tiktok.com/@andree.giuliani/video/7722763859924176161",
+      "source_url": "https://www.tiktok.com/@andree.giuliani/video/7722763859924176161",
+      "views": 320,
+      "cover_url": "covers/tiktok/7722763859924176161.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.233Z"
+    },
+    {
+      "video_id": "7724352806492065044",
+      "url": "https://www.tiktok.com/@skin_ritual_with_smriti/video/7724352806492065044",
+      "owner": "본사",
+      "creator": "skin_ritual_with_s",
+      "platform": "TikTok",
+      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
+      "country": "캐나다",
+      "level": "Nano",
+      "upload_date": "2026-12-23",
+      "original_url": "https://www.tiktok.com/@skin_ritual_with_smriti/video/7724352806492065044",
+      "source_url": "https://www.tiktok.com/@skin_ritual_with_smriti/video/7724352806492065044",
+      "views": 239,
+      "cover_url": "covers/tiktok/7724352806492065044.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.326Z"
+    },
+    {
+      "video_id": "7722571125632306471",
+      "url": "https://www.tiktok.com/@flaamercuri/video/7722571125632306471",
+      "owner": "본사",
+      "creator": "flaamercuri",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "이탈리아",
+      "level": "Nano",
+      "upload_date": "2026-12-23",
+      "original_url": "https://www.tiktok.com/@flaamercuri/video/7722571125632306471",
+      "source_url": "https://www.tiktok.com/@flaamercuri/video/7722571125632306471",
+      "views": 354,
+      "cover_url": "covers/tiktok/7722571125632306471.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.518Z"
+    },
+    {
+      "video_id": "7723605946345295126",
+      "url": "https://www.tiktok.com/@tanuja.dahal4/video/7723605946345295126",
+      "owner": "본사",
+      "creator": "tanuja.dahal4",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "스페인",
+      "level": "Nano",
+      "upload_date": "2026-12-21",
+      "original_url": "https://www.tiktok.com/@tanuja.dahal4/video/7723605946345295126",
+      "source_url": "https://www.tiktok.com/@tanuja.dahal4/video/7723605946345295126",
+      "views": 329,
+      "cover_url": "covers/tiktok/7723605946345295126.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.609Z"
+    },
+    {
+      "video_id": "7724390611100470559",
+      "url": "https://www.tiktok.com/@partypayton/video/7724390611100470559",
+      "owner": "본사",
+      "creator": "partypayton",
+      "platform": "TikTok",
+      "product": "Peel Shot Kojic Acid Turmeric Body Spray",
+      "country": "미국",
+      "level": "Micro",
+      "upload_date": "2026-12-28",
+      "original_url": "https://www.tiktok.com/@partypayton/video/7724390611100470559",
+      "source_url": "https://www.tiktok.com/@partypayton/video/7724390611100470559",
+      "views": 173,
+      "cover_url": "covers/tiktok/7724390611100470559.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.714Z"
+    },
+    {
+      "video_id": "7724297505399246102",
+      "url": "https://www.tiktok.com/@missbernice02/video/7724297505399246102",
+      "owner": "본사",
+      "creator": "missbernice02",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-28",
+      "original_url": "https://www.tiktok.com/@missbernice02/video/7724297505399246102",
+      "source_url": "https://www.tiktok.com/@missbernice02/video/7724297505399246102",
+      "views": 1309,
+      "cover_url": "covers/tiktok/7724297505399246102.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.834Z"
+    },
+    {
+      "video_id": "7724401591004024103",
+      "url": "https://www.tiktok.com/@everie_25/video/7724401591004024103",
+      "owner": "본사",
+      "creator": "everie_25",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "폴란드",
+      "level": "Micro",
+      "upload_date": "2026-12-29",
+      "original_url": "https://www.tiktok.com/@everie_25/video/7724401591004024103",
+      "source_url": "https://www.tiktok.com/@everie_25/video/7724401591004024103",
+      "views": 305,
+      "cover_url": "covers/tiktok/7724401591004024103.jpg",
+      "views_updated_at": "2026-12-29T01:45:24.933Z"
+    },
+    {
+      "video_id": "7719688006424169750",
+      "url": "https://www.tiktok.com/@ioana.aml/video/7719688006424169750",
+      "owner": "본사",
+      "creator": "ioana.aml",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-18",
+      "original_url": "https://www.tiktok.com/@ioana.aml/video/7719688006424169750",
+      "source_url": "https://www.tiktok.com/@ioana.aml/video/7719688006424169750",
+      "views": 520,
+      "cover_url": "covers/tiktok/7719688006424169750.jpg",
+      "views_updated_at": "2026-12-29T01:45:25.297Z"
+    },
+    {
+      "video_id": "7724378287367064840",
+      "url": "https://www.tiktok.com/@paletteain/video/7724378287367064840",
+      "owner": "본사",
+      "creator": "paletteain",
+      "platform": "TikTok",
+      "product": "Peel Shot Black Rice Ampoule",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-28",
+      "original_url": "https://www.tiktok.com/@paletteain/video/7724378287367064840",
+      "source_url": "https://www.tiktok.com/@paletteain/video/7724378287367064840",
+      "views": 235,
+      "cover_url": "covers/tiktok/7724378287367064840.jpg",
+      "views_updated_at": "2026-12-29T01:45:25.387Z"
+    },
+    {
+      "video_id": "7724183904088853799",
+      "url": "https://www.tiktok.com/@bimala3216/video/7724183904088853799",
+      "owner": "본사",
+      "creator": "bimala3216",
+      "platform": "TikTok",
+      "product": "Cemenrete Calcium Multi Balm",
+      "country": "영국",
+      "level": "Nano",
+      "upload_date": "2026-12-28",
+      "original_url": "https://www.tiktok.com/@bimala3216/video/7724183904088853799",
+      "source_url": "https://www.tiktok.com/@bimala3216/video/7724183904088853799",
+      "views": 680,
+      "cover_url": "covers/tiktok/7724183904088853799.jpg",
+      "views_updated_at": "2026-12-29T01:45:25.476Z"
     }
   ]
 }
