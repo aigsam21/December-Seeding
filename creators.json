@@ -3372,5 +3372,165 @@
         "source": "video_url"
       }
     ]
+  },
+  {
+    "creator": "ioana.aml",
+    "followers": 3800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@ioana.aml",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "allythescientistt",
+    "followers": 2900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@allythescientistt",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "flaamercuri",
+    "followers": 2000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@flaamercuri",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "andree.giuliani",
+    "followers": 1800,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@andree.giuliani",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "effieintown",
+    "followers": 3200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@effieintown",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "partypayton",
+    "followers": 21000,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@partypayton",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro"
+  },
+  {
+    "creator": "paletteain",
+    "followers": 4500,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@paletteain",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "missbernice02",
+    "followers": 7100,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@missbernice02",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "bimala3216",
+    "followers": 4200,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@bimala3216",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Nano"
+  },
+  {
+    "creator": "everie_25",
+    "followers": 10900,
+    "profiles": [
+      {
+        "platform": "TikTok",
+        "url": "https://www.tiktok.com/@everie_25",
+        "from_video_url": true,
+        "source": "video_url"
+      }
+    ],
+    "owners": [
+      "본사"
+    ],
+    "level": "Micro"
   }
 ]
