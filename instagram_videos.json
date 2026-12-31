@@ -900,5 +900,27 @@
     "country": "멕시코",
     "level": "Nano",
     "upload_date": "2026-12-30"
+  },
+  {
+    "video_id": "DhlmllPSZ6H",
+    "url": "https://www.instagram.com/reel/DhlmllPSZ6H/",
+    "owner": "본사",
+    "creator": "renatacarbajaljuarezz",
+    "platform": "Instagram",
+    "product": "Kojic Body Spray",
+    "country": "멕시코",
+    "level": "Micro",
+    "upload_date": "2026-12-30"
+  },
+  {
+    "video_id": "DhmF3toI5wx",
+    "url": "https://www.instagram.com/reel/DhmF3toI5wx/",
+    "owner": "본사",
+    "creator": "bhaagkaurey",
+    "platform": "Instagram",
+    "product": "Calcium Multi Balm",
+    "country": "미국",
+    "level": "Micro",
+    "upload_date": "2026-12-30"
   }
 ]
